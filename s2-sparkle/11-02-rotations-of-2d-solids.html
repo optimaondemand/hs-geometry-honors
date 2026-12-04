@@ -737,9 +737,9 @@ svg.gf .nt{font:600 11.5px var(--ui);fill:var(--muted)}
       </div>
     </div>
     <div class="desmos"><p class="d-k">In Desmos</p>
-      <a class="sim" href="https://www.desmos.com/3d/tupxrfqumy" target="_blank" rel="noopener">Open the Rectangle Rotation simulation &#8599;</a>
+      <a class="sim" href="https://www.desmos.com/3d/bv85iguchn" target="_blank" rel="noopener">Open the Rectangle Rotation simulation &#8599;</a>
       <div class="prose">
-        <p>In every simulation, the gray 3D figure shows the solid produced by the rotation, and the blue line shows the axis of rotation. To see the flat figure inside the solid, open the wrench in the top right corner, open more options, and check <b>Translucent surfaces</b>.</p>
+        <p>In every simulation, the solid produced by the rotation is drawn in 3D, and a long straight line through it marks the axis of rotation (blue, purple or green, depending on the simulation). To see the flat figure inside the solid, open the wrench in the top right corner, open more options, and check <b>Translucent surfaces</b>.</p>
         <p>The red lines show the rectangle being rotated around the blue axis. Move the sliders for <span class="m"><i>a</i></span>, <span class="m"><i>b</i></span> and <span class="m"><i>h</i></span> and watch how each change affects the gray cylinder. How do you make a solid cylinder, and how do you make a hollow one?</p>
       </div>
       <div class="mcq" data-qid="l1102-d1"><p class="stem">What turns the solid cylinder into a hollow cylinder?</p><div class="opts">
@@ -1336,6 +1336,25 @@ $$('.ex').forEach(function(ex, xi){
   function draw(){ lis.forEach(function(li, i){ li.classList.toggle('on', i < n); }); ex.classList.toggle('done', n >= lis.length); b.textContent = n ? 'Next step' : 'Show the first step'; }
   b.addEventListener('click', function(){ n = Math.min(lis.length, n + 1); STORE.set(key, n); draw(); });
   draw();
+});
+
+/* ---------- choices: fixed shuffle (added 2026-12-04) ----------
+   Each choice set is put in a scrambled order seeded by its data-qid, so the order is the same on every visit
+   (saved answers and feedback stay matched) but the right option is no longer usually second or third.
+   Kept as written: sets of one or two options (Yes/No), sets whose options are all short labels (Graph A, Figure 2, B),
+   and any set with data-keep-order. Catch-all options (Both / Neither / None of these / All of / Either) stay last. */
+$$('.mcq').forEach(function(q){
+  var opts = $$('.opt', q); if (opts.length < 3 || q.hasAttribute('data-keep-order')) return;
+  var par = opts[0].parentNode; if (opts.some(function(o){ return o.parentNode !== par; })) return;
+  var txt = opts.map(function(o){ return o.textContent.replace(/\s+/g, ' ').trim(); });
+  if (txt.every(function(t){ return t.length <= 12; })) return;
+  var h = 2166136261, s = q.dataset.qid || txt.join('|');
+  for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+  function rnd(){ h = (h + 0x6D2B79F5) >>> 0; var t = Math.imul(h ^ (h >>> 15), 1 | h); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }
+  var pin = /^(both|neither|none of|none\b|all of|either)\b/i, free = [], last = [];
+  opts.forEach(function(o, k){ (pin.test(txt[k]) ? last : free).push(o); });
+  for (var j = free.length - 1; j > 0; j--) { var r = Math.floor(rnd() * (j + 1)), tmp = free[j]; free[j] = free[r]; free[r] = tmp; }
+  free.concat(last).forEach(function(o){ par.appendChild(o); });
 });
 
 /* ---------- choices (data-ok="1" on the right option; data-fb on any option) ---------- */
