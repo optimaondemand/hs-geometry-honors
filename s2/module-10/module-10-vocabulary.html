@@ -4,78 +4,274 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Module 10 Vocabulary</title>
-<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
-<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
-<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>:root{--paper:#F7F9F5;--card:#FFFFFF;--ink:#0E1C42;--ink2:#38434F;--muted:#65707C;--line:#DCE3EA;--line2:#C3CED9;--grid:#E2EAF3;--grid2:#C9D8E8;
+--blue:#1E5AA0;--blue-t:#E8F0FA;--red:#C43D27;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--ui:Inter,"Segoe UI",system-ui,sans-serif;--r:10px;--wrap:1000px}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{color:var(--ink);font:17px/1.65 var(--serif);-webkit-font-smoothing:antialiased;background-color:var(--paper);
+background-image:linear-gradient(var(--grid2) 1px,transparent 1px),linear-gradient(90deg,var(--grid2) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+background-size:100px 100px,100px 100px,20px 20px,20px 20px}
+img,video{max-width:100%;height:auto}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+@media (max-width:600px){.wrap{padding:0 16px}}
+.hero{padding:22px 0 6px}
+.brand{display:flex;align-items:center;gap:10px;font:600 12px/1.2 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);padding-bottom:16px;border-bottom:1.5px solid var(--ink)}
+.brand img{width:28px;height:28px;object-fit:contain}
+.kicker{font:600 12px/1.3 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin-top:26px}
+h1{font:700 clamp(30px,4.8vw,44px)/1.08 var(--ui);letter-spacing:-.02em;margin:10px 0 10px;max-width:22ch}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;font:600 12px/1 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.meta span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 11px}
+.meta .pts{color:var(--blue);border-color:#C9D9EE;background:var(--blue-t)}
+main{padding:18px 0 34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 24px;margin:0 0 18px;box-shadow:0 1px 2px rgba(14,28,66,.04)}
+.ck{font:600 12px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:0 0 12px}
+.card p{margin:0 0 12px}
+.card p:last-child{margin-bottom:0}
+.card ul,.card ol{margin:0 0 14px;padding-left:1.4em}
+.card li{margin:0 0 6px}
+.card li>ul,.card li>ol{margin:6px 0 4px}
+.card h2,.card h3,.card h4{font:700 18px/1.3 var(--ui);color:var(--ink);margin:20px 0 8px}
+.card h4:first-child,.card h3:first-child,.card h2:first-child{margin-top:0}
+.card strong{font-weight:600}
+.card a{color:var(--blue)}
+.card hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.card table{border-collapse:collapse;width:100%;margin:6px 0 14px;font:15px/1.45 var(--ui)}
+.card th,.card td{border:1px solid var(--line2);padding:8px 10px;text-align:left;vertical-align:top}
+.card th{background:var(--blue-t);font-weight:600}
+.tblw{overflow-x:auto}
+.foot{border-top:1px solid var(--line2);padding:22px 0 40px;font:12.5px/1.5 var(--ui);color:var(--muted);background:rgba(247,249,245,.9)}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#optima-read-aloud{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:10px 0 4px;font:600 13px/1 var(--ui)}
+#optima-read-aloud .ora-kicker{font:600 11px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+#optima-read-aloud .ora-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#optima-read-aloud button{font:600 14px/1 var(--ui);border-radius:999px;padding:10px 18px;cursor:pointer}
+#ora-play{background:var(--blue);color:#fff;border:1.5px solid var(--blue)}
+#ora-play:disabled{background:var(--line);border-color:var(--line);color:var(--muted);cursor:default}
+#ora-stop{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+#ora-stop:disabled{color:#9aa3ad;cursor:default}
+#optima-read-aloud .ora-speed{font:600 12px/1 var(--ui);color:var(--muted);display:flex;align-items:center;gap:6px}
+#ora-rate{font:14px var(--ui);color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:6px 8px;background:var(--card)}
+#ora-status{font:12px var(--ui);color:var(--muted)}
+.ora-highlight{background:#FFF6DD!important;box-shadow:inset 3px 0 0 #E0A526;border-radius:4px;transition:background .2s}</style>
 </head>
 <body>
-<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
-    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
-        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
-        <div>
-            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
-            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
-        </div>
-    </div>
-    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+<header class="hero"><div class="wrap">
+  <div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="">Optima Academy Online</div>
+  <div class="kicker">Geometry Honors &middot; Transformations</div>
+  <h1>Module 10 Vocabulary</h1>
+<div id="optima-read-aloud">
+
+<div class="ora-kicker">Read aloud</div>
+<div class="ora-controls">
+<button aria-label="Listen to this page" id="ora-play" type="button">▶︎ Listen</button>
+<button aria-label="Stop reading" disabled="" id="ora-stop" type="button">■ Stop</button>
+<label class="ora-speed">Speed
+            <select aria-label="Reading speed" id="ora-rate">
+<option value="0.8">Slower</option>
+<option selected="" value="1">Normal</option>
+<option value="1.25">Faster</option>
+</select>
+</label>
+<span aria-live="polite" id="ora-status" role="status"></span>
 </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
 
-<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
-    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
-        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
-        <div style="font-size: 18px; color: #0e1c42;">Q4 &middot; Module 10</div>
-        <div style="font-size: 13px; color: #666;">Transformations</div>
-    </div>
-    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
-        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
-        <div style="font-size: 18px; color: #0e1c42;">Module 10</div>
-    </div>
-    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
-        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
-        <div style="font-size: 16px; color: #0e1c42;">Transformations</div>
-    </div>
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶︎ Listen";
+    var LABEL_PAUSE  = "⏸︎ Pause";
+    var LABEL_RESUME = "▶︎ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
 </div>
-
-<div style="padding: 24px 34px;">
-
-<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
-    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">Module 10</div>
-    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Module 10 Vocabulary</div>
-    <div style="font-size: 15px; color: #666;">Lesson</div>
-</div>
-
-<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
-    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128203; MODULE 10 VOCABULARY</div>
-    <p><a id="1343901" class="instructure_file_link instructure_scribd_file inline_disabled" href="https://optimaondemand.github.io/hs-geometry-honors/media/Module-10-Vocabulary.pdf" target="_blank" data-canvas-previewable="true">PDF Printable Version of Vocabulary</a></p>
+</div></header>
+<main data-readaloud-root><div class="wrap">
+<section class="card"><div class="ck">MODULE 10 VOCABULARY</div>
+<p><a href="https://optimaondemand.github.io/hs-geometry-honors/media/Module-10-Vocabulary.pdf" target="_blank">PDF Printable Version of Vocabulary</a></p>
 <p><strong>Algebraic Representation: </strong>A way to describe a transformation using equations that show how the coordinates of a figure change.</p>
-<p><strong data-start="275" data-end="293">Algebraic Rule</strong>: A formula that describes how each point of a figure changes during a transformation.</p>
+<p><strong>Algebraic Rule</strong>: A formula that describes how each point of a figure changes during a transformation.</p>
 <p><strong>Congruence</strong>: Congruence means that two shapes are exactly the same in size and shape. This means you could move one shape over the other, and they would fit perfectly on top of each other without stretching or compressing.</p>
-<p><strong data-start="172" data-end="185">Congruent</strong>: Figures that have the same size and shape, with corresponding angles and sides equal.</p>
-<p><strong data-start="320" data-end="340">Coordinate Plane</strong>: A two-dimensional surface formed by a horizontal line (x-axis) and a vertical line (y-axis) that intersect at the origin.</p>
+<p><strong>Congruent</strong>: Figures that have the same size and shape, with corresponding angles and sides equal.</p>
+<p><strong>Coordinate Plane</strong>: A two-dimensional surface formed by a horizontal line (x-axis) and a vertical line (y-axis) that intersect at the origin.</p>
 <p><strong>Dilation</strong>: Dilation is a transformation that changes the size of a shape but keeps its proportions the same. It either makes the shape larger or smaller using a specific point called the center of dilation and a multiplier known as the scale factor.</p>
 <p><strong>Image</strong>: The image is the new shape that you get after you have transformed the original shape (called the preimage) by moving, resizing, or rotating it. Think of it as the result or outcome of the transformation.</p>
-<p><strong data-start="535" data-end="555">Non-Rigid Motion</strong>: A transformation, such as a dilation, that changes the size of a figure and does not preserve distance; it is used to justify similarity.</p>
-<p><strong data-start="563" data-end="573">Origin</strong>: The point (0, 0) where the x-axis and y-axis meet in the coordinate plane.</p>
+<p><strong>Non-Rigid Motion</strong>: A transformation, such as a dilation, that changes the size of a figure and does not preserve distance; it is used to justify similarity.</p>
+<p><strong>Origin</strong>: The point (0, 0) where the x-axis and y-axis meet in the coordinate plane.</p>
 <p><strong>Preimage</strong>: The preimage is the original shape before any transformations are applied to it. It's the starting point from which we create the image through transformations like translation, reflection, or dilation.</p>
 <p><strong>Reflection</strong>: A reflection is like placing a mirror along a line and flipping a shape over that line. The shape looks the same but is reversed, like seeing your mirror image.</p>
-<p><strong data-start="879" data-end="895">Rigid Motion</strong>: A transformation that preserves size and shape, such as a reflection, rotation, or translation; it is used to justify congruence.</p>
+<p><strong>Rigid Motion</strong>: A transformation that preserves size and shape, such as a reflection, rotation, or translation; it is used to justify congruence.</p>
 <p><strong>Rigid Transformation</strong>: A rigid transformation changes the position of a shape without altering its size or shape. Types of rigid transformations include translations, rotations, and reflections. These transformations maintain the congruence between the preimage and the image.</p>
 <p><strong>Rotation</strong>: A rotation turns a shape around a fixed point, called the center of rotation, through a specific angle and direction (like clockwise or counterclockwise). The shape stays the same size and shape; it just spins around.</p>
 <p><strong>Scale Factor</strong>: The scale factor is a number that you multiply by the dimensions of the original shape (preimage) to get the dimensions of the new shape (image) during a dilation. A scale factor greater than 1 makes the shape larger, and a scale factor less than 1 makes it smaller.</p>
-<p><strong data-start="1144" data-end="1175">Sequence of Transformations</strong>: A set of two or more transformations applied in a specific order to a figure.</p>
+<p><strong>Sequence of Transformations</strong>: A set of two or more transformations applied in a specific order to a figure.</p>
 <p><strong>Similarity</strong>: Two shapes are similar if they have the same shape but different sizes. This means they can be resized versions of each other, maintaining the proportions of their sides and angles. Similarity is achieved through transformations like dilation.</p>
-<p><strong data-start="1406" data-end="1424">Transformation</strong>: A change in the position, size, or orientation of a figure on a plane.</p>
+<p><strong>Transformation</strong>: A change in the position, size, or orientation of a figure on a plane.</p>
 <p><strong>Translation</strong>: A translation moves every point of a shape the same distance in the same direction. The shape looks exactly the same, just in a different place. It's like sliding a shape across the floor or shifting it up, down, left, or right.</p>
-<p><strong data-start="1649" data-end="1659">Vector</strong>: A quantity with direction and magnitude that describes how far and in what direction to translate a figure.</p>
-</div>
-
-</div>
-
-<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
-    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 4 &middot; Student Lesson Page</div>
-    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">Module 10 &middot; Module 10 Vocabulary</div>
-    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
+<p><strong>Vector</strong>: A quantity with direction and magnitude that describes how far and in what direction to translate a figure.</p>
+</section>
+</div></main>
+<footer class="foot"><div class="wrap"><span>Optima Academy Online &middot; Geometry Honors</span><span>Academic Design and Curriculum (AcDC) &middot; &copy; Optima Academy Online</span></div></footer>
 </body>
 </html>
