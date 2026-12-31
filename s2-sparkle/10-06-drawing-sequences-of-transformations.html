@@ -106,6 +106,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .ex ol.steps li{counter-increment:s;position:relative;padding:8px 0 8px 36px;border-top:1px dashed var(--line);display:none}
 .ex ol.steps li.on{display:block;animation:rise .3s ease}
 .ex ol.steps li::before{content:counter(s);position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--blue-t);color:var(--blue);font:700 12px/22px var(--ui);text-align:center}
+.ex ol.steps li li{display:list-item;counter-increment:none;padding:0;border-top:0}.ex ol.steps li li::before{content:none}
 .ex .more{margin-top:10px}
 .ex.done .more{display:none}
 
