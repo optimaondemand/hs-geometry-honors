@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.02 Special Right Triangles</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Trigonometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.02</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Trigonometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.02</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Special Right Triangles</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>30-60-90 Triangle</strong>: A special right triangle where the angles measure 30°, 60°, and 90°, and the sides are in the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMoHsooLi0rAUsYQKX2YCEJJnp0RTA5olB0AaGR7RHkAAAA%3D" alt="1 colon square root of 3 colon 2" loading="lazy">.</p>
+<p><strong>45-45-90 Triangle</strong>: A special right triangle where the angles measure 45°, 45°, and 90°, and the sides are in the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMrHIVZcWFQCljKCSOlDRfRBVtoBAJjW%2FSd5AAAA" alt="1 colon 1 colon square root of 2" loading="lazy">.</p>
+<p><strong>Adjacent Side</strong>: The side of a right triangle that forms one of the acute angles and is not the hypotenuse.</p>
+<p><strong>Cosine (cos)</strong>: A trigonometric ratio defined as the length of the adjacent side divided by the hypotenuse in a right triangle; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWQQQ6DIBBFr9LYpEsnjRttkUXX9RAEabEpYIAGe%2Fsi4piYdMO84f%2F5EyCKeXmY1Fu7tpDejxeAEEIZqtLYJ5ybpoYuWtLR3QtK1EC5cQRiJeohNBd9ujwdp%2BpWXxcBNsXQNrZmNlvGY7EmpAGWMwbaI72QNpUjCSSN5NeFS%2BwaLtHwRRqRzH78T%2FgHye19eSHkV8H8j%2FQHS%2BDjR04BAAA%3D" alt="cos open parentheses theta close parentheses equals fraction numerator a d j a c e n t over denominator h y p o t e n u s e end fraction" loading="lazy">.</p>
+<p><strong>Hypotenuse</strong>: The longest side of a right triangle, located opposite the right angle.</p>
+<p><strong>Opposite Side</strong>: The side of a right triangle directly across from the angle of interest.</p>
+<p><strong>Right Triangle</strong>: A triangle that has one angle measuring 90°.</p>
+<p><strong>Sine (sin)</strong>: A trigonometric ratio is defined as the length of the opposite side divided by the hypotenuse in a right triangle; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUsqKZcYexkYQ2R0EfI5NvZArn5IMVFiclAqii%2FHKwhH2pGpl0BFhZCthjOyoSzSuCsVJiFEGNhhmfAFVTiNRzDICDOg7NKsTgC1UJ9qK%2F0QeFoBwCqPbtcTgEAAA%3D%3D" alt="sin open parentheses theta close parentheses equals fraction numerator o p p o s i t e over denominator h y p o t e n u s e end fraction" loading="lazy">.</p>
+<p><strong>Special Right Triangles</strong>: Right triangles with specific angle measures (30°-60°-90° and 45°-45°-90°) that have predictable side length ratios.</p>
+<p><strong>Tangent (tan)</strong>: A trigonometric ratio is defined as the length of the opposite side divided by the adjacent side in a right triangle; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAG2QQQ6DIBBFr9LYpEsnjRu1yKLregiCWGkKGCTB4xcRh8R0AfPg%2F%2FkTIIq56bKqr166YnJubgG896WvSmPfcG%2BaGvpgiVv%2FKihRkjqmCYRK1Cg0F0O8vF3X6lk%2FdgGyYmgXjmYzW8ZDscbHBpMyJJ3%2FUFYXJInkkMQxcI89whkaBqQPUlb5OSgsfR6TwiG9ALY%2Foz%2BPc3y4OgEAAA%3D%3D" alt="tan open parentheses theta close parentheses equals fraction numerator o p p o s i t e over denominator a d j a c e n t end fraction" loading="lazy">.</p>
+<p><strong>Trigonometric Ratios</strong>: Ratios of the lengths of two sides of a right triangle, including sine, cosine, and tangent.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore special right triangles and their unique properties. These triangles, specifically the 30°-60°-90° and 45°-45°-90° triangles, have predictable side length ratios that allow us to calculate trigonometric ratios for any size of these triangles. By the end of this lesson, you'll understand how to derive the sine, cosine, and tangent ratios for both types of special right triangles, which will prepare you for solving triangles in future lessons.</p>
+<h4><br><span style="color: #843fa1;"><strong>What Are Special Right Triangles?</strong></span></h4>
+<p>Special right triangles are right triangles with specific angle measures that produce consistent and easily remembered side length ratios. These include:</p>
+<ul>
+<li><strong>30°-60°-90° triangles</strong>, where the angles are 30°, 60°, and 90°.</li>
+<li><strong>45°-45°-90° triangles</strong>, where the angles are 45°, 45°, and 90°.</li>
+</ul>
+<p>These consistent side length ratios allow us to calculate the trigonometric ratios of their angles without knowing the exact side lengths, as the ratios remain the same regardless of the triangle's size.</p>
+<h4><br><br><span style="color: #843fa1;">30°-60°-90° Triangle and Its Trigonometric Ratios</span></h4>
+<p>Side Ratios of a 30°-60°-90° Triangle</p>
+<p>A 30°-60°-90° triangle has sides in the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMoHsooLi0rAUsYQKX2YCEJJnp0RTA5olB0AaGR7RHkAAAA%3D" alt="1 colon square root of 3 colon 2" loading="lazy">.</p>
+<h4><br><span style="color: #e67e23;">Example</span></h4>
+<p><img id="538117" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L02IMG306090Triangle.png" alt="MAT10M05L02IMG306090Triangle.png" width="365" height="485" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538117" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>If we look at the angles, we see this is a 30°-60°-90° triangle. Let's compare the ratio of the sides.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmNvpA0iY3305NucLRwBrIzQdzreAsFAmEjuLCohKwgDFEQB8mQrxRFjCdQAfZAQC2xC3lvwAAAA%3D%3D" alt="4 space colon space 4 square root of 3 space colon space 8" loading="lazy"> - if we divide the ratio by 4 <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALVRywqDQAz8FdlCj6bFHtSuC73Xj1hlqVI38RFYP7%2BurS29SBF6CZmZZJgQaTVXwWgbHDJRMbcpgHMudFFI%2FQ2OSRJDPo3MJb8KJa3BsqHBBEisuSbMREHMZL2G6iRhqtKS2u%2FGy%2BE8QZph%2Bu6%2BhM%2FG0PU8E9GTgIX53SpeNl8ZvWurSxM0NZqiN%2FqeCTTOIwHrcbfDv5huTLB2PfjXqweX%2F%2B83AQIAAA%3D%3D" alt="bottom enclose 4 space colon space 4 square root of 3 space colon space 8 end enclose
+4 space space space space space 4 space space space space space space space space 4
+" loading="lazy">, we end up with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMoHsooLi0rAUsYQKX2YCEJJnp0RTA5olB0AaGR7RHkAAAA%3D" alt="1 colon square root of 3 colon 2" loading="lazy">.</li>
+<li>So, we know it follows the ratio. Now, let's look at the trig ratios for the 30° angle and the 60° separately.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQXIKMovB5J5dsYGQJk8IDPfTk25wsnAGsjNtwMSYAX6CA35drYQqdy0osRksF4TqNY8OwsISx8mh0WxIVyxEapifZCP7ACfnyq22AAAAA%3D%3D" alt="sin open parentheses 30 degree close parentheses equals 4 over 8 equals 1 half" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWQzQ6CMBCEX8Vg4pFF4QBa9uBZHoJUEBPbxbZJeXxXWvyJ8TKd3Zn9DhWqdcNqUjdt62RwbtwDeO9Tn6dkLrCtqhIarszSnBIU6oqSrAB%2Bheo7LbszG0OeVWOecaLZEm7W0zE78EjIMhfgfUBYh0j1ppUfhCIC7N24gAwLiBt4NcsliIQf5D8E%2B933LTy%2FAR%2BJUfLNDQEAAA%3D%3D" alt="cos open parentheses 30 degree close parentheses equals fraction numerator 4 square root of 3 over denominator 8 end fraction equals fraction numerator square root of 3 over denominator 2 end fraction" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAIWQTQ6CMBCFr2IwYclAcCFaZuEaDtEgiIltsUwyHN%2BxhbAxcfPm771vMcpoGg%2BLedm5Tkai6QLAzBmXmfMPKKrqDK1YgrRNgso8kbRVIFWZobddf5fGOxa1WOZysdI6TI%2FLLb%2FK6FAkGGAPOKzjyQxedyF7WqMba5vnt6cIjwtYNzs0En4gi7%2BIaIXvG%2FADHnR39w0BAAA%3D" alt="tan open parentheses 30 degree close parentheses equals fraction numerator 4 over denominator 4 square root of 3 end fraction equals fraction numerator 1 over denominator square root of 3 end fraction" loading="lazy"><br><br></li>
+<li>We notice that the ratios can all be reduced by 4. The final ratios are standard for ANY 30°-60°-90° triangle.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHVQyw6CMBD8FYOJRxbBGJCyB8%2FyEQRBSGwrbZPl811LfcV4mZ2dmZ3DCtm4YTXLq7JVNDh3OwAQUUxZrM0FtkWRQ80RD%2FUpQiFHtKMSwFPIvlNtd2ZiNDEq3CfsKKYaN%2Bv5mJS8amTwAXgfaKwWS%2FamaT8adqHATsZ5IVsECAq8kvnTCA0%2Flf8qmKfft%2FB4A94BRYvolw0BAAA%3D" alt="sin open parentheses 60 degree close parentheses equals fraction numerator 4 square root of 3 over denominator 8 end fraction equals fraction numerator square root of 3 over denominator 2 end fraction" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQXIKMovB5J5dmYGQJk8IDPfTk25wsnAGsjNtwMSYAX6CA35drYQqdy0osRksF4TqNY8OwsISx8mh0WxIVyxEapifZCP7ABCE6Co2AAAAA%3D%3D" alt="cos open parentheses 60 degree close parentheses equals 4 over 8 equals 1 half" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHVPSwrCQAy9ilRw2VQqYnWahWt7iKEfK5iJTgPT4xumlYrQzUvyfhBDVvrNSE83lEkv8joDhBDSkKfs77AvihNUaolQ3RI09ECxzoBOQ13r6rbRxXNQdHjMVHG6Mu624zW76MmoEA2wBBjLSaLO2%2Fqn4TAXDG8vkcgnAmYG%2Fp3wbVgq17P6BX4AHBS5n%2FQAAAA%3D" alt="tan open parentheses 60 degree close parentheses equals fraction numerator 4 square root of 3 over denominator 4 end fraction equals square root of 3" loading="lazy"></li>
+</ul>
+<p><br>Using these ratios, we can find the trigonometric ratios for ANY 30°-60°-90° triangle. Remember, the longest side is always the hypotenuse, and the shortest side will be opposite the 30° angle.</p>
+<p>Using the side ratios, we can calculate the trigonometric ratios for the 30° and 60° angles:</p>
+<p>For 30°:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEWOzQqDQAyEX6VY6NFovahdc%2Bi5PoT4D01S1oX4%2BE1XoZcvE2YGxlEXlstOb96aZAnhUwOoaqpFKn6GvKpKaC0S0b4SdLTitrIDu46mkftxMOFFjYxFZg6bFLxd92f2sFfQEAPwLwg2h0WT7%2FrYzc8q4%2F1QcHrwG4lfUKyFqqsAAAA%3D" alt="sin open parentheses 30 degree close parentheses equals 1 half" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEVOQQ6CQAz8isHEIwW5iC49eJZHkAXExG5hd5PyfCsbwmVmOjNtaqiL02mlrwtNNsU43wFEJJcqZ%2F%2BGsq5v0Gplg%2FaVoaEPWg4GlA2Ng7NDr8KzKDqsCk2cSsbLeX0WDx0ZFbYCHAuMTYpo9J1VCouP6US6AIdz3Z1Uhf%2FP%2BAO%2BnZUkugAAAA%3D%3D" alt="cos open parentheses 30 degree close parentheses equals fraction numerator square root of 3 over denominator 2 end fraction" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEVOzQ6CMAx%2BFYMJRwrhIjp68CwPsSCIiV1xLCmPb9mWePn69ftpasiG5bTTx219sYSwXgFEpJK2Yv%2BCpusuMGgkwvAo0NAbg3UGdBqaJzdOTyWeRdFhW6vjlDKW5%2F1e33RlVIgB%2BBcY%2B2TR7O0Yu02ubl8f0rEkQFYgR%2BH4GX%2Bd1Q0dugAAAA%3D%3D" alt="tan open parentheses 30 degree close parentheses equals fraction numerator 1 over denominator square root of 3 end fraction" loading="lazy"></li>
+</ul>
+<p><br>For 60°:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEVOQQ6CQAz8isHEI0VIjOjSA2d5BEEQErfF3U3K8627MVxmpjPTpsb2YT5s9k2%2ByeYQ1huAiORS5execK7rK3RaidA9MjR2Qb%2BQAWVjp5GG8anCsSgSXgpNSCXj6bi1xV1HRoVYgH2BsUmRnVw%2FKPmPC%2FFElS7A7pR%2FJ1Xh9zN%2BAdG9RpW6AAAA" alt="sin open parentheses 60 degree close parentheses equals fraction numerator square root of 3 over denominator 2 end fraction" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEWOwQqDQAxEf6VY6NFoC6W2aw4960fIVmuhSWRdiJ%2FfuAq9vEyYGRhHXRwPC315rrMxxukOoKq5XnIJbyir6gatRRLaJkNHH%2FQyO7DraOjZ9y8TQdTIeC3MYZOCp%2BPyLB72ChpSAP4FwXqzaAidT91yrzKeNwW7B%2BtI%2FAFQLG4OqwAAAA%3D%3D" alt="cos open parentheses 60 degree close parentheses equals 1 half" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHVPQQ6CQAz8isGEI4WQGNGlB8%2FyiA2CmNiuLpuU51MXzZ68zLTTmUlqyIZpt9CT5zabQnidAESkkLpw%2Fg5V0xyhU0uE7pqhoQcGywaUDY0D98NNB%2B9EkfFQ6oV1dJjvl0t51tWhQjRACjhstxON3vZK89uHWFFvDZCU6qd8rSn7LwSft3AFdaNfcd0AAAA%3D" alt="tan open parentheses 60 degree close parentheses equals fraction numerator square root of 3 over denominator 1 end fraction equals square root of 3" loading="lazy"></li>
+</ul>
+<h4><span style="color: #843fa1;"><br><br>45°-45°-90° Triangle and Its Trigonometric Ratios</span></h4>
+<p>Side Ratios of a 45°-45°-90° Triangle</p>
+<p>A 45°-45°-90° triangle has sides in the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMrHIVZcWFQCljKCSOlDRfRBVtoBAJjW%2FSd5AAAA" alt="1 colon 1 colon square root of 2" loading="lazy">.</p>
+<h4><br><span style="color: #e67e23;">Example</span></h4>
+<p><img id="538118" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L02IMG454590Triangle.png" alt="MAT10M05L02IMG454590Triangle.png" width="364" height="344" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538118" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>If we look at the angles, we see this is a 45°-45°-90° triangle. Let's compare the ratio of the sides.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbmNvpA0iY3305NucLRwBrIzQdzreAsFAlKdBQXFpWABYwgAvpQEX2Qw%2B0AZQVJKL8AAAA%3D" alt="7 space colon space 7 space colon space 7 square root of 2" loading="lazy"> - if we divide the ratio by 7 <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAKVRSwqDMBC9SkihS6efRauNge7rIaKEKk1mrBmIx6%2BxH%2BjGjZvHvB8zMMobbsXoHYZStsx9ARBjzOIxo%2BEO%2Bzw%2FQzVFZqhuUitvsXEUrEBiwx1hKWtiJp881CcFEypPersZr7vLRGmmxW%2F6M9Y0wnPgWTi8Bfgo8L0xZXrTWOE6tPVgzaOUaGNiEpaXL9HVtaWjIH1EvwAXqd2rmAEAAA%3D%3D" alt="bottom enclose 7 space colon space 7 space colon space 7 square root of 2 end enclose
+7 space space space 7 space space space 7
+" loading="lazy">, we end up with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMrHIVZcWFQCljKCSOlDRfRBVtoBAJjW%2FSd5AAAA" alt="1 colon 1 colon square root of 2" loading="lazy">.</li>
+<li>So, we know it follows the ratio. Now, let's look at the trig ratios for the 45° angle.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQXIKMovB5J5diamQJk8IDPfTk25wsnAGsjNtwMSYAX6CA35drYQqdy0osRksF5zqFaYWTB%2BcWFRCVjACCKgDxVBGAoxAYuRhgSNgCjVBwWDHQDOi0ohDQEAAA%3D%3D" alt="sin open parentheses 45 degree close parentheses equals fraction numerator 7 over denominator 7 square root of 2 end fraction equals fraction numerator 1 over denominator square root of 2 end fraction" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQXIKMovB5J5diamQJk8IDPfTk25wsnAGsjNtwMSYAX6CA35drYQqdy0osRksF5zqFaYWTB%2BcWFRCVjACCKgDxVBGAoxAYuRhgSNgCjVBwWDHQBzZVwEDQEAAA%3D%3D" alt="cos open parentheses 45 degree close parentheses equals fraction numerator 7 over denominator 7 square root of 2 end fraction equals fraction numerator 1 over denominator square root of 2 end fraction" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEWOwQ6CQAxEf8VgwpFK0Ciy9OBZPmKDICa2Nesm5fNtVpHLdJo3k4wjH6fNTE9%2Bt9kU4%2BsMoKqFVoWEO5R1fYLOIkm6a4aOHhg9O7DraBy4H25mgqgp4%2F5ghM0K5tv5smvsFTRJAVgLgu0X0Rh8n7rHX%2FXvYGFrmLFcmA3CD6nzPeK%2FAAAA" alt="tan open parentheses 45 degree close parentheses equals 7 over 7 equals 1" loading="lazy"></li>
+</ul>
+<p><br><br><br><br>Using these ratios, we can find the trigonometric ratios for ANY 45°-45°-90° triangle. Remember, the longest side is always the hypotenuse, and the shortest side will be opposite the 45° angle.</p>
+<p>Using the side ratios, we can calculate the trigonometric ratios for the 45° angle:</p>
+<p>For 45°:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEVOyw6CQAz8FYMJRyqoicjSg2f5CIIgJHaru5uUz7cum3iZTueRjKE%2BzLuVXta32RzC%2BwogIoUcC3ZPKOv6Ap1GInT3DA0t6BdrQK%2BhabTD%2BFDiWBQtns7qWKWM%2BX69HRp9GRViAP4FxnazaHL9ELtlqvqPC1GoNgGSAikKv834BX77Qei6AAAA" alt="sin open parentheses 45 degree close parentheses equals fraction numerator 1 over denominator square root of 2 end fraction" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEVOyw6CMBD8FYMJR1Z8JKJlD5zlI0gFMXG72jZZPt%2B1NPEyOzuPZAwNcd4s9HKhLeYY3xcAEankULF%2FQN00Z%2Bg1kqC%2FFWjoiZaDAb2GptHZ8a7Esyg6PJ7UcUoZy%2B3S7a76MiqkAPwLjO1q0eQHm7p1roaPj0nYrwJkBXIUfpvxC0OQhjC6AAAA" alt="cos open parentheses 45 degree close parentheses equals fraction numerator 1 over denominator square root of 2 end fraction" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYliXk2%2BkDaJjctNS85NQXIKMovB5J5diamQJk8IDPfTk25wsnAGsjNtwMSYAX6CA35drYQqdy0osRksF5DqFY4Sx8mh1CMJAd0kB0ABbnKLr8AAAA%3D" alt="tan open parentheses 45 degree close parentheses equals 1 over 1 equals 1" loading="lazy"></li>
+</ul>
+<h4><span style="color: #843fa1;"><br><br>30°-60°-90° Triangle and Its Side Ratio</span></h4>
+<p>Since all 30°-60°-90° triangle's sides are in the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMoHsooLi0rAUsYQKX2YCEJJnp0RTA5olB0AaGR7RHkAAAA%3D" alt="1 colon square root of 3 colon 2" loading="lazy">, we can use this ratio to find missing side lengths of a 30°-60°-90° triangle.</p>
+<h4><span style="color: #e67e23;">Example</span></h4>
+<p>Find the length of&nbsp;<em>m</em> and&nbsp;<em>j</em> in the triangle shown.</p>
+<p><img id="538134" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L02IMGSideRatioEx1.png" alt="MAT10M05L02IMGSideRatioEx1.png" width="277" height="378" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538134" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>Using the ratio of the sides and what we learned in the previous module regarding proportions, we can find the lengths of&nbsp;<em>m</em> and&nbsp;<em>j.</em></li>
+<li>Let's begin with&nbsp;<em>j</em>, We notice that&nbsp;<em>j</em> is the shortest side since it is opposite the 30° angle and we are given the length of the hypotenuse since it is opposite the 90° angle.</li>
+<li>So, we will use the ratio 1:2. This will make the proportion <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87QRh9IglhGEJY%2BTC7fzhbIyUcozrTLAgpkQrSZoKrWBznBDgBgK%2BWPiQAAAA%3D%3D" alt="1 half equals j over 14" loading="lazy">. You can cross-multiply to solve. You may also notice that 2*7=14. So we will also multiply 1 by 7.</li>
+<li>Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZZNvpA0iY3384WyMoHsvLszIGsPDsgAVRnBwBYxXiDVgAAAA%3D%3D" alt="j equals 7" loading="lazy">.</li>
+<li>The shortest side is half the hypotenuse or the hypotenuse is twice the shortest side.</li>
+<li>Now, let's find the length of&nbsp;<em>m.</em><em></em></li>
+<li>We will use the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xYVFJUAqz87YRh9IAgmoSL6dFZCTD5YzgskBtdkBACo540RlAAAA" alt="square root of 3 colon 2" loading="lazy"> amd set up the proportion <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCquLCoBEjl2Rnb6ANJIAEXMYKJQJXm29kCOfkIvZl2uUCBTLBiQxNU1fogF9kBAP37qHSYAAAA" alt="fraction numerator square root of 3 over denominator 2 end fraction equals m over 14" loading="lazy">. Again, we know that 287=14. So, we can multiply <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xYVFJUAqz87YRh9IAgmIiD7IKDsAfbO4sFEAAAA%3D" alt="square root of 3" loading="lazy"> by 7. This will give us <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbmNvpA0ia3uLCoBCxgDBHQh4rogwy1AwD4MJxaWwAAAA%3D%3D" alt="7 square root of 3" loading="lazy">.</li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZZNvpA0iY3384WyMoHsvLszIGsPDsgAVRnBwBYxXiDVgAAAA%3D%3D" alt="j equals 7" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3384WyMoHsvLszIGsPCCruLCoBCxgDBHQh4rogyyyAwA17x8qbwAAAA%3D%3D" alt="m equals 7 square root of 3" loading="lazy">.</li>
+</ul>
+<p><br><br><br><br><br><br>You can think of the ratio of the sides of a 30°-60°-90° triangle as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZ5NvpA0iY3384KyMpHESsuLCoBUnl2xkCBPDsgARVBKM6zM4LIIbTpg5xhBwD5SEIBjQAAAA%3D%3D" alt="n colon n square root of 3 colon 2 n" loading="lazy">, where&nbsp;<em>n</em> is any positive real number.</p>
+<h4><span style="color: #843fa1;"><br><br>45°-45°-90° Triangle and Its Side Ratio</span></h4>
+<p>Since all 45°-45°-90° triangle's sides are in the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMrHIVZcWFQCljKCSOlDRfRBVtoBAJjW%2FSd5AAAA" alt="1 colon 1 colon square root of 2" loading="lazy">, we can use this ratio to find missing side lengths of a 45°-45°-90° triangle.</p>
+<h4><span style="color: #e67e23;">Example</span></h4>
+<p>Find the length of&nbsp;<em>o</em> and&nbsp;<em>p</em> in the triangle shown.</p>
+<p><img id="538135" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L02IMGSideRatioEx2.png" alt="MAT10M05L02IMGSideRatioEx2.png" width="406" height="393" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538135" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<p>Using the ratio of the sides and what we learned in the previous module regarding proportions, we can find the lengths of&nbsp;<em>o</em> and&nbsp;<em>p.</em></p>
+<p>Let's begin with&nbsp;<em>o</em>, We notice that&nbsp;<em>o</em> is opposite the 45° angle and we are given the length of the hypotenuse since it is opposite the 90° angle.</p>
+<p>So, we will use the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMoHsooLi0rAUkYQKX2oiD7IeDsA2otlJ2UAAAA%3D" alt="1 colon square root of 2" loading="lazy">. This will make the proportion <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87QRh9I2uQWFxaVgAWMIAL6UBF9mNJ8O1sgJx%2BhN9MuHyiQCWQV5ZdDzCJsGFgpzEx9kLvtACte9jq%2BAAAA" alt="fraction numerator 1 over denominator square root of 2 end fraction equals fraction numerator o over denominator 11 square root of 2 end fraction" loading="lazy">. You can cross-multiply to solve. You may also notice that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xYVFJUAqz87IRh9IAgmoSL6dFpCTD5YzNIRIArm2mIK4jNAHucYOAA%2FBYs2UAAAA" alt="square root of 2 asterisk times 11 equals 11 square root of 2" loading="lazy">. So we will also multiply 1 by 11.</p>
+<p>Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXb5NvpA0iY3384WyMoHsvLsDA2BzDw7IAFUaAcAd8ibHlcAAAA%3D" alt="o equals 11" loading="lazy">.</p>
+<p>Now, let's find the length of p<em>.</em><em></em></p>
+<p>Since&nbsp;<em>p</em> is also opposite a 45° angle and the 45°-45°-90° triangle is an isosceles triangle, then&nbsp;<em>o</em>=<em>p.</em></p>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXb5NvpA0iY3384WyMoHsvLsDA2BzDw7IAFUaAcAd8ibHlcAAAA%3D" alt="o equals 11" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3384WyMoHsvLsDA2BzDw7IAFUaAcAp%2BnBO1cAAAA%3D" alt="p equals 11" loading="lazy">.</p>
+<p><br><br><br><br><br><br>You can think of the ratio of the sides of a 45°-45°-90° triangle as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZ5NvpA0iY3384KyMonKFZcWFQCpPLsjIACeXZAAiKiD7LcDgCL9biZgwAAAA%3D%3D" alt="n colon n colon n square root of 2" loading="lazy">, where&nbsp;<em>n</em> is any positive real number.</p>
+<h4><br>Conclusion</h4>
+<p>Special right triangles are an essential concept in geometry that provides consistent and predictable ratios of sides and angles. By understanding the 30°-60°-90° and 45°-45°-90° triangles, you can easily calculate trigonometric ratios or the side lengths <span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">for any size of these triangles</span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">. These properties will serve as the foundation for solving more complex problems in future lessons.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What are the defining characteristics of 30°-60°-90° and 45°-45°-90° triangles?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How do the side length relationships in special right triangles simplify trigonometric calculations?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. What are the sine, cosine, and tangent ratios for the angles in each special right triangle?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How can the trigonometric ratios of special right triangles be used to solve problems?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.02 &middot; Special Right Triangles</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

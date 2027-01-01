@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 2.02 Conditional Statements and Their Truth Tables</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 2</div>
+        <div style="font-size: 13px; color: #666;">Logical Reasoning</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">2.02</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Logical Reasoning</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">2.02</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Conditional Statements and Their Truth Tables</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>All statement</strong>: A statement that makes a claim about every member of a particular set.</p>
+<p><strong>Conclusion (consequent)</strong>: The part of a conditional statement that follows "then" and results from the hypothesis.</p>
+<p><strong>Conditional statement</strong>: A statement that can be written in the form "If <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span>, then <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span>" where <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span> is the hypothesis, and q is the conclusion.</p>
+<p><strong>Hypothesis (antecedent)</strong>: The part of a conditional statement that follows "if" and precedes the conclusion.</p>
+<p><strong>Logical symbols</strong>: Symbols used to represent logical operations and statements, such as ~ for "not," and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGhpZG1jb6QA6QAErZAQA21t%2FpSQAAAA%3D%3D" alt="rightwards arrow" loading="lazy"> for "if...then."</p>
+<p><strong>Truth table</strong>: A mathematical table used to determine the truth values of compound statements based on the truth values of their components.&nbsp;</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore the Law of Detachment, a fundamental principle in logic and geometry. We will learn what an all statement is, how it creates a conditional statement, and how to write and interpret conditional statements symbolically. By the end of this lesson, you'll be able to identify the hypothesis and conclusion in conditional statements and construct a truth table for them.</p>
+<h4><br><span style="color: #e67e23;">The Law of Detachment</span></h4>
+<p>The <strong>Law of Detachment</strong> states that if a conditional statement ("If p, then <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span>") is true, and the hypothesis (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span>) is true, then the conclusion (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span>) must also be true. This logical principle helps us draw valid conclusions from given premises.</p>
+<h4><br><span style="color: #e67e23;">All Statements and Conditional Statements</span></h4>
+<h4><strong>All Statements</strong></h4>
+<p>An <strong>all statement</strong> makes a claim about every member of a particular set. For example, "All right angles are congruent."</p>
+<h4><strong>Creating Conditional Statements</strong></h4>
+<p>An all statement can be rewritten as a conditional statement.</p>
+<p>Example: "All right angles are congruent" can be rewritten as "If an angle is a right angle, then it is congruent to another right angle."</p>
+<h4><br><span style="color: #e67e23;">Parts of a Conditional Statement</span></h4>
+<p>A conditional statement has two parts:</p>
+<ul>
+<li><strong>Hypothesis (antecedent)</strong>: The part following "if" and can be represented by p.</li>
+<li><strong>Conclusion (consequent)</strong>: The part following "then" and can be represented by <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span>.</li>
+</ul>
+<h4><br><span style="color: #e67e23;">Writing Symbolically</span></h4>
+<p>A conditional statement "If <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span>, then <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span>" is written symbolically as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy">.</p>
+<h4><br>Rewriting an all statement as a conditional statement.</h4>
+<h4><span style="color: #843fa1;">Example 1</span></h4>
+<p>Identify the hypothesis and conclusion of the statement and rewrite it as a conditional statement.</p>
+<p>"All squares have four sides."</p>
+<ul>
+<li>Hypothesis (p): A shape is a square.</li>
+<li>Conclusion (q): It has four sides.</li>
+<li>Symbolic Form: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy"></li>
+<li>Conditional Statement: "If a shape is a square, then it has four sides."</li>
+</ul>
+<h4><br><span style="color: #843fa1;">Example 2</span></h4>
+<p>Identify the hypothesis and conclusion of the statement and rewrite it as a conditional statement.</p>
+<p>"All supplementary angle pairs have a sum of 180 degrees."</p>
+<ul>
+<li>Hypothesis (p): Two angles are supplementary.</li>
+<li>Conclusion (q): Their sum is 180 degrees.</li>
+<li>Symbolic Form: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy"></li>
+<li>Conditional Statement: "If two angles are supplementary, then their sum is 180 degrees."</li>
+</ul>
+<h4><br>Identifying Hypothesis and Conclusion</h4>
+<h4><span style="color: #843fa1;">Example 3</span></h4>
+<p>Identify the hypothesis and conclusion for the given conditional statement.</p>
+<p>"If a triangle is equilateral, then it has three equal sides."</p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><strong>Hypothesis (p)</strong>: "A triangle is equilateral."</li>
+<li><strong>Conclusion (q)</strong>: "It has three equal sides."</li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #843fa1;">Example 4</span></h4>
+<p>Identify the hypothesis and conclusion for the given conditional statement.</p>
+<p>"If an angle is acute, then it measures less than 90 degrees."</p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><strong>Hypothesis (p)</strong>: "An angle is acute."</li>
+<li><strong>Conclusion (q)</strong>: "It measures less than 90 degrees."</li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #e67e23;">Representing Conditional Statements and Truth Tables</span></h4>
+<h4><strong>Symbolic Representation</strong></h4>
+<ul>
+<li><strong>Statement</strong>: "If <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span>, then <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span>."</li>
+<li><strong>Symbolic Form</strong>: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy"></li>
+</ul>
+<h4><strong><br><span style="color: #e67e23;">Constructing a Truth Table</span></strong></h4>
+<p>A conditional that is false only when its hypothesis (antecedent) is true and its conclusion (consequent) is false is important for the validity of arguments which will be studied in the next lesson.</p>
+<p>To determine the truth values of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy">, we consider all possible truth values of <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span> and <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span>.</p>
+<ul>
+<li>If <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span> is true and <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span> is true, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy"> is true.</li>
+<li>If <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span> is true and <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span> is false, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy">&nbsp;is false.</li>
+<li>If <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">p</span></span></span></span> is false, regardless of <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">q</span></span></span></span>, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy">&nbsp;is true.</li>
+</ul>
+<table style="border-collapse: collapse; width: 19.9909%; height: 154px;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.3109%; text-align: center;">p</td>
+<td style="width: 33.3109%; text-align: center;">q</td>
+<td style="width: 33.3109%; text-align: center;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy"></td>
+</tr>
+<tr>
+<td style="width: 33.3109%; text-align: center;">T</td>
+<td style="width: 33.3109%; text-align: center;">T</td>
+<td style="width: 33.3109%; text-align: center;">T</td>
+</tr>
+<tr>
+<td style="width: 33.3109%; text-align: center;">T</td>
+<td style="width: 33.3109%; text-align: center;">F</td>
+<td style="width: 33.3109%; text-align: center;">F</td>
+</tr>
+<tr>
+<td style="width: 33.3109%; text-align: center;">F</td>
+<td style="width: 33.3109%; text-align: center;">T</td>
+<td style="width: 33.3109%; text-align: center;">T</td>
+</tr>
+<tr>
+<td style="width: 33.3109%; text-align: center;">F</td>
+<td style="width: 33.3109%; text-align: center;">F</td>
+<td style="width: 33.3109%; text-align: center;">T</td>
+</tr>
+</tbody>
+</table>
+<h4><span style="color: #e67e23;"><br>Understanding Truth Tables</span></h4>
+<p>Think of an if...then statement as a rule. For example, a vending machine has the rule that if you put in a dollar, then you get a soda.</p>
+<ul>
+<li>First line; you put in a dollar (T), you get a soda (T), the rule is working properly and the statement is T.</li>
+<li>Next line; you put in a dollar (T), no soda comes (F), the rule is broken, the machine is not working properly, F.</li>
+<li>Next line; you do not put in a dollar (F), but there is a soda there when you walk by (T). This does not imply mean the machine is broken (T).&nbsp;
+<ul>
+<li>There are many reasons why the soda could be there and you cannot say the machine is not working properly.</li>
+</ul>
+</li>
+<li>Last line; you do not put in a dollar (F), you do not get a soda (F), and the machine is working properly (T).</li>
+</ul>
+<p><br>Now let's explore a geometrical example from the definitions you learned in the previous module. We will use this example in the next lesson to explore arguments and counterexamples.</p>
+<p>Rule: "If two angles are vertical, then they are congruent."</p>
+<table style="border-collapse: collapse; width: 52.7033%; height: 160px;" border="1">
+<tbody>
+<tr>
+<td style="width: 33.3109%; text-align: center;">p = two angles are vertical</td>
+<td style="width: 33.3109%; text-align: center;">q = the angles are congruent</td>
+<td style="width: 33.3109%; text-align: center;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYFNvpA0iY3305NucLI0NLIGiiQD5YqhEjpg4y1AwBvrrKXXQAAAA%3D%3D" alt="p rightwards arrow q" loading="lazy"></td>
+</tr>
+<tr>
+<td style="width: 33.3109%; text-align: center;">T</td>
+<td style="width: 33.3109%; text-align: center;">T</td>
+<td style="width: 33.3109%; text-align: center;">T</td>
+</tr>
+<tr>
+<td style="width: 33.3109%; text-align: center;">
+<p>T</p>
+<p>The angles are vertical</p>
+</td>
+<td style="width: 33.3109%; text-align: center;">
+<p>F</p>
+<p>The angles are 30 degrees and 40 degrees</p>
+</td>
+<td style="width: 33.3109%; text-align: center;">
+<p>F</p>
+<p>"If the angles are vertical, they are not congruent" is a false statement</p>
+</td>
+</tr>
+<tr>
+<td style="width: 33.3109%; text-align: center;">
+<p>F</p>
+<p>The angles are supplementary</p>
+</td>
+<td style="width: 33.3109%; text-align: center;">
+<p>T</p>
+<p>The angles are congruent</p>
+</td>
+<td style="width: 33.3109%; text-align: center;">
+<p>T</p>
+<p>"If the angles are supplementary, then the angles are congruent" is true. Supplementary angles do not have to be congruent, but they certainly could be.</p>
+</td>
+</tr>
+<tr>
+<td style="width: 33.3109%; text-align: center;">
+<p>F</p>
+<p>The angles are linear</p>
+</td>
+<td style="width: 33.3109%; text-align: center;">
+<p>F</p>
+<p>The angles are not congruent</p>
+</td>
+<td style="width: 33.3109%; text-align: center;">
+<p>T</p>
+<p>"If angles are linear, then they are not congruent" is true.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>We will explore truth tables more in the next lesson and use them to judge the validity of arguments.</p>
+<h4><br>Conclusion</h4>
+<p>Understanding the Law of Detachment and how to work with conditional statements is crucial for logical reasoning in geometry. By recognizing how all statements can be transformed into conditional statements and learning to identify hypotheses and conclusions, you can construct and interpret logical arguments more effectively. Practicing the creation and analysis of truth tables will further strengthen your ability to evaluate the truth of complex statements, building a solid foundation for more advanced geometric proofs and logical reasoning.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol>
+<li>What is a conditional statement, and how is it used in logic?</li>
+<li>How can you identify the hypothesis and conclusion in a conditional statement?</li>
+<li>How are symbols used to represent conditional statements in logic?</li>
+<li>How do you create and interpret a truth table for a conditional statement?</li>
+<li>Why is understanding conditional statements important in logical reasoning and problem-solving?</li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">2.02 &middot; Conditional Statements and Their Truth Tables</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.07 Angles and Bisectors</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Introduction to Geometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.07</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Introduction to Geometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.07</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Angles and Bisectors</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Angle: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">An angle is a figure formed by two rays sharing a common endpoint called the vertex. The rays are called the sides of the angle.</span></p>
+<p><strong>Angle Bisector</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> An angle bisector is a ray or line that divides an angle into two congruent angles, each having the same measure.</span></p>
+<p><strong>Between</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A point is said to be between two other points on a line segment if it lies on the segment connecting the two points.</span></p>
+<p><strong>Bisect</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> To bisect means to divide something into two equal parts.</span></p>
+<p><strong>Compass</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A drawing tool used to create circles or arcs. It consists of two arms: one with a pointed end to anchor at a center point and the other with a pencil to draw the circle.</span></p>
+<p><strong>Congruent</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Figures or shapes that are the same size and shape. Congruent angles have the same measure, and congruent segments have the same length.</span></p>
+<p><strong>Construction</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> The process of drawing geometric shapes, angles, or lines accurately using tools such as a compass and straightedge, without measurements.</span></p>
+<p><strong>Exterior Angle</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> An angle formed outside a polygon when one side is extended. It is adjacent to the interior angle of the polygon.</span></p>
+<p><strong>Initial Point</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> The starting point of a ray.</span></p>
+<p><strong>Interior Angle</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> An angle formed inside a polygon by two adjacent sides.</span></p>
+<p><strong>Opposite Rays</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Two rays that share the same initial point and extend in opposite directions, forming a straight line.</span></p>
+<p><strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Perpendicular Lines <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRo6m1jb6QA6QAErZAQAv3g9sSQAAAA%3D%3D" alt="perpendicular" loading="lazy">:</span></strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Perpendicular lines are two lines that intersect at a right angle (90 degrees). When two lines are perpendicular, they form four right angles at the point of intersection.</span></p>
+<p><strong>Point</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A location in space with no size or dimension, represented by a dot and usually labeled with a capital letter.</span></p>
+<p><strong>Ray</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A part of a line that starts at an initial point and extends infinitely in one direction.</span></p>
+<p><strong>Straightedge</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A tool used for drawing straight lines. Unlike a ruler, a straightedge does not have measurement markings.</span></p>
+<p><strong>Symmetry</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> When one shape becomes exactly like another shape when you move it in some way: turn, flip, or slide. A figure has symmetry if it can be divided into parts that are mirror images.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore angle relationships involving an angle bisector and the Angle Addition Postulate. Understanding these concepts is crucial for solving geometric problems and constructing precise geometric figures. We will learn the steps to construct an angle bisector using a compass and straightedge, and how to use the relationships formed by an angle bisector to find angle measures. Additionally, we will apply the Angle Addition Postulate to more complex geometric configurations.</p>
+<h4><span style="color: #e67e23;"><strong>Definitions and Concepts</strong></span></h4>
+<ol style="list-style-type: decimal;">
+<li><strong>Angle Bisector</strong>
+<ul style="list-style-type: circle;">
+<li><strong></strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Definition:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> An angle bisector is a ray or line that divides an angle into two congruent angles, each having the same measure.</span></li>
+<li><strong>Properties:</strong>
+<ul style="list-style-type: square;">
+<li>Each of the two angles formed by the bisector is congruent.</li>
+<li>The bisector creates symmetry within the angle.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Angle Addition Postulate</strong>
+<ul style="list-style-type: circle;">
+<li><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Definition:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> The Angle Addition Postulate states that if a point lies inside an angle and a ray is drawn from the vertex to that point, then the measure of the larger angle is the sum of the measures of the two smaller angles formed. Mathematically, if point D lies inside </span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AIk74HxnAAAA" alt="angle A B C" loading="lazy"><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> and </span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQywXC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtACMuWLh5AAAA" alt="stack B D with rightwards arrow on top" loading="lazy"><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> is drawn, then </span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEpl2jnBWS5w5dpwdXiMcMFihDNcuS0xRmBzBdQIfZCH7QAIUB829wAAAA%3D%3D" alt="m angle A B D plus m angle D B C equals m angle A B C" loading="lazy"><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">.</span></li>
+</ul>
+</li>
+<li><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Perpendicular Lines</strong>
+<ul style="list-style-type: circle;">
+<li><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Definition: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Perpendicular lines are two lines that intersect at a right angle (90 degrees). When two lines are perpendicular, they form four right angles at the point of intersection.</span></li>
+<li><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Properties:</span></strong>
+<ul style="list-style-type: square;">
+<li><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The intersection of perpendicular lines forms four right angles.</span></span></li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<p><br>Let's look at some examples with an angle bisector and finding angle measures.</p>
+<h4><span style="color: #b96ad9;">Example 1</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywXC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtABP7XN55AAAA" alt="stack A D with rightwards arrow on top" loading="lazy"> bisects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCWY5wlnOEJY%2ByAI7AKGzElFnAAAA" alt="angle B A C" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygUpl2jnCWc5w5bZQdXl2JsZAZh7MDCeYCfog59gBABHDJzSVAAAA" alt="m angle D A C equals 43 degree" loading="lazy">.</p>
+<p>Find <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygUpl2jnCWU4Qlj7IKjsASXXiknEAAAA%3D" alt="m angle D A B" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zygkpl2jnCWc4Qlj7IKjsA5s5b%2BXEAAAA%3D" alt="m angle B A C" loading="lazy">.</p>
+<p><span style="color: #000000;"><img id="380030" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L07IMGAngleBisector1.png" alt="MAT10M01L07IMGAngleBisector1.png" width="335" height="295" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/380030" data-api-returntype="File" loading="lazy"></span></p>
+<ul>
+<li><span style="color: #000000;">Since we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywXC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtABP7XN55AAAA" alt="stack A D with rightwards arrow on top" loading="lazy"> is a bisector, then we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCWY5wlkuUBZUuYkpTDkW%2FS5Y9DtDWPogB9oBAGmNXRCnAAAA" alt="angle B A D approximately equal to angle D A C" loading="lazy"> which means that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zygkpl2jnCWS5w5bZwdXiMcMFihDOEpQ9yrR0APn5q0LQAAAA%3D" alt="m angle B A D equals m angle D A C" loading="lazy">.</span></li>
+<li><span style="color: #000000;">We know <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygUpl2jnCWc5w5bZQdXl2JsZAZh7MDCeYCfog59gBABHDJzSVAAAA" alt="m angle D A C equals 43 degree" loading="lazy">. Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zygkpl2jnCWS5w5bZQdXl2JsZAZh7MDCeYCfog59gBACEBwb2VAAAA" alt="m angle B A D equals 43 degree" loading="lazy"> using substitution.</span></li>
+<li><span style="color: #000000;">By the angle addition postulate, we also know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zygkpl2jnCWS5w5dpwdXiMcMFihDNcuS0xRmBzBdQIfZCH7QDFlK3b9wAAAA%3D%3D" alt="m angle B A D plus m angle D A C equals m angle B A C" loading="lazy">.</span></li>
+<li><span style="color: #000000;">Using substitution, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmxjb6QMomN99OTbnCycAayM0Hc7WhLHxqbKGsTLtcICsTpsTIyAiuKNPOCSqVaecIZzkjK3dEMhGk29DSCEUATd4RyWyyrbWF%2B87CDKvv9EGhaQcAbySjRFQBAAA%3D" alt="43 degree plus 43 degree equals m angle B A C space rightwards arrow space space m angle B A C equals 86 degree" loading="lazy">.</span></li>
+</ul>
+<p><strong><span style="color: #000000;">So, we can find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zygkpl2jnCWS5w5bZQdXl2JsZAZh7MDCeYCfog59gBACEBwb2VAAAA" alt="m angle B A D equals 43 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zygkpl2jnCWc5w5bZQdXl2FmZAZh7MDCeYCfog59gBAMBue1mVAAAA" alt="m angle B A C equals 86 degree" loading="lazy">.</span></strong></p>
+<h4><span style="color: #b96ad9;"><br>Example 2</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQywPC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAAfNf6l5AAAA" alt="stack E H with rightwards arrow on top" loading="lazy"> bisects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVCWa5wlnuEJY%2ByAI7AGg7PUpnAAAA" alt="angle F E G" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2rnCWR5w5bZQdWmpecmpKUBGUX45kMyzMwFK5IEVV8AV60IV59kZGUCk9SHq9RH6wS5wgtmvD%2FKMHQDj4DhZ0wAAAA%3D%3D" alt="m angle F E H equals open parentheses 4 x minus 20 close parentheses degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5bygEpl2rnCWe5w5bZQdWmpecmpKUBGUX45kMyzMwJK5IEVV8AVa0MV59kZWkCk9SHq9RH6wS5wgtmvD%2FKMHQCis3AW0wAAAA%3D%3D" alt="m angle H E G equals open parentheses 2 x plus 18 close parentheses degree" loading="lazy">.</p>
+<p>Find the exact measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVCWa5wlkeEJY%2ByAI7AF3uTW1nAAAA" alt="angle F E H" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadB5CVCWa5wlnuEJY%2ByAI7AJvY95BnAAAA" alt="angle H E G" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVCWa5wlnuEJY%2ByAI7AGg7PUpnAAAA" alt="angle F E G" loading="lazy">.</p>
+<p><span style="color: #000000;"><img id="380029" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L07IMGAngleBisector2.png" alt="MAT10M01L07IMGAngleBisector2.png" width="439" height="297" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/380029" data-api-returntype="File" loading="lazy"></span></p>
+<ul>
+<li><span style="color: #000000;">We know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQywPC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAAfNf6l5AAAA" alt="stack E H with rightwards arrow on top" loading="lazy"> is an angle bisector. Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVCWa5wlkeUBZUuYkpTDkW%2FR5Y9LtDWPogB9oBABB6x7inAAAA" alt="angle F E H approximately equal to angle H E G" loading="lazy"> this means that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2rnCWR5w5bZwdXiM8MBihDuEpQ9yrR0AmRryAbQAAAA%3D" alt="m angle F E H equals m angle H E G" loading="lazy">.</span></li>
+<li><span style="color: #000000;">Using substitution, we can write an equation using the algebraic expressions representing the angle measures.</span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAL1USw6CMBC9CqmJG6IVdCEKTXSth0CsSqQdA03K8R0BBWNFjJ%2FN5DUd5n06wRehOli5SGQWkINSpxmlWuuhHg8h3VPH86Z0jS1FWa8I88WOy4hvEaSgsUo28SlWX8QsRxQjAjZABMWtOyqvadlP6%2B%2BB9Xv5cjSvWoEFFXpgcA0M9o3BmXZkyE5hxK0klnyT8vAYEMn15UToGz4aOrsKaye%2BIzHMQwuLRki%2FO7bJeBGdSfeL6LqG80WDtknRpxNa5eMiJpBxS4IKVQwyIBtQCgR5mlod0Pi21tWU7s%2Fwt6WpKVuVmQ063tUg%2FlvYGXHHGJKKBAAA" alt="open parentheses 4 x minus 20 close parentheses degree equals open parentheses 2 x plus 18 close parentheses degree
+4 x minus 20 equals 2 x plus 18
+minus 2 x space space space space space space space minus 2 x
+2 x minus 20 equals 18
+space space space space space plus 20 space space space plus 20
+bottom enclose 2 x equals 38 end enclose
+2 space space space space space space space 2
+x equals 19" loading="lazy"></span></li>
+<li><span style="color: #000000;">Now, that we know the value of x, we can substitute this value into the expressions to find the measures of the angles.</span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyh0pl2rnCWR5w5bZQdWmpecmpKUBGUX45kMyzMwJK5IEVV8AVa0MV59kZWkCk9SHq9RH6wS5wgtuPsAFhJFwt0BxLmDlIBmBag2KMMUKQgEpTM7ggsqP0QSFsBwCHUT%2FPaAEAAA%3D%3D" alt="m angle G E H equals open parentheses 2 x plus 18 close parentheses degree equals 2 open parentheses 19 close parentheses plus 18 equals 38 plus 18 equals 56 degree" loading="lazy"></span></li>
+<li><span style="color: #000000;">Using the algebraic expression representing the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCWa5wlkeEJY%2ByAI7AK5%2Bv1tnAAAA" alt="angle G E H" loading="lazy">, we find that the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCWa5wlkeEJY%2ByAI7AK5%2Bv1tnAAAA" alt="angle G E H" loading="lazy"> is 56 degrees.</span></li>
+<li><span style="color: #000000;">Since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVCWa5wlkeUBZUuYkpTDkW%2FR5Y9LtDWPogB9oBABB6x7inAAAA" alt="angle F E H approximately equal to angle H E G" loading="lazy">, we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2rnCWR5w5bZQdXl2pmZAZh7MDCeYCfog59gBAArmBrSVAAAA" alt="m angle F E H equals 56 degree" loading="lazy">.</span></li>
+<li><span style="color: #000000;">Since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQywPC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAAfNf6l5AAAA" alt="stack E H with rightwards arrow on top" loading="lazy"> is an angle bisector, we also know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2rnCWe5w5bZwdSQa4QFXrk2MER5EuSLPztQMyMyDmeEENwFhDT41CHMMDY2wKtIHha4dAAclUntkAQAA" alt="m angle F E G equals m angle F E H plus m angle H E G equals 56 degree plus 56 degree equals 112 degree" loading="lazy">.</span></li>
+</ul>
+<p><strong><span style="color: #000000;">So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2rnCWR5w5bZQdXl2pmZAZh7MDCe4Cfl2OnAWUMIRyWg8tnpgsdWdHFv1QcFhBwBtuNRPFQEAAA%3D%3D" alt="m angle F E H equals 56 degree comma space m angle H E G equals 56 degree comma" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2rnCWe5w5bZQdXl2hoZGQHYezBAnmBH6IPfYAQCtTza0lgAAAA%3D%3D" alt="m angle F E G equals 112 degree" loading="lazy">.</span></strong></p>
+<h4><span style="color: #b96ad9;"><br>Example 3</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadN5CVCWZ5wlleEJY%2ByAI7AEXrKYxnAAAA" alt="angle K I J" loading="lazy"> where point M is inside and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadN5CVCWZ5wlm%2BUBZUuYkpTDkW%2Fb5Y9HtBWPogB9oBAH4cArSnAAAA" alt="angle K I M approximately equal to angle M I J" loading="lazy">.</p>
+<p>What is true about <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdroA0kQyxPC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAIp7hcF5AAAA" alt="stack M I with rightwards arrow on top" loading="lazy">?</p>
+<p><span style="color: #000000;"><img id="380031" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L07IMGAngleBisector3.png" alt="MAT10M01L07IMGAngleBisector3.png" width="444" height="219" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/380031" data-api-returntype="File" loading="lazy"></span></p>
+<ul>
+<li><span style="color: #000000;">Since the two smaller angles that make up <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadN5CVCWZ5wlleEJY%2ByAI7AEXrKYxnAAAA" alt="angle K I J" loading="lazy"> are congruent, then we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdroA0kQyxPC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAIp7hcF5AAAA" alt="stack M I with rightwards arrow on top" loading="lazy"> is an angle bisector.</span></li>
+</ul>
+<h4><span style="color: #b96ad9;"><br>Example 4</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdjoA0kQKxjC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAOgFO1R5AAAA" alt="stack P S with rightwards arrow on top" loading="lazy"> bisects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadP5CVCWYFwFmBEJY%2ByAI7AE6elZ5nAAAA" alt="angle O P Q" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdvoA0kQyw%2FC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtAEyScyt5AAAA" alt="stack O N with left right arrow on top" loading="lazy"> is a straight line.</p>
+<p>Find the measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdMJCVCWYFwFmBUFa%2BnQ5UHVijI1wbFnP8yTEn0y4RrjgPzkqBayNkaSAWS4MgLH1Q6NgBAM136K4kAQAA" alt="angle S P Q comma space angle O P Q comma space a n d space angle Q P R" loading="lazy">.</p>
+<p><span style="color: #000000;"><img id="380034" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L07IMGAngles.png" alt="MAT10M01L07IMGAngles.png" width="589" height="268" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/380034" data-api-returntype="File" loading="lazy"></span></p>
+<ul>
+<li><span style="color: #000000;">We can begin with finding the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdMJCVCWYFwFmBEJY%2ByAI7AOlfcfBnAAAA" alt="angle S P Q" loading="lazy">. Since we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdjoA0kQKxjC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAOgFO1R5AAAA" alt="stack P S with rightwards arrow on top" loading="lazy"> bisects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadP5CVCWYFwFmBEJY%2ByAI7AE6elZ5nAAAA" alt="angle O P Q" loading="lazy">, then we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadP5CVCWYFwFnBUBZUuYkpTDkW%2FcFY9AdCWPogB9oBAEGSPZanAAAA" alt="angle O P S approximately equal to angle S P Q" loading="lazy">.</span></li>
+<li><span style="color: #000000;">Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhkpl2gXAWYFw5bZQdXl2RpZAZh7MDCeYCfog59gBABlGccaVAAAA" alt="m angle S P Q equals 29 degree" loading="lazy">.</span></li>
+<li><span style="color: #000000;">Next, we can find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadP5CVCWYFwFmBEJY%2ByAI7AE6elZ5nAAAA" alt="angle O P Q" loading="lazy">. We know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5byh0pl2gXAWcFw5dpwdXiMCMZiRCBcuS0xRmBzBdQIfZCH7QBPuoFd9wAAAA%3D%3D" alt="m angle O P S plus m angle S P Q equals m angle O P Q" loading="lazy">.</span></li>
+<li><span style="color: #000000;">Using substitution, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5byh0pl2gXAWYFw5bZQdXl2RkBWHpCVlpqXnJoCZBTll0MkLKEyYMOdYEbrQxToIzQgm2ZqgUMT0NF2AMUdX8LjAAAA" alt="m angle O P Q equals 2 open parentheses 29 degree close parentheses equals 58 degree" loading="lazy"></span></li>
+<li><span style="color: #000000;">Last, we can find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdIJCVCWYFwFlBEJY%2ByAI7AMESXiBnAAAA" alt="angle Q P R" loading="lazy">. Since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdvoA0kQyw%2FC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtAEyScyt5AAAA" alt="stack O N with left right arrow on top" loading="lazy"> is a straight line, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadP5CVCWYFwFl%2BEJY%2ByAI7AKHt4g1nAAAA" alt="angle O P N" loading="lazy"> is a straight angle that equals <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGFgY2%2BkDaJjffTk25wsnAGsjNtwMSQEV2ALOIhv9TAAAA" alt="180 degree" loading="lazy">.</span></li>
+<li><span style="color: #000000;">We can use the angle addition postulate to write the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGljb6QMomN99OTbnCycAayM0Hc7WhLGLUZNpVAFmZBIwxxGWMLVyNoYUBVkX6IL%2FZAQBVgQ8K4gAAAA%3D%3D" alt="29 degree plus 29 degree plus x degree plus 21 degree equals 180 degree" loading="lazy"> where x represents the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdIJCVCWYFwFlBEJY%2ByAI7AMESXiBnAAAA" alt="angle Q P R" loading="lazy">.</span></li>
+<li><span style="color: #000000;">Using the equation, we can combine the measures we do know and isolate x to find the missing measure.</span></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGljb6QMomN99OTbnCycAayM0Hc7WhLGLUZNpVAFmZBIwxxGWMLVyNoYUBdkXFBYnJqQo5mXmpSUWpidm2Snmp5SCekj5YnzklTqTU%2Bnw7XbgJqA5xRLJlcHKxuByvX5GDESncDLDHrT4oSdoBANdgUiiZAgAA" alt="29 degree plus 29 degree plus x degree plus 21 degree equals 180 degree
+79 degree plus x degree equals 180 degree
+minus 79 space space space space space space space space space space space minus 79
+x equals 101 degree" loading="lazy"></li>
+</ul>
+<p>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhkpl2gXAWYFw5bZQdXl2RpZAZh7MDCeYCfog59gBABlGccaVAAAA" alt="m angle S P Q equals 29 degree" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5byh0pl2gXAWYFw5bZQdXl2phZAZh7MDCeYCfog59gBACRK9vSVAAAA" alt="m angle O P Q equals 58 degree" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhEpl2gXAWUFw5bZQdXl2hgaGQHYezBAnmBH6IPfYAQAoBY6NlgAAAA%3D%3D" alt="m angle Q P R equals 101 degree" loading="lazy">.</p>
+<h4><span style="color: #b96ad9;"><br>Example 5</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKxTKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4ONQgiYeRoCpVAtyAcbkEUWRbog7xoBwCLLwvw6QAAAA%3D%3D" alt="stack T U space with left right arrow on top perpendicular stack W Z space with left right arrow on top" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywPKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4OMUgf5AI7ALSmo9iIAAAA" alt="stack G H space with left right arrow on top" loading="lazy"> interesects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKxTKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4OMUgf5AI7AEl4SAmIAAAA" alt="stack T U space with left right arrow on top" loading="lazy"> at point V, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdnoA0kQKxzKyrdTU65wNLAGcvPtgAREJVjUyNDSCC4OMUgf5AI7AEBJo4eIAAAA" alt="stack V W space with rightwards arrow on top" loading="lazy"> bisects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCWaFwVkREJY%2ByAI7AAVnL5hnAAAA" alt="angle G V X" loading="lazy">.</p>
+<p>Find the measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdKJCVCWaFwVnuEJY%2ByAI7AL42dr9nAAAA" alt="angle U V G" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdOJCVCWaFwVkREJY%2ByAI7ALdk5EFnAAAA" alt="angle W V X" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdBJCVCWaFwVkeEJY%2ByAI7AG2x2xlnAAAA" alt="angle X V H" loading="lazy">. What is true about <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdnoA0kQKwTKyrdTU65wNLAGcvPtgAREJVjUyNDSCC4OMUgf5AI7AJDcpgOIAAAA" alt="stack V T space with rightwards arrow on top" loading="lazy">?</p>
+<p><span style="color: #000000;"><img id="380047" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L07IMGAngles2.png" alt="MAT10M01L07IMGAngles2.png" width="354" height="310" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/380047" data-api-returntype="File" loading="lazy"></span></p>
+<ul>
+<li><span style="color: #000000;">We can begin with the given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKxTKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4ONQgiYeRoCpVAtyAcbkEUWRbog7xoBwCLLwvw6QAAAA%3D%3D" alt="stack T U space with left right arrow on top perpendicular stack W Z space with left right arrow on top" loading="lazy">. This tells us that these two lines form right angles. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdKJCVCWaFwVnhEJY%2ByAI7AGSQcQtnAAAA" alt="angle U V W" loading="lazy"> is a right angle which means its measure equals <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaWBjb6QMomN99OTbnCycAayM23AxJANXYAgJmUllIAAAA%3D" alt="90 degree" loading="lazy">.</span></li>
+<li><span style="color: #000000;">So, we can use angle addition and the right angle to set up an equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhUpl2oXBWe5w5dpwdXiMcMdiRDhcuS0xRmBzBdQIfZCH7QB3NpgR9wAAAA%3D%3D" alt="m angle U V G plus m angle G V W equals m angle U V W" loading="lazy">. Substitute the information we have and a variable for the unknown.</span></li>
+<li><span style="color: #000000;">We get the equation&nbsp;</span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3304byMoHsvLsTE2AzDywoC1c0NIAIqgPssUOAImGFcVsAAAA" alt="x plus 54 equals 90" loading="lazy">. Solve for x to find that x=36. This tells us that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhUpl2oXBWe5w5bZQdXl2xmZAZh7MDCeYCfog59gBAL%2BvCJ6VAAAA" alt="m angle U V G equals 36 degree" loading="lazy">.</li>
+<li>Next, we can use the given that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywPKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4OMUgf5AI7ALSmo9iIAAAA" alt="stack G H space with left right arrow on top" loading="lazy"> intersects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKxTKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4OMUgf5AI7AEl4SAmIAAAA" alt="stack T U space with left right arrow on top" loading="lazy"> to determine that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdKJCVCWaFwVnuUBZYuSOS4kS4kjw4KwW7YixWeWCxKgTC0gf5xQ4AQsAXJdIAAAA%3D" alt="angle U V G space a n d space angle H V T" loading="lazy"> are vertical angles. Vertical angles are congruent which means their measures are equal.</li>
+<li>This tells us that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5bygEpl2oXBWSFw5bZQdXl2xmZAZh7MDCeYCfog59gBAFeAf1iVAAAA" alt="m angle H V T equals 36 degree" loading="lazy">. (Note: This was not one of the angle measures we were asked to find, but it is part of a larger angle that we were asked to find.)</li>
+<li>Since we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdnoA0kQKxzKyrdTU65wNLAGcvPtgAREJVjUyNDSCC4OMUgf5AI7AEBJo4eIAAAA" alt="stack V W space with rightwards arrow on top" loading="lazy"> bisects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCWaFwVkREJY%2ByAI7AAVnL5hnAAAA" alt="angle G V X" loading="lazy">, we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCWaFwVnhUBZUuYkpTDkW%2FeFY9EdAWPogB9oBAEV4VNenAAAA" alt="angle G V W approximately equal to angle W V X" loading="lazy">. This tells us that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKh0pl2oXBWRFw5bZQdXl2piZAZh7MDCeYCfog59gBAD0LS16VAAAA" alt="m angle W V X equals 54 degree" loading="lazy">.</li>
+<li>Since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKxTKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4OMUgf5AI7AEl4SAmIAAAA" alt="stack T U space with left right arrow on top" loading="lazy"> is a straight line, then we can find <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5aKgEpl2oXBWSEQlj7IKjsAC9Mvn3EAAAA%3D" alt="m angle X V T" loading="lazy"> by subtracting the other 3 angles along <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKxTKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4OMUgf5AI7AEl4SAmIAAAA" alt="stack T U space with left right arrow on top" loading="lazy"> from 180 since a straight line is a straight angle.</li>
+<li>This tells us that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5aKgEpl2oXBWSFw5bZQdXl2hhYGQHYeWFQXLmoEFUtLzUtOTQELmZpAxPQRgsg6jM3gxthiEwQ60AnmPH2QX%2B0AaM%2BXgfIAAAA%3D" alt="m angle X V T equals 180 minus 2 open parentheses 54 close parentheses minus 36 equals 36 degree" loading="lazy">.</li>
+<li>To find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdBJCVCWaFwVkeEJY%2ByAI7AG2x2xlnAAAA" alt="angle X V H" loading="lazy">, we can add together the measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdBJCVCWaFwVkhUBZYuSOS4kS4kjw4KwW7YixWeeC2Sh%2FkFzsA6gk8MtIAAAA%3D" alt="angle X V T space a n d space angle H V T" loading="lazy"> to find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5bygEpl2oXBWRFw5bZQdXl2xmZAZh5YUBubIEKluRFcEGibE8wufZDD7QAk4FQrvwAAAA%3D%3D" alt="m angle H V X equals 36 plus 36 equals 72 degree" loading="lazy">.</li>
+<li>Last, since the measures of&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdBJCVCWaFwVkhUBZYuSOS4kS4kjw4KwW7YixWeeC2Sh%2FkFzsA6gk8MtIAAAA%3D" alt="angle X V T space a n d space angle H V T" loading="lazy"> both are equal <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGZjb6QMomN99OTbnCycAayM23AxJANXYAJOD7%2B1IAAAA%3D" alt="36 degree" loading="lazy">, we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadB5CVCWaFwVkhUBZUuYkpTDkW%2FSFY9EdAWPogB9oBAAN3NZ2nAAAA" alt="angle H V T approximately equal to angle T V X" loading="lazy">. This means that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdnoA0kQKwTKyrdTU65wNLAGcvPtgAREJVjUyNDSCC4OMUgf5AI7AJDcpgOIAAAA" alt="stack V T space with rightwards arrow on top" loading="lazy"> is an angle bisector.</li>
+</ul>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhUpl2oXBWe5w5bZQdXl2xmZAZh7MDCeYCfog59gBAL%2BvCJ6VAAAA" alt="m angle U V G equals 36 degree" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKh0pl2oXBWRFw5bZQdXl2piZAZh7MDCeYCfog59gBAD0LS16VAAAA" alt="m angle W V X equals 54 degree" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5aKgEpl2oXBWR5w5bZQdXl25kZAZh7MDCeYCfog59gBAFToUF2VAAAA" alt="m angle X V H equals 72 degree" loading="lazy">. We can state that&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdnoA0kQKwTKyrdTU65wNLAGcvPtgAREJVjUyNDSCC4OMUgf5AI7AJDcpgOIAAAA" alt="stack V T space with rightwards arrow on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdBJCVCWaFwVkeEJY%2ByAI7AG2x2xlnAAAA" alt="angle X V H" loading="lazy">.</p>
+<h4><br><span style="color: #e67e23;"><strong>Constructing an Angle Bisector</strong></span></h4>
+<p><strong>Tools Needed:</strong></p>
+<ul>
+<li>Compass</li>
+<li>Straightedge</li>
+<li>Pencil</li>
+</ul>
+<p><strong>Steps for Construction:</strong></p>
+<ol>
+<li>
+<p><strong>Draw an Arc:</strong></p>
+<ul>
+<li>Place the compass point at the vertex of the angle and draw an arc that intersects both sides of the angle. Label the points of intersection point D and point E.</li>
+</ul>
+</li>
+<li>
+<p><strong>Draw Arcs from the Intersection Points:</strong></p>
+<ul>
+<li>Without changing the compass width, place the compass point on point D and draw an arc within the interior of the angle.</li>
+<li>Repeat the same process from point E, ensuring that this second arc intersects the first arc. Label the intersection of these two arcs as G.</li>
+</ul>
+</li>
+<li>
+<p><strong>Draw the Angle Bisector:</strong></p>
+<ul>
+<li>Use the straightedge to draw a ray from the vertex F through point G. This ray is the bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVCWa5wVmuEJY%2ByAI7APiWYTFnAAAA" alt="angle D F E" loading="lazy">.</li>
+</ul>
+</li>
+<li>
+<p><strong>Label the Points:</strong></p>
+<ul>
+<li>Label all relevant points and indicate that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVCWa5wVnuUBZUuYkpTDkW%2Fa649euDHGgHACRpMhinAAAA" alt="angle D F G approximately equal to angle E F G" loading="lazy">.</li>
+</ul>
+</li>
+</ol>
+<p>Other information that can be determined:</p>
+<ul>
+<li>Point G is equidistant from Point D and Point E as well as Point F.</li>
+<li>The sum of the two smaller angles equals the original angle or double one of the smaller angles equals the original angle.</li>
+</ul>
+<p>Video of constructing an angle bisector.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT10M01L07VIDAnlgeBisectorConsExample" src="https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1/MAT10M01L07VIDAnlgeBisectorConsExample.mp4">Your browser cannot play this video.</video></p>
+<p>Final image of the construction showing an angle bisector.</p>
+<p><img id="339777" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L07IMGAngleBisectorConstExample.jpg" alt="MAT10M01L07IMGAngleBisectorConstExample.jpg" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/339777" data-api-returntype="File" loading="lazy"></p>
+<h4><br>Conclusion</h4>
+<p>Understanding angle bisectors and the Angle Addition Postulate is crucial for solving geometric problems and constructing accurate geometric figures. By mastering these concepts, you can apply them to various geometric configurations and real-world contexts. Practice constructing angle bisectors and using the Angle Addition Postulate to enhance your problem-solving skills and deepen your understanding of geometry.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol>
+<li>What properties do angle bisectors possess, and how are they used in geometric constructions?</li>
+<li>How do angle bisectors relate to the concepts of symmetry and congruence within shapes?</li>
+<li><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">What are some real-world applications of angle bisectors, and how do they prove useful in various fields?</span></li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.07 &middot; Angles and Bisectors</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

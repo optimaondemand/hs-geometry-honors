@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.08 Using Triangle Congruency in Proofs</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Triangle Relationships and Congruency</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.08</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Triangle Relationships and Congruency</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.08</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Using Triangle Congruency in Proofs</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Alternate Interior Angles</strong>: Angles that are on opposite sides of a transversal and inside two parallel lines. These angles are congruent when the lines are parallel.</p>
+<p><strong>Angle-Angle-Side (AAS)</strong>: A triangle congruence postulate stating that if two angles and a non-included side of one triangle are congruent to two angles and the corresponding non-included side of another triangle, then the triangles are congruent.</p>
+<p><strong>Angle Bisector</strong>: A line or segment that divides an angle into two equal parts.</p>
+<p><strong>Angle-Side-Angle (ASA)</strong>: A triangle congruence postulate stating that if two angles and the included side of one triangle are congruent to two angles and the included side of another triangle, then the triangles are congruent.</p>
+<p><strong>Base Angles</strong>: In an isosceles triangle, the two angles adjacent to the base, which are congruent.</p>
+<p><strong>Congruent Triangles</strong>: Triangles that have the same size and shape, meaning their corresponding sides and angles are congruent.</p>
+<p><strong>Congruent Parts</strong>: Sides or angles that are equal in measure.</p>
+<p><strong>Congruent Parts of Congruent Triangles are Congruent (CPCTC)</strong>: A theorem stating that if two triangles are proven congruent, then all of their corresponding sides and angles are also congruent.</p>
+<p><strong>Equilateral Triangle</strong>: A triangle with all three sides equal in length, and all three angles equal, each measuring <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><msup><mn>0</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">60^\circ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord">6</span><span class="mord">0<span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist"><span><span class="sizing reset-size6 size3 mtight"><span class="mbin mtight">∘</span></span></span></span></span></span></span></span></span></span></span>.</p>
+<p><strong>Hypotenuse</strong>: The longest side of a right triangle, opposite the right angle.</p>
+<p><strong>Hypotenuse-Leg (HL) Theorem</strong>: A theorem that states if the hypotenuse and one leg of one right triangle are congruent to the hypotenuse and one leg of another right triangle, then the triangles are congruent.</p>
+<p><strong>Included Angle</strong>: The angle formed between two sides of a triangle.</p>
+<p><strong>Included Side</strong>: The side of a triangle that is located between two given angles.</p>
+<p><strong>Intersecting</strong>: Lines or segments that cross or meet at a point.</p>
+<p><strong>Isosceles Triangle</strong>: A triangle that has at least two sides of equal length, with the angles opposite those sides (base angles) being congruent.</p>
+<p><strong>Leg</strong>: In a right triangle, the two shorter sides that form the right angle. In an isosceles triangle, it refers to the two congruent sides.</p>
+<p><strong>Midpoint</strong>: The point on a line segment that divides it into two equal parts.</p>
+<p><strong>Parallel Lines</strong>: Lines in a plane that never intersect and are always the same distance apart.</p>
+<p><strong>Perpendicular Bisector</strong>: A line or segment that is perpendicular to a segment and divides it into two equal parts.</p>
+<p><strong>Perpendicular Lines</strong>: Two lines that intersect to form right angles (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaWBjb6QMomN99OTbnCycAayM23AxJANXYAgJmUllIAAAA%3D" alt="90 degree" loading="lazy">).</p>
+<p><strong>Proof</strong>: A logical sequence of statements and reasons used to demonstrate the truth of a geometric proposition or theorem.</p>
+<p><strong>Side-Angle-Side (SAS)</strong>: A triangle congruence postulate stating that if two sides and the included angle of one triangle are congruent to two sides and the included angle of another triangle, then the triangles are congruent.</p>
+<p><strong>Side-Side-Side (SSS)</strong>: A triangle congruence postulate stating that if all three sides of one triangle are congruent to all three sides of another triangle, then the triangles are congruent.</p>
+<p><strong>Vertical Angle Theorem</strong>: A theorem stating that vertical angles (the angles opposite each other when two lines intersect) are congruent.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore how to write proofs using congruent triangles to prove other geometric properties such as midpoints, perpendicular lines, and parallel lines. You will apply knowledge from the first module of the course, where you learned about angles, line segments, bisectors, midpoints, and parallel lines cut by a transversal, along with triangle congruence theorems such as <strong>SSS</strong>, <strong>SAS</strong>, <strong>ASA</strong>, <strong>AAS</strong>, and <strong>HL</strong>. These concepts will guide you through the steps of constructing formal two-column or flow proofs, allowing you to prove new properties by showing that triangles are congruent.</p>
+<h4><br><span style="color: #843fa1;"><strong>Using Triangle Congruence in Proofs</strong></span></h4>
+<h4>Step 1: Identify the Given Information and Diagram</h4>
+<p>When starting a proof, the first step is to identify the <strong>given information</strong>. This typically includes side lengths, angles, or geometric properties such as a midpoint or a perpendicular bisector. It’s also essential to <strong>draw a diagram</strong> based on the given information and label the key components, such as congruent angles or sides, and intersections of lines.</p>
+<h4><br>Step 2: Identify the Triangles to Prove Congruent</h4>
+<p>Next, focus on identifying the triangles in the diagram that you want to prove congruent. Use the given information about sides and angles to see if you can apply one of the triangle congruence theorems (<strong>SSS</strong>, <strong>SAS</strong>, <strong>ASA</strong>, <strong>AAS</strong>, <strong>HL</strong>) to prove that the two triangles are congruent.</p>
+<h4>Step 3: Apply a Triangle Congruence Theorem</h4>
+<p>Once you’ve gathered enough information, apply the appropriate triangle congruence theorem to prove the triangles are congruent. For example:</p>
+<ul>
+<li><strong>SSS</strong>: Use this if you can show all three sides are congruent.</li>
+<li><strong>SAS</strong>: Use this if two sides and the included angle are congruent.</li>
+<li><strong>ASA</strong>: Use this if two angles and the included side are congruent.</li>
+</ul>
+<h4><br>Step 4: Use CPCTC to Prove Other Parts</h4>
+<p>Once you’ve proven two triangles are congruent, you can use <strong>Corresponding Parts of Congruent Triangles are Congruent (CPCTC)</strong> to prove other geometric relationships, such as midpoints, perpendicular lines, or angles. This means that all corresponding sides and angles of the congruent triangles must also be congruent.</p>
+<h4><br><span style="color: #e67e23;">Example 1</span></h4>
+<p><img id="494698" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L08IMGProof1.png" alt="MAT10M03L08IMGProof1.png" width="344" height="320" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/494698" data-api-returntype="File" loading="lazy"></p>
+<p>Given:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyw3C0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ee6kmacP8oAdAF%2FDmrPHAAAA" alt="stack E F with bar on top approximately equal to stack G F with bar on top" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadK5CVCWZ5wFluEJY%2ByAI7AJlbKldnAAAA" alt="angle E H F" loading="lazy"> is a right angle</li>
+</ul>
+<p><br>Prove:</p>
+<p><em>H</em> is a midpoint</p>
+<h4><br><br><br><br><br><br>Proof - Flow Proof</h4>
+<p><img id="494728" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L08IMGLessonProof1Ans.png" alt="MAT10M03L08IMGLessonProof1Ans.png" width="647" height="647" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/494728" data-api-returntype="File" loading="lazy"></p>
+<h4><br><br><span style="color: #e67e23;">Example 2</span></h4>
+<p><img id="494699" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L08IMGLessonEx2.png" alt="MAT10M03L08IMGLessonEx2.png" width="525" height="283" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/494699" data-api-returntype="File" loading="lazy"></p>
+<p>Given</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCWY5wllOUBZUuYkpTDkW%2FS649euDHGgHAGI5jlGnAAAA" alt="angle C A B approximately equal to angle D A B" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCWY5wVmOUBZUuYkpTDkW%2FS649euDHGgHACPJly6nAAAA" alt="angle C B A approximately equal to angle D B A" loading="lazy"></li>
+</ul>
+<p><br>Prove</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5w1muUBZEuZGJKUw5Xv0u6Pr1QQ60AwBXjaSFpwAAAA%3D%3D" alt="triangle A C E approximately equal to triangle A D E" loading="lazy"></p>
+<h4><br><br><br><br><br>Proof - Two-Column</h4>
+<table style="border-collapse: collapse; width: 47.7897%; height: 130px;" border="1">
+<tbody>
+<tr>
+<td style="width: 49.9664%;"><strong>Statements</strong></td>
+<td style="width: 49.9664%;"><strong>Reasons</strong></td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCWY5wllOUBZUuYkpTDkW%2FS649euDHGgHAGI5jlGnAAAA" alt="angle C A B approximately equal to angle D A B" loading="lazy"></td>
+<td style="width: 49.9664%;">1. Given</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCWY5wVmOUBZUuYkpTDkW%2FS649euDHGgHACPJly6nAAAA" alt="angle C B A approximately equal to angle D B A" loading="lazy"></td>
+<td style="width: 49.9664%;">2. Given</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqASF5umDPGAHAIJZHG%2FHAAAA" alt="stack A B with bar on top approximately equal to stack A B with bar on top" loading="lazy"></td>
+<td style="width: 49.9664%;">3. Reflexive Property</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">4. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5w1lOUBZEuZGJKUw5Xv0u6Pr1QQ60AwCKHMjQpwAAAA%3D%3D" alt="triangle A C B approximately equal to triangle A D B" loading="lazy"></td>
+<td style="width: 49.9664%;">4. ASA Congruence Postulate</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">5. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqARu81yIMU8f5AE7AFpmLZHHAAAA" alt="stack A C with bar on top approximately equal to stack A D with bar on top" loading="lazy"></td>
+<td style="width: 49.9664%;">5. CPCTC</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">6. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqASF5umDPGAHACm9LNLHAAAA" alt="stack A E with bar on top approximately equal to stack A E with bar on top" loading="lazy"></td>
+<td style="width: 49.9664%;">6. Reflexive Property</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">7. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5w1muUBZEuZGJKUw5Xv0u6Pr1QQ60AwBXjaSFpwAAAA%3D%3D" alt="triangle A C E approximately equal to triangle A D E" loading="lazy"></td>
+<td style="width: 49.9664%;">7. SAS Congruence Postulate</td>
+</tr>
+</tbody>
+</table>
+<h4><br>Conclusion</h4>
+<p>In this lesson, we explored how to use congruent triangles to prove other geometric properties, such as midpoints, perpendicular lines, and parallel lines. By applying triangle congruence theorems like <strong>SSS</strong>, <strong>SAS</strong>, <strong>ASA</strong>, <strong>AAS</strong>, and <strong>HL</strong>, you can establish congruence between triangles and then use <strong>CPCTC</strong> to prove specific segment and angle properties. Mastering these techniques will allow you to confidently construct geometric proofs and deepen your understanding of the relationships between angles, line segments, and triangles.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can triangle congruence postulates and theorems be used to prove angle relationships and segment properties in triangles?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. What are the steps to writing a geometric proof, and how do you justify each step using triangle congruence?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. Why is it important to prove corresponding parts of congruent triangles are congruent (CPCTC) when completing a proof?</span></p>
+<p>4. How can technology and visual aids such as geometry software and VR help in understanding the steps involved in proving triangle congruence and its applications?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.08 &middot; Using Triangle Congruency in Proofs</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

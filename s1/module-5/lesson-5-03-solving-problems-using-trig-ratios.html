@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.03 Solving Problems Using Trig Ratios</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Trigonometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.03</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Trigonometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.03</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Solving Problems Using Trig Ratios</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>30-60-90 Triangle</strong>: A special right triangle where the angles measure 30°, 60°, and 90°, and the sides are in the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMoHsooLi0rAUsYQKX2YCEJJnp0RTA5olB0AaGR7RHkAAAA%3D" alt="1 colon square root of 3 colon 2" loading="lazy">.</p>
+<p><strong>45-45-90 Triangle</strong>: A special right triangle where the angles measure 45°, 45°, and 90°, and the sides are in the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGNvpA0iY3384KyMrHIVZcWFQCljKCSOlDRfRBVtoBAJjW%2FSd5AAAA" alt="1 colon 1 colon square root of 2" loading="lazy">.</p>
+<p><strong>Adjacent Side</strong>: The side of a right triangle that forms one of the acute angles and is not the hypotenuse.</p>
+<p><strong>Angle of Depression</strong>: The angle formed by a horizontal line and a line of sight downward to an object.</p>
+<p><strong>Angle of Elevation</strong>: The angle formed by a horizontal line and a line of sight upward to an object.</p>
+<p><strong>Cosine (cos)</strong>: A trigonometric ratio defined as the length of the adjacent side divided by the hypotenuse in a right triangle.</p>
+<p><strong>Hypotenuse</strong>: The longest side of a right triangle, located opposite the right angle.</p>
+<p><strong>Inverse Trigonometric Function</strong>: A function used to calculate an angle when a trigonometric ratio is known, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLTLjm%2F2EYfSNvkFuWXA8l8O10gPx%2FIyrMzBLLy7IAEWEofokcfZJcdAElzcKRyAAAA" alt="cos to the power of negative 1 end exponent" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAACWNQQ6AIAwEv2K4S0O8iMG%2BQB%2FhSUgsEMDU51vxMp3Ntqmjo%2FnhoSvWVfnW8gLAzJonncoJxtoZdlnp2DeFjuqdhQFriA5kOiqJhQlHyUksohGLKOgV%2FDfw%2FcIXpFmmcnIAAAA%3D" alt="sin to the power of negative 1 end exponent" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAACWNQQ6AIAwEv2K4S0O8iMG%2BQB7BSUwsEMDU51v1Mp3Ntqmj0ONw05naqmLvZQFgZs2TznUHY%2B0MXlY%2B%2BE2ho3YV4YE9JAcyHdXMwoyj5CyW0IglFHwV%2FDfw%2FsIHZA2BkXIAAAA%3D" alt="tan to the power of negative 1 end exponent" loading="lazy">.</p>
+<p><strong>Opposite Side</strong>: The side of a right triangle directly across from the angle of interest.</p>
+<p><strong>Sine (sin)</strong>: A trigonometric ratio defined as the length of the opposite side divided by the hypotenuse in a right triangle.</p>
+<p><strong>Tangent (tan)</strong>: A trigonometric ratio defined as the length of the opposite side divided by the adjacent side in a right triangle.</p>
+<p><strong>Trigonometric Ratios</strong>: Ratios of the lengths of two sides of a right triangle, including sine, cosine, and tangent.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore how to use trigonometric ratios to find missing sides or angles in a triangle. You will learn how to solve a triangle completely, finding all its unknown sides and angles using only sine, cosine, and tangent. This foundational skill will prepare you for applying the Pythagorean Theorem and solving more complex problems in future lessons.</p>
+<h4><br><span style="color: #843fa1;"><strong>Solving Triangles with Trigonometric Ratios</strong></span></h4>
+<h4>Step-by-Step Process:</h4>
+<ol>
+<li><strong>Identify the Given Information</strong>: Determine which side lengths or angles are provided.</li>
+<li><strong>Label the Triangle</strong>: Identify the opposite, adjacent, and hypotenuse sides relative to the angle of interest.</li>
+<li><strong>Choose the Appropriate Trigonometric Ratio</strong>: Use <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUsqKZcYexkYQ2R0IfL6IMssAMAkjA4FWcAAAA%3D" alt="sin open parentheses theta close parentheses" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQUsqKZcYexkYQ2R0IfL6IMssAMAaJJSPmcAAAA%3D" alt="cos open parentheses theta close parentheses" loading="lazy">, or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYliXk2%2BkDaJjctNS85NQUsqKZcYexkYQ2R0IfL6IMssAMA2RyqnmcAAAA%3D" alt="tan open parentheses theta close parentheses" loading="lazy">&nbsp;depending on the sides or angles involved.</li>
+<li><strong>Set Up the Equation</strong>: Write the trigonometric equation based on the known values.</li>
+<li><strong>Solve for the Unknown</strong>: Rearrange and solve the equation to find the missing side or angle.</li>
+</ol>
+<h4><br><span style="color: #e67e23;">Example 1</span></h4>
+<p>In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdIJCVCWYFwVnBEJY%2ByAI7AFn8TGdnAAAA" alt="triangle Q R S" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdMJCVCZayhYrl2RmbAZl5MPVOMNX6IAvtAMQ24%2FN3AAAA" alt="angle S equals 36 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaBNvpAEsQKgrLy7WyBrHwgK8%2FODMjKswMSQB12AOuNenNgAAAA" alt="Q R equals 6" loading="lazy">. Find the values of&nbsp;<em>x</em> and&nbsp;<em>y,&nbsp;</em>round to the nearest hundredth if necessary.</p>
+<p><img id="538173" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L03IMGSolvingEx2.png" alt="MAT10M05L03IMGSolvingEx2.png" width="497" height="350" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538173" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>To find the values of <em>x</em> and&nbsp;<em>y</em>, we can use trig ratios to set up an equation. Then solve for the missing piece.</li>
+<li>Let's begin with finding the value of x.</li>
+<li>We are given the value of QR which is the side opposite the given angle. We are looking for the value of RS which is the side adjacent to the given angle.</li>
+<li>The trig ratio that used opposite and adjacent is tangent.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYliXk2%2BkDaJjctNS85NQXIKMovB5J5dsZmQJk8IDPfTk25wsnAGsjNtwMSYAX6CA35drYQqdy0osRksF6Y1ky7Cojx%2BlA5fZAj7QBpmN4vqwAAAA%3D%3D" alt="tan open parentheses 36 degree close parentheses equals 6 over x" loading="lazy"></li>
+<li>To solve this equation, we can put the tan(36) over 1 and use cross multiplication.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAADWOwQrCMBBEf0UqiF66loJYTefg2X5EELQFsysxkHy%2Ba5Ncdh6zw%2BwaZ8O8Se7N37GZQ%2FhciGKMbexb8S%2FqhuFMk0bWMd0bGPf09qHiJepcECwbUjVOsFcSJUZ%2FUuTV3G3T7XgtG8EhE5UCRpeTVIsFYwkXg1HLFqR8q4bp%2Fz5%2BZ1jQasUAAAA%3D" alt="fraction numerator tan left parenthesis 36 degree right parenthesis over denominator 1 end fraction equals 6 over x" loading="lazy"></li>
+<li>When we cross-multiply we will end up with the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3305NucLJ3BrIzQdLlCTmQaXSUvOSU1OAjKL8ciCZZ2dsBpTJg2sygGrShyjQR2jIt7OFmpdnh6oHblGenSFEQh%2FkejsAItBn38QAAAA%3D" alt="x times tan open parentheses 36 degree close parentheses equals 6 times 1" loading="lazy">.</li>
+<li>To solve for x, we will divide both sides by tan(36).</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaVdjoA0mb3Hw7NeUKJ3NrIDcfLFGSmAeVSkvNS05NgevJszM2A8rkwTUZQDXpQxTowzVABeB2Uc9IfZg38u1soS5G8VeeHap5cH%2Fl2RlCJOjiNqByR5hyrFwjQ0sjfPIILnJMoXkZ4VnaeUYflNDsAIiolVJvAgAA" alt="fraction numerator x times tan open parentheses 36 degree close parentheses over denominator tan open parentheses 36 degree close parentheses end fraction equals fraction numerator 6 times 1 over denominator tan open parentheses 36 degree close parentheses end fraction space space rightwards arrow space space x equals fraction numerator 6 over denominator tan open parentheses 36 degree close parentheses end fraction" loading="lazy"></li>
+<li>Now, we will use our calculator to calculate the approximate value of x.</li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image.png" alt="image.png" width="500" height="240" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538200" data-api-returntype="File" loading="lazy"></li>
+<li>We find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3305NucLIyMTCGiiQDxTIs7MAsvLAUnpwMSMziKA%2ByC47APWD6WlyAAAA" alt="x almost equal to 8.26" loading="lazy">.</li>
+<li>Now, we will use a different trig ratio to set up an equation for y. Again, we are given QR which is opposite the given angle. We are looking for QS which is the hypotenuse. The trig ratio that uses opposite and hypotenuse is sine.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQXIKMovB5J5dsZmQJk8IDPfTk25wsnAGsjNtwMSYAX6CA35drYQqdy0osRksF6Y1ky7Sojx%2BlA5fZAj7QAnrZVZqwAAAA%3D%3D" alt="sin open parentheses 36 degree close parentheses equals 6 over y" loading="lazy"></li>
+<li>We will again, put sin(36) over 1 and use cross-multiplication to solve.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1Q0Q6CMAz8FYOJj9RBoqKjiT7LRxBEIXGdgSXDv7dhbhBjfPKl3e16vbZSlaZZDOpOfR41xjz2ANba2Kax7m4gsmwHBZeMoThHKNW1KytOnbYcW%2BxbksCZiZqq%2BhIownTDDPFT42o5nNYHhho5jAUQBBAUwgnAm2jMncZ%2FEPqeLT6d76yYXY7e5StMRJb84icY2r%2BH307EHzaeLTZt9GE0uwbfHl%2FOi2gPqgEAAA%3D%3D" alt="fraction numerator sin open parentheses 36 degree close parentheses over denominator 1 end fraction equals 6 over y space space rightwards arrow space space y times sin open parentheses 36 degree close parentheses equals 6 times 1" loading="lazy"></li>
+<li>Next, we will divide both sides by sin(36) to isolate the y variable.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaVdroA0mb3Hw7NeUKJ3NrIDcfLFGcmQeVSkvNS05NgevJszM2A8rkwTUZQDXpQxTowzVABeB2Uc9IfZg38u1soS6GCuTZwUyiqa1A5Y4w5Vi5RoaWRvjkEVzkOBgAz%2BiDkpAdAMd%2FZNNJAgAA" alt="fraction numerator y times sin open parentheses 36 degree close parentheses over denominator sin open parentheses 36 degree close parentheses end fraction equals fraction numerator 6 over denominator sin open parentheses 36 degree close parentheses end fraction space space rightwards arrow space space y equals fraction numerator 6 over denominator sin open parentheses 36 degree close parentheses end fraction" loading="lazy"></li>
+<li>To find the approximate value, we will now use our calculator to calculate the value.</li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-1.png" alt="image.png" width="504" height="237" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538205" data-api-returntype="File" loading="lazy"></li>
+<li>We find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaVNvpA0iY3305NucLIyMTCGiiQDxTIszM0ADLzwHJ6cEEjQ4igPsgyOwAYHpqGcwAAAA%3D%3D" alt="y almost equal to 10.21" loading="lazy">.</li>
+</ul>
+<p><strong>**NOTE: We do not use the calculator until the very last step once we have the variable isolated. If you use it any sooner and estimate values early on, you will throw off the rounding and your answer could be off. This is called truncated rounding.</strong></p>
+<h4><br><span style="color: #e67e23;">Example 2</span></h4>
+<p>In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdCJCVCWaFwllhEJY%2ByAI7ANsE4uFnAAAA" alt="triangle T U V" loading="lazy">, we are given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXahNvpAEsQKg7Ly7WyBrHwgK8%2FOHMjKswMSQB12AA%2FKGLJgAAAA" alt="U V equals 7" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYhNvpAEsQKg7Ly7WyBrHwgK8%2FOyBTIzLMDEkAtdgDuDt7LYQAAAA%3D%3D" alt="T V equals 25" loading="lazy">. Find the approximate value of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">. Round to the nearest tenth of a degree.</p>
+<p><img id="538172" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L03IMGSolvingEx1.png" alt="MAT10M05L03IMGSolvingEx1.png" width="275" height="463" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538172" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>Note that we have UV which is the adjacent side to the angle we are looking for. We are also given TV which is the hypotenuse.</li>
+<li>So, we will use cosine to set up our equation.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQXIKMovB0upKVcYO1lYQ6XzQXwnAxA33w5IgFXpI3Tl29lCpHLTihKTgVSenTlQIA%2FMMjKFMPWhkvogp9oBAKkYApexAAAA" alt="cos open parentheses theta degree close parentheses equals 7 over 25" loading="lazy"></li>
+<li>To solve for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">, we will use the inverse trig function <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaUFQDLTLjm%2F2EYfSNvkFuWXA8l8O10gPx%2FIyrMzBLLy7IAEWEofokcfZJcdAElzcKRyAAAA" alt="cos to the power of negative 1 end exponent" loading="lazy">.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAD2OQQ6CMBBFr2IwcQcTJEbQMgvXcghSUUxsh7Q1w%2FEdSmUxPy%2F57yejTB%2FG3Ww%2B1rfZGMJ0AWDmgquC3AvKpqmhEyVGd89QmTce9nN1q68KhJUhbIVIyH%2Bn2GvyqXPE0ciTYbEUsigRK0ib52D18FjA9Tp659WTO57%2Bk7WEzYblefwBjowoKcMAAAA%3D" alt="theta equals cos to the power of negative 1 end exponent open parentheses 7 over 25 close parentheses" loading="lazy"></li>
+<li>Now, we will plug that into our calculator to calculate the approximate value of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">.</li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-2.png" alt="image.png" width="507" height="241" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538206" data-api-returntype="File" loading="lazy"></li>
+<li>We find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpAtk1uvp0tkJUPZOXZmRsDmXlgQT2EIFwMqNHJwBoioQ%2By2Q4AJhrn9YAAAAA%3D" alt="theta equals 73.7 degree" loading="lazy">.</li>
+<li>Make sure you include the degree symbol since we are finding the measure of an angle.</li>
+<li>Now that we know the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdGJCVaQckgIrsAC3yzUtTAAAA" alt="angle V" loading="lazy">, we can approximate the value of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdCJCVaQckgIrsAGZHkStTAAAA" alt="angle T" loading="lazy"> since the sum of the angles in a triangle is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGFgY2%2BkDaJjffTk25wsnAGsjNtwMSQEV2ALOIhv9TAAAA" alt="180 degree" loading="lazy">.</li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdCJCVCZayhYrl2VkaAJl5YEFduKC5MVxQDyEIFwMa7Ag3FmEYmkSenaEZFmOMkY1xgqnWB3nQDgCeyzlc5wAAAA%3D%3D" alt="angle T equals 90 minus 73.7 space equals space 16.3 degree" loading="lazy">.</li>
+</ul>
+<h4><br><br><strong><span style="color: #843fa1;">Real-World Applications</span></strong></h4>
+<p><span style="color: #34495e;">The <strong>angle of elevation</strong> is the angle formed by a horizontal line and the line of sight when looking upward at an object. </span></p>
+<p><span style="color: #34495e;">The <strong>angle of depression</strong> is the angle formed by a horizontal line and the line of sight when looking downward at an object. </span></p>
+<p><span style="color: #34495e;">Both angles are measured relative to the horizontal, with elevation angles measured above and depression angles measured below. For example, when observing a mountain peak from the ground, the angle formed is an angle of elevation, while looking down from the top of a building to the ground creates an angle of depression.</span></p>
+<p><span style="color: #34495e;"><img id="538240" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L03IMGAngleinRealWorld.png" alt="MAT10M05L03IMGAngleinRealWorld.png" width="669" height="298" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538240" data-api-returntype="File" loading="lazy"></span></p>
+<h4><span style="color: #e67e23;"><br>Example 3</span></h4>
+<p><span style="color: #34495e;">You are standing on top of your apartment building looking down at your friend who is 50 feet from the base of a building. The angle of depression is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmRjb6QMomN99OTbnCycAayM23AxJANXYA7R1KD1IAAAA%3D" alt="42 degree" loading="lazy">. </span></p>
+<p><span style="color: #34495e;">Find the approximate height of the building to the nearest tenth of a foot.</span></p>
+<p><img id="538453" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L03IMGRealWorldEx1.png" alt="MAT10M05L03IMGRealWorldEx1.png" width="563" height="250" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538453" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>To find the approximate height of the building, we need to understand the lengths we are given in reference to the angle of depression shown.</li>
+<li>There are 2 ways we can look at this. When you learned about rectangles, you learned that the parallel sides are congruent. So BC = h ft and AB = 50 ft. This means that the distance 50 is the adjacent side to the angle and the height, h, is the opposite side.</li>
+<li>We can also look at the angle on the other side of the angle of depression. The whole angle is 90. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCWa5wFmOUFa%2BnS1UXZ6dpQGQmQcW1IULmhjBBREqTSzggkDbnGB26YOcawcAqJF96LUAAAA%3D" alt="angle C D A equals 90 minus 42 equals 48 degree" loading="lazy">. For that angle, the height, h, would be adjacent and the distance would be opposite.</li>
+<li>So, we will use the tangent trig ratio to write our equation.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEWOwQrCQAxEf0Uq9NjUqmB1m4Nn%2BxFLbV3BJLIupJ9v3Ba8TCbM5BFHPoXNTC%2F%2BdEVI6X0GUNVK95XEB%2Bza9gS9VbL0twIdPTF5dmDT0TTyMN7NRFFTxkNjCZsVLLfztb7YKmiSC%2FA%2FEOyWiKboh4wNK5TxWC8UWEP4fYlfEH3T96wAAAA%3D" alt="tan open parentheses 42 degree close parentheses equals h over 50" loading="lazy"></li>
+<li>To solve for h, we can multiply both sides by 50 to get the equation; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamBjb6QMomN99OTbnCydwayM0HcjPtShLzgOxMIDstNS85NQXIKMovB2syMULRZADVpA9RoI%2FQkG9nCzcvA2KaPsiVdgAi7Yt8rAAAAA%3D%3D" alt="50 times tan open parentheses 42 degree close parentheses equals h" loading="lazy">.</li>
+<li>Now we can use our calculator to approximate the height.</li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-3.png" alt="image.png" width="429" height="193" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538454" data-api-returntype="File" loading="lazy"></li>
+<li>We find that the approximate height of the building is 45.0 feet.</li>
+</ul>
+<h4><br><br><span style="color: #e67e23;">Example 4</span></h4>
+<p>You are watching an airplane show, standing 500 feet away from the point directly beneath a propeller plane flying in the sky. You measure the angle of elevation to the plane as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGpjb6QMomN99OTbnCycAayM23AxJANXYAA%2Bcl%2BVIAAAA%3D" alt="35 degree" loading="lazy">.</p>
+<p>How high is the plane from the ground? Approximate the height to the nearest whole foot.</p>
+<p><img id="538456" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L03IMGRealWorldEx2.png" alt="MAT10M05L03IMGRealWorldEx2.png" width="583" height="368" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538456" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>To solve for the height of the plane in the sky, we can use the tangent trig ratio. The height of the plane is opposite the angle of elevation and the distance we are from a point directly under it is adjacent.</li>
+<li>So, the equation would be <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEWOwQrCQAxEf0UqeGxWSsHqNgfP9iOW2rqCSWRdSD%2FfuC14mUyYySOeQo67hV786auY8%2FsMoKq1NrWkBxy77gSDVYoMtwo9PTEH9mDT0zzxON3NJFFTxqa1hM0KHvbL1V1sFTQpBfgfCPZrRHMKY8HGDcrYOrdiYEvh9yZ%2BAWomHdatAAAA" alt="tan open parentheses 35 degree close parentheses equals h over 500" loading="lazy">.</li>
+<li>Then we can multiply both sides by 500 to isolate h, giving us the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamBgY2%2BkDaJjffTk25wsncGsjNB3Iz7UoS84DsTCA7LTUvOTUFyCjKLwfrMjZF0WQA1aQPUaCP0JBvZws3LwNimj7ImXYAZU3dAa0AAAA%3D" alt="500 times tan open parentheses 35 degree close parentheses equals h" loading="lazy">.</li>
+<li>Now, we will use our calculator to approximate the height to the nearest whole foot.</li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-4.png" alt="image.png" width="439" height="197" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538457" data-api-returntype="File" loading="lazy"></li>
+<li>We find the height of the plane in the sky is approximately 350 feet.</li>
+</ul>
+<h4><br>Conclusion</h4>
+<p>By using trigonometric ratios, we can solve triangles to find missing sides and angles, as well as apply these skills to real-world scenarios. Mastering these concepts provides a solid foundation for understanding more advanced geometry topics, including the Pythagorean Theorem, which will be covered in the next lesson.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can trigonometric ratios be used to solve for missing sides or angles in right triangles?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. What is the process for setting up and solving equations using sine, cosine, and tangent in real-world contexts?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How do the properties of special right triangles simplify trigonometric problem-solving?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How can understanding trigonometric ratios help solve real-world problems involving right triangles?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.03 &middot; Solving Problems Using Trig Ratios</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.03 Inequalities in Triangles</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Triangle Relationships and Congruency</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.03</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Triangle Relationships and Congruency</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.03</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Inequalities in Triangles</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Angle</strong>: The space (usually measured in degrees) between two intersecting lines or surfaces at or close to the point where they meet.</p>
+<p><strong>Congruent</strong>: Having the same size and shape.</p>
+<p><strong>Hinge Theorem</strong>: If two sides of one triangle are congruent to two sides of another triangle, and the included angle of one triangle is larger than the included angle of the other triangle, then the side opposite the larger included angle is longer than the side opposite the smaller included angle.</p>
+<p><strong>Triangle</strong>: A polygon with three edges and three vertices.</p>
+<p><strong>Triangle Inequality Theorem</strong>: The sum of the lengths of any two sides of a triangle is greater than the length of the third side.</p>
+<p><strong>Converse of the Hinge Theorem</strong>: If two sides of one triangle are congruent to two sides of another triangle, and the side opposite one triangle is longer than the side opposite the other triangle, then the included angle of the first triangle is larger than the included angle of the second triangle.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore three important theorems in geometry: the Triangle Inequality Theorem, the Hinge Theorem, and the Converse of the Hinge Theorem. These theorems help us understand the relationships between the sides and angles of triangles. We will learn how to apply these theorems through various examples, enabling us to solve geometric problems involving triangles.</p>
+<h4><span style="color: #e67e23;"><br>Triangle Inequality Theorem</span></h4>
+<p>The <strong>Triangle Inequality Theorem</strong> states that the sum of the lengths of any two sides of a triangle is greater than the length of the third side. This theorem ensures that a set of three lengths can form a triangle.</p>
+<p><strong>Mathematical Notation</strong>: For any triangle with sides&nbsp;<em>a</em>,&nbsp;<em>b</em>, and&nbsp;<em>c</em>:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3304byMoHiyXBxdTSS6zhwskQYX2QNXYAxWqhBW0AAAA%3D" alt="a plus b greater than c" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3304byMoHiyXDxdTSS6zhwkkQYX2QNXYA1WdHTW0AAAA%3D" alt="a plus c greater than b" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpA0iY3304byMoHiyXDxdTSS6zhwokQYX2QNXYAYj8y1m0AAAA%3D" alt="b plus c greater than a" loading="lazy"></li>
+</ul>
+<h4><br><span style="color: #843fa1;">Example 1</span></h4>
+<p>Determine if the side lengths 7, 10, and 15 can form a triangle.</p>
+<ul>
+<li>To check, we use the inequalities from the Triangle Inequality theorem. If they are all true, meaning the sum of any 2 sides is greater than the third, then the 3 lengths DO form a triangle.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAIWPQQrCMBBFr1IiiCJ0WkRqNR1wbw8RJbTBJilpJD2%2BaRrj0s3nzZs%2Fi6GS2T6b5aCmhvTWjhcA51zujrk2HZR1fYbWV0K0d4JUKqwo%2BKRS48GTDq4sktx29vrzp%2BinkT15NgjFH4azV0MUd8tEYO1Vf%2B6938y34rvRuIsk0HoSgUyidyIeSeN%2BvYDlZ%2FwA6NsJ5foAAAA%3D" alt="7 plus 10 greater than 15
+17 greater than 15 space left parenthesis t r u e right parenthesis" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAIWPQQrCMBBFr1IiiCJ02opoNR1wbw8RJbTBJilpJD2%2BaYxx6ebz5s2fxVDJbJ%2FNclBTQ3prxzOAcy53%2B1ybDsq6PkHrKyHaG0EqFR4p%2BKRS486TDq48JLnu7OXni%2BinkT14NgjF74azZ0MUd8tEIPSq6s%2B996v5Wnw3GjeRBFpPIpBJ9ErEI2ncfi5g%2BRnfn8ITlfoAAAA%3D" alt="7 plus 15 greater than 10
+22 greater than 10 space left parenthesis t r u e right parenthesis" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAIWPwQ6CMAyGX4XMxGhMKGiMoqOJd3mIaRZYYBsZM%2BPxHWPu6qX9%2BrX%2FoVQy22WzHNRUk87a8QbgnMvdKdemhbKqrtD4k1CaJ0EqFZYFBd%2Bo1HjwpFd5TnLb2nvyl6inkb15NgjFX4azviaKu2UiEM6Of%2BJeb%2BZH8Vto3EUSaD2JQCbRJxGPpHG%2FJmB5Gb%2ByZJPE%2BQAAAA%3D%3D" alt="10 plus 15 greater than 7
+25 greater than 7 space left parenthesis t r u e right parenthesis" loading="lazy"></li>
+</ul>
+</li>
+<li>Since the sum of any 2 sides is greater than the third, then the lengths 7, 10, and 15 can form a triangle.</li>
+</ul>
+<h4><br><span style="color: #843fa1;">Example 2</span></h4>
+<p>Given two sides of a triangle measuring 5 and 12, find the range for the length of the third side,&nbsp;<em>x</em>.</p>
+<ul>
+<li>To find the range of possible measures for the third side, we will solve each inequality.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3304byMoHixkawQXV0kusoeKZdhVAViZEWLnC0QAmgY1rZGhphE8ewUUxNgduG9AV5hBX6IO8ZQcAvOuAdd0AAAA%3D" alt="5 plus 12 greater than x space space rightwards arrow space space x less than 17" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3304byMoHsjLtKoCsTLCYWnqJNVQ4z87QCK5WTbnC0QAmg41rZGhphE8ewcVpnTnENn2Qr%2BwAi9z4itwAAAA%3D" alt="5 plus x greater than 12 space space rightwards arrow space space x greater than 7" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGRjb6QMomN99OG8jKB7Iy7SqArEywmFp6iTVUOM%2FOFK5UTbnC0QAmgY1rZGhphE8ewcVhW76dLtxec4i9%2BiD%2F2QEA8naaGeYAAAA%3D" alt="12 plus x greater than 5 space space rightwards arrow space space x greater than negative 7" loading="lazy"> (since x represents a side length, the length must be a positive number and this will be true for any positive number)</li>
+</ul>
+</li>
+<li>We use the lowest value possible and the highest possible value to create the range of possible values.</li>
+<li><span style="color: #e03e2d;">We find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbmNvpA0iY3304tp8QayMkHcjLtKoCsTHThPDtDqHJ9kFV2ANgNGfdxAAAA" alt="7 less than x less than 17" loading="lazy">.</span></li>
+<li><span style="color: #e03e2d;">This means the side length must be greater than 7 and less than 17.</span></li>
+</ul>
+<h4><span style="color: #000000;"><br><span style="color: #843fa1;">Example 3</span></span></h4>
+<p><span style="color: #000000;">Given two sides of a triangle measuring 8.3 and 15.7, determine which of the options could represent the third side of the triangle.</span></p>
+<ol style="list-style-type: upper-alpha;">
+<li><span style="color: #000000;">25.8</span><span style="color: #000000;">&nbsp;</span></li>
+<li><span style="color: #000000;">17.6</span></li>
+<li><span style="color: #000000;">7.3</span></li>
+<li><span style="color: #000000;">6</span></li>
+</ol>
+<p><span style="color: #000000;">To determine which of the options could be the third side, we will check the inequalities for each length. If any of the inequalities are false, it is not possible.</span></p>
+<ul>
+<li><span style="color: #000000;">Let's begin with option A; 25.8</span>
+<ul>
+<li><span style="color: #000000;">We can begin by checking the sum of the 2 sides given. It MUST be greater than 25.8 for it to be an option.</span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYWNvpA0iY3304PyMoHixnDxbThYoamWBSaw8Vs4WJGJnBBNeUKRwNriIw%2ByHF2AHxlIs6jAAAA" alt="8.3 plus 15.7 equals 24 space" loading="lazy">, Since this is NOT greater than 25.8, then this is NOT a possible 3rd length.</span></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Now, let's check option B; 17.6</span>
+<ul>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYWNvpA0iY3304PyMoHixnDxbThYoamWBSaw8XU0kusEWrNsag1Q6hVrnA0gKnGxjUytDTCJ4%2Fg5tkZmVDDDRpQVqZdCZCVCWYVwVmlcFYqlJVvpwnRoQ8KczsAJLPmV3oBAAA%3D" alt="8.3 plus 15.7 greater than 17.6 space space rightwards arrow space space 24 greater than 17.6 space left parenthesis t r u e right parenthesis" loading="lazy"></span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYWNvpA0iY3304PyMoHixnDxbThYobmWBSawcXU0kusocJAjnKFo4E1QqspFq0I41BUY%2BMaGVoa4ZNHtssIm12W2JxJqrs0oKxMuxIgKxPMKoKzSuGsVCgr304TokMfFC12AFgNWCOdAQAA" alt="8.3 plus 17.6 greater than space 15.7 space space rightwards arrow space space 25.9 greater than 15.7 space left parenthesis t r u e right parenthesis" loading="lazy"></span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGpjb6QMomN99OD8jKBwuaw8W04WKG5lgUmsHF1NJLrOHCFliUGiOUKlc4GsAUY%2BMaGVoa4ZNHcIHGGuO3i2xnaUBZmXYlQFYmmFUEZ5XCWalQVr6dJkSHPiga7ACN0HGejQEAAA%3D%3D" alt="15.7 plus 17.6 greater than 8.3 space space rightwards arrow space space 33.3 greater than 8.3 space left parenthesis t r u e right parenthesis" loading="lazy"></span></li>
+<li><span style="color: #000000;">Since all of the inequalities were true, then 17.6 is a possible 3rd side.</span></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Now, we will check option C; 7.3</span>
+<ul>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYWNvpA0iY3304PyMoHixnDxbThYoamWBSaw8XU0kussQhjM1NNucLRAKYYG9fI0NIInzyCm2dnZEIFJ2hAWZl2JUBWJphVBGeVwlmpUFa%2BnSZEhz4oxO0ANQC2zXgBAAA%3D" alt="8.3 plus 15.7 greater than 7.3 space space rightwards arrow space space 24 greater than 7.3 space left parenthesis t r u e right parenthesis" loading="lazy"></span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYWNvpA0iY3304PyMoHixnDxbThYuZ41amll1jDhQ1NsahF6FdTrnA0gKnGxjUytDTCJ4%2Fg4rDLjBru0oCyMu3SgKxMMCsRzsqBs4rhrFQoK99OE6JXHxQhdgCNIVpVlwEAAA%3D%3D" alt="8.3 plus 7.3 greater than 15.7 space space rightwards arrow space space 15.6 greater than 15.7 space left parenthesis f a l s e right parenthesis" loading="lazy"></span></li>
+<li><span style="color: #000000;">Since the second inequality is false, then this is NOT a possible 3rd length.</span></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Finally, we will check option D; 6</span>
+<ul>
+<li><span style="color: #000000;">We can begin with checking 8.3+6.</span></li>
+<li><span style="color: #000000;">Since adding 7.3 did not make it greater than 15.7, then adding something smaller definitely won't.</span></li>
+<li><span style="color: #000000;">Therefore, 6 is NOT a possible 3rd side length either.</span></li>
+</ul>
+</li>
+</ul>
+<p><span style="color: #000000;">The only option that passed all 3 inequalities was option B. So, the answer is B.</span></p>
+<p><span style="color: #000000;"><br>Next, we will learn about 2 theorems that help us to understand which side or which angle is the largest or the smallest in a triangle.</span></p>
+<p><span style="color: #000000;">One of the things you may have already started to notice in a triangle is that the largest angle is always opposite the largest side and the smallest angle is always opposite the smallest side.</span></p>
+<h4><span style="color: #e67e23;">Theorem 3.03a</span></h4>
+<p><span style="color: #000000;">If one side of a triangle is longer than another side, then the angle opposite the longer side the larger than the angle opposite the shorter side.</span></p>
+<p><span style="color: #000000;">Given:</span></p>
+<p><span style="color: #000000;"><img id="438192" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L03IMGLargerAngleExample.jpg" alt="MAT10M03L03IMGLargerAngleExample.jpg" width="451" height="190" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/438192" data-api-returntype="File" loading="lazy"></span></p>
+<p><span style="color: #000000;">Then:</span></p>
+<p><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCZNyhEsAueklSBw0OXRTPCGm6IOcZAcAALsICJkAAAA%3D" alt="angle G space greater than space angle I" loading="lazy"></span></p>
+<h4><span style="color: #e67e23;"><br>Theorem 3.03b</span></h4>
+<p>If one angle of a triangle is larger than another angle, then the side opposite the larger angle is longer than the side opposite the smaller angle.</p>
+<p>Given:</p>
+<p><img id="438191" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L03IMGLargerSideExample.jpg" alt="MAT10M03L03IMGLargerSideExample.jpg" width="458" height="217" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/438191" data-api-returntype="File" loading="lazy"></p>
+<p>Then:</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQyxPC0odK5dupKVc4ulkDBfJBolB9QOH0EqggbrM8iDFLH%2BR4OwAyJOgPwwAAAA%3D%3D" alt="stack G I with bar on top greater than stack G H with bar on top" loading="lazy"></p>
+<h4><br><span style="color: #843fa1;">Example 4</span></h4>
+<p>List the sides in order from shortest to longest.</p>
+<p><img id="438193" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L03IMGComparingSidesExample.jpg" alt="MAT10M03L03IMGComparingSidesExample.jpg" width="347" height="307" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/438193" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>Using Theorem 3.03b, we know that the shortest side will be OPPOSITE the smallest angle and the longest will be opposite the largest angle.</li>
+<li>So, angle J is the smallest angle, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdjoA0kQyxvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAxXkF6dwAAAA%3D%3D" alt="stack L K with bar on top" loading="lazy"> is the shortest side.</li>
+<li>Angle K is the largest angle. Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQywfC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBWP%2BmpdwAAAA%3D%3D" alt="stack J L with bar on top" loading="lazy"> is the longest side.</li>
+<li>So, the order of the sides is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdjoA0kQyxvC0odK5dupKVc4ulkDBfJBolB9%2BXY6EBGoAgNrGBfVXC%2Bam%2BtDjLn6oACyAwCtk9eUJwEAAA%3D%3D" alt="stack L K with bar on top comma space stack J K with bar on top comma space stack J L with bar on top" loading="lazy"></li>
+</ul>
+<h4><br><span style="color: #843fa1;">Example 5</span></h4>
+<p>List the angles in order from smallest to largest.</p>
+<p><img id="438194" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L03IMGComparingAnglesExample.jpg" alt="MAT10M03L03IMGComparingAnglesExample.jpg" width="411" height="214" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/438194" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>To order the angles, we can use Theorem 3.03a. This tells us the smallest angle is opposite the shortest side and the largest angle is opposite the longest side.</li>
+<li>So, we know that side JL is the longest. Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadN5CVaQckgIrsAIk05rhTAAAA" alt="angle K" loading="lazy"> is the largest angle.</li>
+<li>We also know that side JK is the shortest side. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadD5CVaQckgIrsANEylcVTAAAA" alt="angle L" loading="lazy"> is the smallest angle.</li>
+<li>So, the order of the angles is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadD5CVCZbSgYqBFTnClWDR40WGHm%2BIHn2Qo%2B0AQIMCy7sAAAA%3D" alt="angle L comma space angle J comma space angle K" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><br>Hinge Theorem</span></h4>
+<p>The <strong>Hinge Theorem</strong> states that if two sides of one triangle are congruent to two sides of another triangle, but the included angle of one triangle is larger than the included angle of the other, then the side opposite the larger angle is longer than the side opposite the smaller angle.</p>
+<p>Given:</p>
+<p><img id="437865" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L03IMGHingeExample.jpg" alt="MAT10M03L03IMGHingeExample.jpg" width="336" height="301" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/437865" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AH3f8gtnAAAA" alt="triangle A B C" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadC5CVCWa5wlluEJY%2ByAI7AP8nXI1nAAAA" alt="triangle D E F" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS5w81yJMU8f5AE7ACbo3T%2FHAAAA" alt="stack A B with bar on top approximately equal to stack D E with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ea5w89yIMU8f5AE7AMvTRxnHAAAA" alt="stack B C with bar on top approximately equal to stack E F with bar on top" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5wVnOUBZYuSNcMZCbXoLEQZNDN9kFbp4rnOUGYemDnG4HAFgZKWzBAAAA" alt="angle A B C space greater than space angle D E F" loading="lazy"></li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>Then: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRyhrLy7dTSS6yBnHywsAtcgRuEpQ%2Byxg4AjY31%2Bm0AAAA%3D" alt="A C greater than D F" loading="lazy"> by the Hinge Theorem.</p>
+<h4><span style="color: #e67e23;">Converse of the Hinge Theorem</span></h4>
+<p>The <strong>Converse of the Hinge Theorem</strong> states that if two sides of one triangle are congruent to two sides of another triangle, but the side opposite one of the congruent angles is longer than the side opposite the other, then the included angle of the first triangle is larger than the included angle of the second.</p>
+<h4><br><span style="color: #843fa1;">Example 6</span></h4>
+<p>Complete the statement with the correct symbol, &gt;, &lt;, or =.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZeNvpAEsTygbLy7dSUKxwNrIHcfCA3NS85J784VSEvvySxJDM%2Fz1YpKb%2BkJD9XCVMp9bj6MGsxFWba%2BcKd7Adh6YM8bgcAmX5hQf8AAAA%3D" alt="J L space bottom enclose space space space space space space end enclose space M N" loading="lazy"></p>
+<p><img id="438197" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L03IMGHingeEx6.jpg" alt="MAT10M03L03IMGHingeEx6.jpg" width="406" height="304" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/438197" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>Using the Hinge Theorem, we know that two sides of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadF5CVCWZ5w1k%2BEJY%2ByAI7AHaTuoBnAAAA" alt="triangle J K L" loading="lazy"> are congruent to two sides of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadL5CVCWb5wVn%2BEJY%2ByAI7ACZGgiZnAAAA" alt="triangle M N O" loading="lazy"> and the included angles <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadP5CVCZNyhEsAueklSBw0OXRTvCGm6IOcZAcAu6mqW5kAAAA%3D" alt="angle O space greater than space angle K" loading="lazy">.</li>
+<li>Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZeNvpAEsTygbLy7dSUKxwNrIHcfAg3pwSJgyyXaecL1%2B4HYemDHGEHAIFFiJOLAAAA" alt="J L space less than space M N" loading="lazy"> since JL is opposite the smaller angle.</li>
+</ul>
+<h4><br><span style="color: #843fa1;">Example 7</span></h4>
+<p>Complete the statement with the correct symbol, &gt;, &lt;, or =.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdAJCVCWYFwlnBUBZYuSNccWpeck5%2BcapCXn5JYklmfp6tUlJ%2BSUl%2BrhKmUnpx9WGOwqEQ1a9BuP2qDwpMOwBNoMuDUwEAAA%3D%3D" alt="angle P Q S space bottom enclose space space space space space space space space end enclose space angle R Q S" loading="lazy"></p>
+<p><img id="438210" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L03IMGHingeEx7.jpg" alt="MAT10M03L03IMGHingeEx7.jpg" width="497" height="383" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/438210" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>We can use the converse of the hinge theorem to complete the statement.</li>
+<li>Since PS &gt; RS, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdAJCVCWYFwlnBUBZYuSNcMZCbXoLEQZNDNzkIt8n6IKfbAQBTyCqHwQAAAA%3D%3D" alt="angle P Q S space greater than space angle R Q S" loading="lazy">.</li>
+</ul>
+<p>**Note: This image gives us an instance where if you were writing a prove, you could use the reflexive property from the previous lesson to state that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdroA0kQKxjC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqASF5umDPGAHAIZJ%2BBvHAAAA" alt="stack Q S with bar on top approximately equal to stack Q S with bar on top" loading="lazy">.</p>
+<h4><br>Conclusion</h4>
+<p>By understanding and applying the Triangle Inequality Theorem, Hinge Theorem, and Converse of the Hinge Theorem, we gain valuable insights into the relationships between the sides and angles of triangles. These theorems allow us to determine possible side lengths, compare side lengths, and order angles in geometric problems. Mastery of these concepts provides a solid foundation for further exploration in geometry.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol style="list-style-type: decimal;">
+<li>What is the Triangle Inequality Theorem and how can it be used to determine possible side lengths of a triangle?</li>
+<li>How do the Hinge Theorem and its converse help in comparing and ordering the side lengths of triangles?</li>
+<li>How can we use the Triangle Inequality Theorem and the Hinge Theorem to solve geometric problems and write proofs?</li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.03 &middot; Inequalities in Triangles</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

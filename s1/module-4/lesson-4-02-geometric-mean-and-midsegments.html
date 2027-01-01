@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.02 Geometric Mean and Midsegments</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Similarity and Proportional Relationships</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.02</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Similarity and Proportional Relationships</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.02</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Geometric Mean and Midsegments</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Geometric Mean:</strong> The central number in a geometric progression, also the square root of the product of two numbers. In geometry, it is used to solve proportions involving right triangles and similar figures.</p>
+<p><strong>Midsegment:</strong> A segment that connects the midpoints of two sides of a triangle or trapezoid. In a triangle, the midsegment is parallel to the third side and is half its length.</p>
+<p><strong>Midsegment Theorem:</strong> A theorem stating that the segment connecting the midpoints of two sides of a triangle is parallel to the third side and is half as long as that side.</p>
+<p><strong>Proportion:</strong> An equation stating that two ratios are equal.</p>
+<p><strong>Ratio:</strong> A comparison of two numbers by division, expressed as a fraction or with a colon.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore the concept of the geometric mean, how it is applied to solve problems, and the special properties of midsegments in triangles. We will learn how to use the <strong>midsegment theorem</strong> to find lengths in triangles and discover how proportions are formed when a line inside a triangle is parallel to one of the triangle's sides. These concepts will help you understand important relationships in triangles and give you tools to solve a variety of geometric problems.</p>
+<h4><strong><br><span style="color: #843fa1;">Geometric Mean</span></strong></h4>
+<p>The <strong>geometric mean</strong> is a type of average, but unlike the arithmetic mean (which you get by adding numbers and dividing by how many there are), the geometric mean is found by multiplying two numbers and then taking the square root of the product.</p>
+<p>You can think of the geometric mean of two positive numbers as a proportion; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq0y7RRh9IglgVEJY%2BTC7fzhbIyUdWXAFXnISqWB%2FkAjsAY0PORogAAAA%3D" alt="a over x equals x over b" loading="lazy">. To solve this proportion or to find the Geometric Mean of a and b, you use the formula <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsooLi0rAUolwKTXlCidza6h8pl0SREIfqlQfZK8dAIGhdcJ%2BAAAA" alt="x equals square root of a times b end root" loading="lazy">.</p>
+<p>In geometry, the geometric mean often appears in problems involving right triangles and proportions. For example, in a right triangle, if an altitude is drawn from the right angle to the hypotenuse, the length of the altitude is the geometric mean between the two segments of the hypotenuse that it creates.</p>
+<h4><br><span style="color: #e67e23;">Example 1</span></h4>
+<p>Find the geometric mean between the numbers 8 and 18.</p>
+<ul>
+<li>The formula for the geometric mean of two numbers <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpAEkgAxewAyB3Ai0IAAAA%3D" alt="b" loading="lazy"> is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsRKhbPy4axcLLIlcFYRnJUJZyVDWfl2asoVjgbWQG4%2BWMIXi1GJcFYedm35drZwFopEcWFRCYoRYHknc4R9SRAJfahSfVDg2AEAVFfLyCMBAAA%3D" alt="G e o m e t r i c space M e a n space equals space square root of a times b end root" loading="lazy">.</li>
+<li>Substitute the values 8 and 18 into the formula <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsooLi0qAVJ6dBVAgDyylplzhZG4Nlc%2BzM4TK6MPUYtFsaGKCqkgf5Do7AAw1QG%2BkAAAA" alt="x equals square root of 8 times 18 end root equals square root of 144" loading="lazy">.</li>
+<li>Find the square root or simplify <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsooLi0qAVJ6doYkJUCjPDkhAxRCKgLJGMEmgaXYAa%2BsXG3wAAAA%3D" alt="x equals square root of 144 equals 12" loading="lazy"></li>
+</ul>
+<p>The geometric mean between 8 and 18 is 12.</p>
+<h4><span style="color: #e67e23;">Example 2</span></h4>
+<p>Find the length of the altitude using the geometric mean. Write as an exact answer.</p>
+<p><img id="501584" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L02IMGGeoMeanRtTriEx.png" alt="MAT10M04L02IMGGeoMeanRtTriEx.png" width="556" height="296" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/501584" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>We know that in a right triangle if an altitude is drawn from the right angle to the hypotenuse, the length of the altitude is the geometric mean between the two segments of the hypotenuse that it creates.</li>
+<li>The altitude is x and the lengths of the two segments created are 8 and 4.</li>
+<li>So, we want to find the geometric mean between 8 and 4 which will represent the length of the altitude BD or the value of x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsooLi0qAVJ6dBVAgDyylplzhZG4Nlc%2BzM4FI6MOUYtFrbISqRh%2FkNjsA67S6EqIAAAA%3D" alt="x equals square root of 8 times 4 end root equals square root of 32" loading="lazy"></li>
+<li>32 is not a perfect square. So, we can see if there are any perfect squares in 32 that we can use to simplify the value like 16*2=32.</li>
+<li>Simplify <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsooLi0qAVJ6dsRFQJM8OSECFsKgxNIOoAYqqKVc4mVtDFeTZ4dacZ2cC1QQ3Bk2xPsgndgCzcl9N0AAAAA%3D%3D" alt="x equals square root of 32 equals square root of 16 times 2 end root equals 4 square root of 2" loading="lazy"></li>
+</ul>
+<p>So the geometric mean of 8 and 4 or the length of BD is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xYVFJUAqz87YyEYfSAEJiJA%2ByCw7AHnucTpSAAAA" alt="square root of 32" loading="lazy"> or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYmNvpA0ia3uLCoBCxgBBHQh4rogwy1AwABs66IWwAAAA%3D%3D" alt="4 square root of 2" loading="lazy">.</p>
+<h4><span style="color: #843fa1;"><strong><br><br>Proportions in Triangles with Parallel Lines</strong></span></h4>
+<p>When a line is drawn inside a triangle that is parallel to one of the triangle’s sides, it divides the other two sides of the triangle proportionally. This creates a special set of proportions that can be used to find unknown lengths in the triangle.</p>
+<h4><span style="color: #e67e23;">Example 3</span></h4>
+<p>Find the length of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QB1GztwdwAAAA%3D%3D" alt="stack G H with bar on top" loading="lazy">.</p>
+<p><img id="501626" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L02IMGGeoMeanTriEx.png" alt="MAT10M04L02IMGGeoMeanTriEx.png" width="537" height="350" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/501626" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>We see in the image that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedjoA0kQyxPC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6ee5w81yJMU8f5AE7AA3iapTHAAAA" alt="stack H I with bar on top parallel to stack G E with bar on top" loading="lazy">.</li>
+<li>This tells us that the segments created by <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedjoA0kQyxPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCCdHXUdwAAAA%3D%3D" alt="stack H I with bar on top" loading="lazy"> are proportional to each other. So, we can write a proportion to solve for the missing length of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QB1GztwdwAAAA%3D%3D" alt="stack G H with bar on top" loading="lazy">.</li>
+<li>The proportion would be <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGYqgAxIzs%2FJL7JVUjZ3MzAwd1Oyc7PRz83EKesJkdWHGoHNIDegUgMDuFIcsq4oBunDXJZvZwvk5FPDqR7EO9UDr1PdsTpVH6TUDgAvtj3thAEAAA%3D%3D" alt="fraction numerator F I over denominator I E end fraction equals fraction numerator F H over denominator H G end fraction" loading="lazy"></li>
+<li>We substitute the values for each of the segments into the proportion.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqTwGkNTk%2FJ7%2FIVknZ3M3AwNxNyc7URj83D0PWDShrYKBkZwyR1YeZkW9nC%2BTkEzLUAmpoJlZDK4CymQhD9UFq7ADQiYUZ2AAAAA%3D%3D" alt="5 over 3 equals 8 over x" loading="lazy"></li>
+<li>Using cross-product, we can solve the proportion.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALWSTW7CMBCFrxINEsvY5UcBGltqF1mVQ5jIFIt4BiWWnOPXaeNAaSQEqBtbo2e%2F%2Bd7YuVXukLS2wkbAwbnThjHvfernKdWf7GW9XrFtOPK9bD9A5nZfqzJsmHRXS6qoFjDJCs6zAuQyZxb%2FqEVQOQc5%2F1FZ9CApQkG3TFe9qRk1bYNqLkybkyp1UhnUu1qrowDUvquA3RJxwCc5nbTv2WtPZ2KTC2IcsK4OY4z5BInGsqJGJ0hOOUMoYEfOkYVflONYs0Wccu9yZ%2Bw3HpP8X3lu%2BfiMxtMvhijp9UOx7vfIL3x1MYXyAgAA" alt="5 over 3 equals 8 over x
+
+5 times x equals 8 times 3
+
+bottom enclose 5 x equals 24 end enclose
+5 space space space space space space space 5
+
+x equals 4.8" loading="lazy"></li>
+</ul>
+<p>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsTygLLy7dSUKxwNrIHcfDDXFs5CkcizMwGy8sASenAxC4iYPsgtdgBpFSHrkgAAAA%3D%3D" alt="G H space equals space 4.8" loading="lazy">.</p>
+<h4><span style="color: #e67e23;">Example 4</span></h4>
+<p>Find the length of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdjoA0kQywfC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBKzDCUdwAAAA%3D%3D" alt="stack P L with bar on top" loading="lazy">.</p>
+<p><img id="501643" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L02IMGGeoMeanTriEx2.png" alt="MAT10M04L02IMGGeoMeanTriEx2.png" width="446" height="321" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/501643" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>Since we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdjoA0kQyx%2FC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eT5w87yIMU8f5AE7ACYVteHHAAAA" alt="stack P O with bar on top parallel to stack L J with bar on top" loading="lazy">, then the segments created are proportional: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaedvoA0kQyx%2FC0odKwRT4wxV4oSjQh5mUb2cL5OTjMzoAu9EBcAU%2BWI3WB%2FnODgAFPSPa5AAAAA%3D%3D" alt="fraction numerator K O over denominator O J end fraction equals fraction numerator K P over denominator P L end fraction" loading="lazy">.</li>
+<li>We can substitute in the values we know. Notice that we do not know the value of KO, but we do know the whole value of KJ and part of it OJ. So, we can use the segment addition postulate to help find KO by subtracting OJ from KJ.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK2STQqDMBBGryLZ16m0lFp0DmAVvUIqaZXqRKIQj9%2F4FxBsu2g3k8zM4%2BMFEtS8K5y%2BrqgNWdF1zQVAa%2B3qgyvVAzzfP0NikLEkMcOgviuem0NJbWqJ1wBMHW7pdIN5tQCpBaIVAEuSxNA08lN0th2dWSDejm4bngunKknclODPkJHQQ8fg23KlQujtTSiNsrtZlvA4zcBSdvDuZRYxsv2i%2FC9XwtMc%2FpsJDH8CX3NuR%2BAaAgAA" alt="fraction numerator K O over denominator O J end fraction equals fraction numerator K P over denominator P L end fraction
+
+fraction numerator 10 minus 4 over denominator 4 end fraction equals 4 over x
+
+6 over 4 equals 4 over x" loading="lazy"></li>
+<li>Now, we can use the cross product to solve for x.<br><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAL2SUQuCMBDHv4os6NElhWW5QT3nh5iycuR2ooP58ZulTkOIfOjldsf92f3u%2BMeS6dxrZKFqgnKtyyPGxhjfbH2o7jiIogNOrOQVkiuisbxVLLOPomGMbWyz3TvDfQ8osQWMxZ1ECtrYTIzEdcky7hVC8bTi7EGQ4qatEP7WdAhA16vmsj91U4chIxKH8CF2jeUkXGUF1NxToJkWoAhKQWuQaEI5jxWE%2FfW6X35c%2B7zpN%2Flb6QiWn2zuGINbAuetcOot3BqWPgHKsLi9twIAAA%3D%3D" alt="6 over 4 equals 4 over x
+
+6 times x equals 4 times 4
+
+bottom enclose 6 x equals 16 end enclose
+6 space space space space space space space space 6
+
+x equals 16 over 6" loading="lazy"></li>
+<li>Since dividing by 6 will create a repeating decimal and rounding a number is not an exact answer, then we should leave it as a fraction.</li>
+</ul>
+<p>So, the length of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYBNvpAEsTygbLy7WyBrHwgK60oMRlI5dkZmgFF8sBMKEsfJolFtQVcsTGqYn2QA%2B0Asc7SuacAAAA%3D" alt="P L equals 16 over 6 equals 8 over 3" loading="lazy">.</p>
+<h4><span style="color: #843fa1;"><strong><br><br>Midsegment of a Triangle</strong></span></h4>
+<p>A <strong>midsegment</strong> of a triangle is a line segment that connects the midpoints of two sides of the triangle. Each triangle has three midsegments, and these midsegments divide the triangle into smaller, related triangles. A key property of the midsegment is that it is always parallel to the third side of the triangle (the side that it doesn’t touch) and is half the length of that third side.</p>
+<p><img id="501955" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L02IMGMidSegment.png" alt="MAT10M04L02IMGMidSegment.png" width="317" height="423" loading="lazy"></p>
+<p>Given that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKxTC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QDZOiUMdwAAAA%3D%3D" alt="stack T U with bar on top" loading="lazy"> is a midsegment of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdIJCVCWYFwVnBEJY%2ByAI7AFn8TGdnAAAA" alt="triangle Q R S" loading="lazy">, here are things we know:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKxTC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eYFw84KJMU8f5AE7AHW7UBXHAAAA" alt="stack T U with bar on top parallel to stack Q S with bar on top" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYhNvpAEsQKhbLy7WyBrHwgK60oMRlI5dkZAgXywCwjCEsfJpdpFwg3IBhugJpyhaOBNdQUbFwjQ0sjfPIIbp6dMdRyktyVlpqXnJoCljKDS8HEMGzUxW43cugUwVmlcFYqhKUPCnc7ACeZ6Il%2BAQAA" alt="T U equals 1 half Q S space space rightwards arrow space space 3 equals 1 half open parentheses 6 close parentheses space minus space T r u e" loading="lazy"></li>
+<li>point T is a midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKxDC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCzQLkWdwAAAA%3D%3D" alt="stack R Q with bar on top" loading="lazy"></li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZBNvpAEsQKgbLy7WyBrHwgK60oMRlI5dkZAgXywCwjCEsfJodsQCDcADXlCkcDa6gpaNxMu0S4jjw4KwW7XvzuQ1gJl9UHhYEdAPFl%2BuMKAQAA" alt="R T equals 1 half R Q space space a n d space R T equals Q T" loading="lazy"></li>
+<li>point U is a midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKxjC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBFrZ6YdwAAAA%3D%3D" alt="stack R S with bar on top" loading="lazy"></li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXahNvpAEsQKhrLy7WyBrHwgK60oMRlI5dkZAgXywCwjCEsfJpdpF4TFADXlCkcDa6gpaNxMu0S4jjw4KwW7XmTjQzHch8X1%2BqAwsAMAilvf4QoBAAA%3D" alt="U S equals 1 half R S space space a n d space R U equals U S" loading="lazy"></li>
+</ul>
+<h4><br><br><br><br><br><br><br><br><br><br>Example 4</h4>
+<p>Find the lengths of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdvoA0kQyxHC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCBTWvidwAAAA%3D%3D" alt="stack W A with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaRdnoA0kQyxHC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAPtIf8dwAAAA%3D%3D" alt="stack Z A with bar on top" loading="lazy">, given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBnysiydwAAAA%3D%3D" alt="stack B C with bar on top" loading="lazy"> is a midsegment.</p>
+<p><img id="501981" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L02IMGMidsegmentEx.png" alt="MAT10M04L02IMGMidsegmentEx.png" width="538" height="178" loading="lazy"></p>
+<ul>
+<li>We can begin by finding the length of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdvoA0kQyxHC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCBTWvidwAAAA%3D%3D" alt="stack W A with bar on top" loading="lazy">.</li>
+<li>Since it is given that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBnysiydwAAAA%3D%3D" alt="stack B C with bar on top" loading="lazy"> is a midsegment, then we know that C is a midpoint of&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdvoA0kQyxHC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCBTWvidwAAAA%3D%3D" alt="stack W A with bar on top" loading="lazy">.</li>
+<li>Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbhNvpAEsRyhLLy7WyBrHwgK8%2FOCMjKA4upKVc4mVtDJTLtnNG16YMstwMAwTvdS4MAAAA%3D" alt="W A equals 2 times C A" loading="lazy">. Since we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbONvpAEsRyhLLy7WyBrHwgK8%2FOFMjKswMSQB12AELEUmhgAAAA" alt="C A equals 5" loading="lazy">, then we can find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbhNvpAEsRyhLLy7WyBrHwgK8%2FOCMjKA4upKVc4mVvDJUzhEgjFhgYQQX2QO%2BwAs%2FcqFo4AAAA%3D" alt="W A equals 2 times 5 equals 10" loading="lazy">.</li>
+<li>Next, we can find the value of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaRdnoA0kQyxHC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAPtIf8dwAAAA%3D%3D" alt="stack Z A with bar on top" loading="lazy">.</li>
+<li>Again, since we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBnysiydwAAAA%3D%3D" alt="stack B C with bar on top" loading="lazy"> is a midsegment, we can use the midsegment theorem.</li>
+<li>The theorem states that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZONvpAEsRyhrLy7WyBrHwgK60oMRlI5dkZAgXywCwjCEsfJpdpFwU3wBFugJpyhaOBNdQUNG6mXT5cRxF2HdgNhbkK7giINidzhDYMz%2BiDgsQOABJ3kl8ZAQAA" alt="B C equals 1 half Z A space space o r space Z A equals 2 times B C" loading="lazy">.</li>
+<li>Since we know that BC=2.7, then we can find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZRNvpAEsRyhLLy7dSUKxwNrIHcfDDXFs5CkcizMwKy8mASTubYJPTgYubIioky3hSLKSYQMX2QV%2B0A%2FBNMGfEAAAA%3D" alt="Z A space equals space 2 times 2.7 space equals space 5.4" loading="lazy">.</li>
+</ul>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbhNvpAEsRyhLLy7WyBrHwgK8%2FO0ADIzLMDEkAtdgChftEOYQAAAA%3D%3D" alt="W A equals 10" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZRNvpAEsRyhLLy7WyBrHwgK8%2FOFMjKA4vpwcVMIGL6INvsAAN7Ca90AAAA" alt="Z A equals 5.4" loading="lazy">.</p>
+<h4><strong><br>Conclusion</strong></h4>
+<p>In this lesson, we learned about the geometric mean and how it applies to right triangles, especially when dealing with altitudes. We also explored the midsegment of a triangle and the midsegment theorem, which tells us that the midsegment is always parallel to one side of the triangle and half its length. Lastly, we saw how proportions are created when a line inside a triangle is parallel to one side, allowing us to solve for unknown lengths. By mastering these concepts, you’ll be better equipped to handle problems involving triangles and their special properties in Geometry.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is the geometric mean, and how does it differ from the arithmetic mean?</p>
+<p>2. How can the geometric mean be used to solve problems in geometry?</p>
+<p>3. What is the Midsegment Theorem, and how is it applied in triangles and trapezoids?</p>
+<p>4. How can proportions be set up and solved using midsegments in triangles and trapezoids?</p>
+<p>5. How does the midsegment relate to other sides of a triangle or trapezoid?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.02 &middot; Geometric Mean and Midsegments</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

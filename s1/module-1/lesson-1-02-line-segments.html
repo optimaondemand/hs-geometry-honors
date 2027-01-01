@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.02 Line Segments</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Introduction to Geometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.02</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Introduction to Geometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.02</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Line Segments</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Accuracy: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The degree to which a measurement or calculation is close to the true value or standard. In geometry, accuracy refers to how precisely shapes, distances, and angles are measured or drawn.</span></p>
+<p><strong>Collinear: </strong>Points that lie on the same straight line. For instance, Points A, B, and C are collinear if a single line can pass through all of them.</p>
+<p><strong>Compass: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A drawing tool used to create circles or arcs. It consists of two arms: one with a pointed end to anchor at a center point and the other with a pencil to draw the circle.</span></p>
+<p><strong>Congruent: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Figures or shapes that are the same size and shape. Congruent figures have corresponding sides and angles that are equal.</span></p>
+<p><strong>Construction: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The process of drawing geometric shapes, angles, or lines accurately using tools such as a compass and straightedge, rather than measurements.</span></p>
+<p><strong>Coordinate: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A set of values that show an exact position. In a plane, coordinates are usually written as (x, y) and represent a point’s location on a coordinate grid.</span></p>
+<p><strong>Copy: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">To create an exact replica of a geometric figure using precise methods and tools. For example, copying a line segment means drawing another segment that is exactly the same length.</span></p>
+<p><strong>Distance: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The length of the shortest path between two points. In geometry, distance can be measured between points, along a line segment, or around the perimeter of a shape.</span></p>
+<p><strong>Endpoints: </strong>The points at either end of a line segment or the initial point of a ray. For instance, Segment AB has endpoints A and B.</p>
+<p><strong>Line: </strong>A straight path that extends infinitely in both directions with no thickness. It is often represented with two points (e.g., Line AB).</p>
+<p><strong>Line Segment: </strong>Part of a line that has two endpoints and is finite in length. For instance, Segment CD has endpoints C and D.</p>
+<p><strong>Measurement: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The process of determining the size, length, or amount of something, typically using standard units. In geometry, measurement is used to determine lengths, angles, areas, and volumes.</span></p>
+<p><strong>Point: </strong>A location in space with no size or dimension, represented by a dot and usually labeled with a capital letter (e.g., Point A).</p>
+<p><strong>Straightedge: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A tool used for drawing straight lines. Unlike a ruler, a straightedge does not have measurement markings. It is used purely for making straight lines in geometric constructions.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>In today's lesson, we will explore the fundamentals of line segments and the process of constructing a copy of a line segment using geometric tools. Understanding how to accurately measure, construct, and identify line segments is essential in geometry. By the end of this lesson, you will be able to describe the tools and methods used for geometric constructions, demonstrate how to use a compass and straightedge to construct a copy of a given line segment, determine the length of a line segment using a distance formula, identify congruent line segments, and identify the parts of a line segment.</span></p>
+<h4><span style="text-decoration: underline;"><strong><br></strong></span><span style="color: #e67e23;"><strong>Line Postulate</strong></span></h4>
+<p><strong>Definition:</strong> The Line Postulate states that through any two points, there is exactly one line.</p>
+<p><strong>Relation to the Lesson:</strong></p>
+<ul>
+<li>The Line Postulate is foundational in geometry because it ensures that a unique line can be drawn between any two distinct points.</li>
+<li>In the context of constructing line segments, this postulate guarantees that when you select two points to define a segment, there is a single, straight path that connects them.</li>
+</ul>
+<p>In the previous lesson, we learned what a line is and what a line segment is. Let's review these two definitions, then more specifically look at what makes a line segment and how to determine the length of a line segment.</p>
+<p><br>A&nbsp;<strong>line</strong> is a straight path that extends infinitely in both directions with no thickness. It is often represented with two points and can be identified with the notation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtALlcO9N5AAAA" alt="stack A B with left right arrow on top" loading="lazy">.</p>
+<p><img id="334022" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGLine.png" alt="MAT10M01L01IMGLine.png" width="471" height="226" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334022" data-api-returntype="File" loading="lazy"></p>
+<p>A&nbsp;<strong> line segment</strong> is part of a line that has two endpoints and is finite in length. It can be identified with the notation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdroA0kQyw%2FC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAmxbSEdwAAAA%3D%3D" alt="stack M N with bar on top" loading="lazy">.</p>
+<p><img id="334037" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGLineSegment.png" alt="MAT10M01L01IMGLineSegment.png" width="362" height="119" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334037" data-api-returntype="File" loading="lazy"></p>
+<p>In this image, the endpoints are point M and point N. Points are always labeled with a capital letter. The endpoints are where the line segment begins and ends and what we use to measure the length of the segment.</p>
+<h4><br><br><span style="color: #e67e23;"><strong>Ruler Postulate</strong></span></h4>
+<p><strong>Definition:</strong> The Ruler Postulate states that the points on a line can be paired with real numbers such that:</p>
+<ol>
+<li>Any two points can have coordinates 0 and 1.</li>
+<li>The distance between any two points is the absolute value of the difference of their coordinates.</li>
+</ol>
+<p><strong>Relation to the Lesson:</strong></p>
+<ul>
+<li>The Ruler Postulate allows us to measure the length of line segments using a number line or coordinate system.</li>
+<li>This postulate underlies the method of determining the length of a segment using the distance formula on a number line, which is critical for identifying congruent segments and performing accurate constructions.</li>
+</ul>
+<h4><br><strong><span style="color: #e67e23;">Applying the Ruler Postulate</span></strong></h4>
+<p>To measure a line segment, you can use a ruler when working in the real world.</p>
+<p><img id="336530" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L02IMGRulerLineSeg.png" alt="MAT10M01L02IMGRulerLineSeg.png" width="507" height="130" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/336530" data-api-returntype="File" loading="lazy"></p>
+<p>In the image above, we put the first endpoint at 0 and see where the second endpoint is on the ruler. We see that the second endpoint is at the halfway mark between 4 and 5.</p>
+<p>This makes the length of segment CD to be 4.5 inches or 4.5 in.</p>
+<h4><br><strong><span style="color: #e67e23;">Measuring a Line Segment on a Number Line</span></strong></h4>
+<p><span>To measure the length of a segment or to use the distance formula, the Ruler Postulate provides the basis.</span></p>
+<ul style="list-style-type: circle;">
+<li>The distance between any two points is the absolute value of the difference of their coordinates.</li>
+</ul>
+<h4><span style="color: #b96ad9;">Example 1</span></h4>
+<p><span>Line segment EF is shown on a number line. Find the length of the line segment.</span></p>
+<h4><span><img id="336531" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L02IMGNumLine_Segment1.png" alt="MAT10M01L02IMGNumLine_Segment1.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/336531" data-api-returntype="File" loading="lazy"></span></h4>
+<ul>
+<li><span>To find the length or distance of the line segment, we take the absolute value of the difference between the two endpoints.</span></li>
+<li><span>Since the first endpoint is at 0, it is similar to measuring on a ruler, but instead of a unit like inches or centimeters, we just say units.</span></li>
+<li><span>The first endpoint is at 0 and the second one is at 7.</span></li>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpCvkFqXm2SjVKCsk5%2BcWpIBZQrii%2FHEjm2Znb6ANJm9x8O10gKx8sZgAR04co0oeaA1ZkC1WEz2i4oVh1IskCHWoHACVTZVjXAAAA" alt="open vertical bar 7 minus 0 close vertical bar equals open vertical bar 7 close vertical bar equals 7" loading="lazy"></span></li>
+</ul>
+<p><strong>We find the length of EF to be 7 units.</strong></p>
+<p><span>The absolute value allows us to subtract either 0-7 or 7-0 and still get the same answer since an absolute value makes it positive. Remember distance or length is always positive!</span></p>
+<h4><span><br><span style="color: #b96ad9;">Example 2</span></span></h4>
+<p><span>Shown on the number line is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyw3C0odK5dupKVc4ulkDBfJBohB9%2BiAL7QC39p%2BRdwAAAA%3D%3D" alt="stack E F with bar on top" loading="lazy">. Find the length of the segment.</span></p>
+<h4><span><img id="336532" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L02IMGNumLine_Segment2.png" alt="MAT10M01L02IMGNumLine_Segment2.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/336532" data-api-returntype="File" loading="lazy"></span></h4>
+<ul>
+<li><span>To find the length of the segment we can begin by identifying the coordinate where the two endpoints are. The first endpoint is at 4 and the second is at 8.5.</span></li>
+<li><span>Next, we take the absolute value of the difference between them.</span></li>
+<li><span><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpCvkFqXm2SjVKCsk5%2BcWpIBZQrii%2FHEjm2VnY6ANJm9x8Oz0gKx8sZgoX04WLmUDE9CEa9aFmgxXZQhURY50JbuvwGU1AI9DHdgAJFYASIAEAAA%3D%3D" alt="open vertical bar 8.5 minus 4 close vertical bar equals open vertical bar 4.5 close vertical bar equals 4.5" loading="lazy"></span></li>
+</ul>
+<p><span>This means the length of EF is 4.5 units.</span></p>
+<p><span><br><br>Now, we will explore the Segment Congruence Theorem and identify congruent segments.</span></p>
+<h4><span style="color: #e67e23;"><strong>Segment Congruence Theorem</strong></span></h4>
+<p><strong>Definition:</strong> The Segment Congruence Theorem states that two segments are congruent if and only if they have the same length.</p>
+<p><strong>Geometric Notations:&nbsp;</strong></p>
+<ul>
+<li>If two segments are congruent, we use this notation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ec5w81yIMU8f5AE7AFsJtNvHAAAA" alt="stack A B with bar on top approximately equal to stack C D with bar on top" loading="lazy">.</li>
+<li>If two segments have equal length or measure, we use this notation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRygrLy7WyBrHywmDNc1gXC0gfZYQcABTarbWoAAAA%3D" alt="A B equals C D" loading="lazy">.</li>
+<li>Note the use of the segment notation above the letters and the congruent symbol <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRiam1jb6QA6QAErZAQAIutRZSQAAAA%3D%3D" alt="approximately equal to" loading="lazy"> in the first example. Then in the second example no segment notation above the letters and the use of the = symbol. When talking about segments versus measurements, we use different notations; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBf7LJ2dwAAAA%3D%3D" alt="stack A B with bar on top" loading="lazy"> represents the segment AB, whereas AB represents the length of the segment AB.</li>
+</ul>
+<p><strong>Relation to the Lesson:</strong></p>
+<ul>
+<li>This theorem is essential for identifying and verifying congruent segments. When constructing or comparing line segments, it ensures that segments of equal length are congruent.</li>
+<li>Understanding this theorem helps students recognize that if two segments are congruent, any geometric properties or constructions involving one segment apply equally to the other.</li>
+</ul>
+<h4><span><br><span style="color: #b96ad9;">Example 1</span></span></h4>
+<p><span>Find the lengths of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyw3C0odK5dupKVc4ulkDBfJBohB9%2BiAL7QC39p%2BRdwAAAA%3D%3D" alt="stack E F with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QB1GztwdwAAAA%3D%3D" alt="stack G H with bar on top" loading="lazy"> to see if they are congruent.</span></p>
+<p><span><img id="336542" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L02IMGCongSegments1.png" alt="MAT10M01L02IMGCongSegments1.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/336542" data-api-returntype="File" loading="lazy"></span></p>
+<ul style="list-style-type: square;">
+<li><span>For segment EF, the endpoints are at 4.3 and 6.8. The length of segment EF is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI2QwQ7CIBBEf4Vg4s2uWjVtBRLv9iNMRUtSoGkx9ODHu6UNp0a9TB6zwyyB6ZuryaAb03NaO9cWAN77xKeJ7Z6wy%2FMMSowEKa9UMP2QppJ3YltpOH1TUjW2lyPhrLMe1YgTA1SmrUiQbPCy6G2id1jIpZMHUxnM%2B0KIz6F%2FnrBfqD7%2Brv56EU%2Fr1XDZnueBEi8kFchEUpFcpH4iGL9bfAA0g7R%2BdQEAAA%3D%3D" alt="open vertical bar 6.8 minus 4.3 close vertical bar equals open vertical bar 2.5 close vertical bar equals 2.5 space u n i t s" loading="lazy">.</span></li>
+<li><span>For segment GH, the endpoints are at 9 and 11.5. The length of segment GH is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAH2QwQ7CIBBEf4Vg4k1WNCailMS7%2FQhT0ZIUtikYevDjpdBw9LL7MjM7h5X2EXoy28H5hvYhjBeAGCOLR4bTG7gQZ2hTJI%2F2TpW0L%2B06%2FSQ4atfQLyXdgF4vlLwJY5pOcS4hLWlRsUSYxVPVdlUTRYNyCWt5DjU1dPhbtt3Mt%2F11NYz6JDKZXCVTKVTyhWB5gPoB9BjyTQcBAAA%3D" alt="open vertical bar 11.5 minus 9 close vertical bar equals 2.5 space u n i t s" loading="lazy">.</span></li>
+</ul>
+<p><span>Since the lengths of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyw3C0odK5dupKVc4ulkDBfJBohB9%2BiAL7QC39p%2BRdwAAAA%3D%3D" alt="stack E F with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QB1GztwdwAAAA%3D%3D" alt="stack G H with bar on top" loading="lazy"> are the same, the segments are congruent.</span></p>
+<h4><span><br><span style="color: #b96ad9;">Example 2</span></span></h4>
+<p><span>Find the lengths of the segments <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyw3C0odK5dupKVc4ulkDBfJBohB9%2BiAL7QC39p%2BRdwAAAA%3D%3D" alt="stack E F with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QB1GztwdwAAAA%3D%3D" alt="stack G H with bar on top" loading="lazy">&nbsp; to see if they are congruent.</span></p>
+<p><span><img id="336541" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L02IMGCongSegments2.png" alt="MAT10M01L02IMGCongSegments2.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/336541" data-api-returntype="File" loading="lazy"></span></p>
+<ul style="list-style-type: square;">
+<li><span>For segment EF, the endpoints are at 4.3 and 7.5. The length of segment EF is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAG2Q0QrCIBSGX0UMustTraiVCt23h4hlTZg6puEuevicGweKbn4%2BvvOfI8jNLTRkMK31gjYhdCeAGCOLBXP9EzZleYQqVXJUVyq5eShbqztxnbKCvimpW%2BfVSGnWu5jSygOHlNw4yRK57PboVuh2f3rF5GA6BvN7uSR%2BS1%2BLW3TLxXBZn%2BeBlq9EOpNF0kgByU8E45%2FID2NQFDoaAQAA" alt="open vertical bar 7.5 minus 4.3 close vertical bar equals 3.2 space u n i t s" loading="lazy">.</span></li>
+<li><span>For segment GH, the endpoints are at 9.5 and 12.3. The length of segment GH <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAG2QwQqDMAyGX6V0sNvMnAx01sLu8yGG62bBNmI76mEPv1olJy%2FJx5efBCLM0%2FdsNoN1De%2B9H28AIYQsFBlOH8irqoQ2RlJpH1wK81a2Uy%2BGo7IN%2F3HWDejUQnE2YYjVyvwiIDZhUGaRMMmC3IlctZO7rg7WbbAdTKGGQnsHSnLHw3w%2F19tAy28kncgSaSJP5FaC5SnyD2resEkbAQAA" alt="open vertical bar 12.3 minus 9.5 close vertical bar equals 2.8 space u n i t s" loading="lazy">.</span></li>
+</ul>
+<p><span>Since the lengths of the segments are different, the segments are NOT congruent.</span></p>
+<p><span><br>The last concept we will explore is constructing a copy of a line segment.</span></p>
+<ul>
+<li>When we construct a copy of a segment or compare segments, the Segment Congruence Theorem assures us that segments of equal length are congruent. This is crucial for verifying the accuracy of our constructions and for identifying congruent segments in geometric problems.</li>
+</ul>
+<h4><strong><br><span style="color: #e67e23;">Constructing Congruent Segments</span></strong></h4>
+<ul>
+<li>Given Segment AB, draw a starting point C below the given segment.</li>
+<li>Draw a ray starting from point C that is longer than the given segment AB.</li>
+<li>Use a compass to measure the length of AB and leave it open to that length.</li>
+<li>Starting at point C with the compass open to the length of AB, use the compass to make an arc that marks point D such that Segment CD is congruent to Segment AB.</li>
+<li>According to the Segment Congruence Theorem, since CD is the same length as AB, Segment CD is congruent to Segment AB.</li>
+</ul>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT10M01L02VIDSegementConstruction" src="https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1/MAT10M01L02VIDSegementConstruction.mp4">Your browser cannot play this video.</video></p>
+<p>Final image of the construction of copying a line segment.</p>
+<p><img id="336577" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L02IMGSegmentConstruction.jpg" alt="MAT10M01L02IMGSegmentConstruction.jpg" width="758" height="258" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/336577" data-api-returntype="File" loading="lazy"></p>
+<h4><br>Conclusion</h4>
+<p>The Line Postulate, Ruler Postulate, and Segment Congruence Theorem are integral to understanding and working with line segments in geometry. These principles ensure that we can construct, measure, and compare segments accurately, laying a strong foundation for further geometric study. By mastering these concepts, students gain the tools needed for precise geometric constructions and a deeper comprehension of geometric relationships.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol style="list-style-type: decimal;">
+<li>Why is it important to be able to construct a copy of a line segment accurately?</li>
+<li>What mathematical properties are preserved when you construct a copy of a line segment?</li>
+<li>How does the use of a compass and straightedge in construction differ from using measuring tools like rulers?</li>
+<li>How can errors in measuring or calculating segment lengths impact the outcomes of real-life projects?</li>
+<li>What are the limitations of using geometric constructions in practical applications?</li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.02 &middot; Line Segments</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.05 Law of Sines (Honors Only)</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Trigonometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.05</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Trigonometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.05</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Law of Sines (Honors Only)</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Acute Triangle</strong>: A triangle where all three angles are less than 90°.</p>
+<p><strong>Ambiguous Case</strong>: A situation in the Law of Sines where two different triangles can satisfy the given conditions, occurring in SSA configurations.</p>
+<p><strong>Angle-Side Relationship</strong>: A property stating that the largest angle in a triangle is opposite the longest side, and the smallest angle is opposite the shortest side.</p>
+<p><strong>Law of Sines</strong>: A formula stating that in any triangle, the ratio of the length of a side to the sine of its opposite angle is constant <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq0y7RRh9I2uQW5ZeD%2BcWZeVCRtNS85NQUsKAjREgfLqYPUa8PMyffzhbIyUc2OIkYg53IMDiZGIOdCRisDwoyOwCtv%2BAKOQEAAA%3D%3D" alt="fraction numerator a over denominator sin open parentheses A close parentheses end fraction equals fraction numerator b over denominator sin open parentheses B close parentheses end fraction equals fraction numerator c over denominator sin open parentheses C close parentheses end fraction" loading="lazy">.</p>
+<p><strong>Oblique Triangle</strong>: A triangle that does not contain a right angle.</p>
+<p><strong>Opposite Angle</strong>: The angle directly across from a given side in a triangle.</p>
+<p><strong>Proportionality</strong>: A relationship where two ratios are equal.</p>
+<p><strong>SSA (Side-Side-Angle)</strong>: A triangle configuration where two sides and a non-included angle are known, which can lead to the ambiguous case.</p>
+<p><strong>Supplementary Angles</strong>: Two angles that add up to 180°.</p>
+<p><strong>Triangle</strong>: A polygon with three sides and three angles, classified by its angles (acute, obtuse, or right) or sides (scalene, isosceles, equilateral).</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore the Law of Sines and how it can be used to solve triangles that do not contain a right angle. You will learn when the Law of Sines is appropriate and how to use it to find missing side lengths or angles in oblique triangles. By the end of this lesson, you’ll be able to apply the Law of Sines to both mathematical problems and real-world scenarios.</p>
+<h4><span style="color: #843fa1;"><strong><br>What is the Law of Sines?</strong></span></h4>
+<p>The <strong>Law of Sines</strong> states <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq0y7RRh9I2uQW5ZeD%2BcWZeVCRtNS85NQUsKAjREgfLqYPUa8PMyffzhbIyUc2OIkYg53IMDiZGIOdCRisDwoyOwCtv%2BAKOQEAAA%3D%3D" alt="fraction numerator a over denominator sin open parentheses A close parentheses end fraction equals fraction numerator b over denominator sin open parentheses B close parentheses end fraction equals fraction numerator c over denominator sin open parentheses C close parentheses end fraction" loading="lazy">; where&nbsp;<em>a</em>,&nbsp;<em>b</em>, and&nbsp;<em>c</em> are the sides of a triangle and&nbsp;<em>A</em>,&nbsp;<em>B</em>, and&nbsp;<em>C</em> are the angles opposite those sides.</p>
+<p>The ratio of the length of the side of any triangle to the sine of the angle opposite that side is the same for all three sides of the triangle.</p>
+<p>It applies to <strong>oblique triangles</strong>, where no right angle exists.</p>
+<p><img id="542503" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L05IMGLawofSines.png" alt="MAT10M05L05IMGLawofSines.png" width="518" height="298" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/542503" data-api-returntype="File" loading="lazy"></p>
+<p>This law is particularly useful in the following cases:</p>
+<ol>
+<li><strong>ASA (Angle-Side-Angle)</strong>: When two angles and the included side are known.</li>
+<li><strong>AAS (Angle-Angle-Side)</strong>: When two angles and a non-included side are known.</li>
+<li><strong>SSA (Side-Side-Angle)</strong>: When two sides and a non-included angle are known (this is the ambiguous case).</li>
+</ol>
+<h4><span style="color: #843fa1;"><strong><br><br>Steps to Solve a Triangle Using the Law of Sines</strong></span></h4>
+<ol>
+<li><strong>Identify the Known Values</strong>: Determine which sides and angles are given.</li>
+<li><strong>Set Up the Proportion</strong>: Use the Law of Sines to relate the given information to the unknown values.</li>
+<li><strong>Solve for the Missing Values</strong>: Rearrange the equation and use a calculator to find the missing side or angle.</li>
+<li><strong>Check for Ambiguity</strong> (SSA only): If SSA is given, determine if one, two, or no triangles satisfy the conditions.</li>
+</ol>
+<h4><br><br><span style="color: #e67e23;">Example 1 - Solving a SAA Triangle</span></h4>
+<p>Solve the triangle shown where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYuNvpAEsRyg7Ly7WyBrHwgK8%2FOHMjKA4vpwcVMIWL6INvsAEsOs2d0AAAA" alt="D F equals 7.5" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadK5CVCZayhYrl2ZlaAJl5MPVOMNX6IAvtAG4yHGd3AAAA" alt="angle E equals 58 degree" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVCZayhYrl2VmYA5l5MPVOMNX6IAvtAPYglr53AAAA" alt="angle F equals 87 degree" loading="lazy">.</p>
+<p><img id="546022" style="margin-right: 20px; float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L05IMGLofSExSAA.png" alt="MAT10M05L05IMGLofSExSAA.png" width="422" height="469" loading="lazy"></p>
+<h4><span style="color: #e03e2d;"><br><br>Solution:</span></h4>
+<ol style="list-style-type: decimal;">
+<li>To begin, we can find the 3rd angle of the triangle using the Triangle Sum Theorem; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVCZbShorl2ZlaAJl5MPVOcNXIaizMcamxhasxtDDAqkgf5HI7ACe3FDvAAAAA" alt="angle D plus 58 degree plus 87 degree equals 180 degree" loading="lazy">.
+<ul style="list-style-type: circle;">
+<li>We will now add the two angles and subtract from 180 to solve for angle D; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVCZayhYrl2RlaGADZeTANTnDl%2BXa6UFZaal5yagqQUZRfDtZjagHXog03yMIcIqgPUaaP0IbLOl2EqIkpXBSh1tgUq8v0QWFhBwDWdf19EgEAAA%3D%3D" alt="angle D equals 180 degree minus open parentheses 58 plus 87 close parentheses equals 180 minus 145 equals 35 degree" loading="lazy">.</li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKYKHk%2FJz8IlslZTc3AyBQslNTrjAyMjKwttHPzQfqy8TUp5tZkpiTmYxduwtQXyYp9tlCLcojVoOxKVBHHolecoJ5SB%2BkwA4ARnQteUEBAAA%3D" alt="bold angle bold italic D bold equals bold 35 bold degree" loading="lazy">.</li>
+</ul>
+</li>
+<li>Next, we need to identify the ratio we will use to solve for the two missing sides. We will use the SAME ratio based on the side and angle opposite we are given. You should never use a side you solved for as it will be an estimation.
+<ul style="list-style-type: circle;">
+<li>We see that we are given side e and angle E. So, we can use the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq0y7VRh9I2uQW5ZeD%2BcWZeVCRfDs15QpHA2sgNx8s5QqR0Ieo1YeaoQ%2By3A4AgTC5koMAAAA%3D" alt="fraction numerator e over denominator sin space E end fraction" loading="lazy"> or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAADWO6QmAMAxGVxEHaBARD2omsEOIZ8G2UgtxfKOtf17Cx8shzRj27DaHvfp8D%2BHsAIhIUCmc36Bo2wYUKx%2FUkKM0qx8nLt4R02ItgSmNQ8Gd%2B7IqZpCkSI2Xtpzpd8dip2WObvPLf5jGIF2C90V8AKxiLoOpAAAA" alt="fraction numerator 7.5 over denominator sin open parentheses 58 close parentheses end fraction" loading="lazy">.</li>
+<li><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;"><strong>We do not calculate and approximate the sin(58) for the ratio. We leave as shown. We will not calculate anything until we isolate what we are solving for so as to not create truncated rounding. This is very important as it will throw your answers off if you do this.</strong></span></span></li>
+</ul>
+</li>
+<li>Now, let's set up our first proportion to solve for side f or DE.
+<ul style="list-style-type: circle;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAIWPUQrCMAyGryI7QIOIrJMuJ3CHGHNzBdtIV4jHN1vTV335Gz7%2BfKEujHk9fcIrbn2z5vy%2BATCz4Yuh9IRz11kYpHLEcG%2FQhSWNkzyJWDJi60DSBUIjEx3sWhhoqaTHzUdhfnfMcZofpWtruUJdg3qJsFezAo%2BLen6abfvHDPvn8Qss4MM4AwEAAA%3D%3D" alt="fraction numerator 7.5 over denominator sin open parentheses 58 close parentheses end fraction equals fraction numerator f over denominator sin open parentheses 87 close parentheses end fraction" loading="lazy"></li>
+<li>We will use this proportion to cross-multiply and solve for f or side DE. Remember that the side opposite an angle can be labeled with the lowercase letter of the uppercase letter represented by the angle.<br><br><br><br></li>
+<li><img id="546061" src="https://optimaondemand.github.io/hs-geometry-honors/media/WorkSAASide1.jpg" alt="WorkSAASide1.jpg" width="304" height="197" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546061" data-api-returntype="File" loading="lazy"></li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-1f78815a-67bb-4869-843b-450eb83957ae.png" alt="image.png" width="545" height="72" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546063" data-api-returntype="File" loading="lazy"></li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mQogPWWJRZmJeSW2Skn5OSm6mSWJOZnJSmCZ5Pyc%2FCJbJWU3NwMgULJzsdHPzSRDnytUXz6mPuwa1JQrjIxMLKyB%2BvKB%2BvKI1WcB1JBHikV6JNtgArFCHyRpBwBn1pOxdAEAAA%3D%3D" alt="bold italic D bold italic E bold almost equal to bold 8 bold. bold 84" loading="lazy">.</li>
+</ul>
+</li>
+<li>Last, we will set up our next proportion to solve for side d or EF. We will use the angle measure we found in the first step which is why it was important to do that first.
+<ul style="list-style-type: circle;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAIWPUQqDMAyGrzI8QMMQmY6aE8xDiLpZWJtRC%2FH4izZ93V7%2Bho8%2FX6j1Y1ovu3%2BHra%2FWlD53AGY2XBuKL7h2XQuDVM4YHhVa%2F4zjJE8klgx4syBpPaGRiU7WZAZayulwc0GYOxxLmJY5d9tSLlDXoFwi7NWswOGsnp%2FmuvljhuPz%2BAXkMhf1AwEAAA%3D%3D" alt="fraction numerator 7.5 over denominator sin open parentheses 58 close parentheses end fraction equals fraction numerator d over denominator sin open parentheses 35 close parentheses end fraction" loading="lazy"></li>
+<li><img id="546075" src="https://optimaondemand.github.io/hs-geometry-honors/media/WorkSAASide2.jpg" alt="WorkSAASide2.jpg" width="247" height="209" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546075" data-api-returntype="File" loading="lazy"></li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-4075dbb5-531c-4473-8820-7c2fccea2c7c.png" alt="image.png" width="542" height="71" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546077" data-api-returntype="File" loading="lazy"></li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mQogPWWJRZmJeSW2Skn5OSm6mSWJOZnJSmCZ5Pyc%2FCJbJWU3NwMgULJztdHPzSRDnxtUXz6mPuwabIEa8oEa8ojVYArUkEeKDXqk2mBgDrFCHyRpBwA3EseMbQEAAA%3D%3D" alt="bold italic E bold italic F bold equals bold 5 bold. bold 07" loading="lazy">.</li>
+</ul>
+</li>
+</ol>
+<p>Final Answer:</p>
+<ul style="list-style-type: circle;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKYKHk%2FJz8IlslZTc3AyBQslNTrjAyMjKwttHPzQfqy8TUp5tZkpiTmYxduwtQXyYp9tlCLcojVoOxKVBHHolecoJ5SB%2BkwA4ARnQteUEBAAA%3D" alt="bold angle bold italic D bold equals bold 35 bold degree" loading="lazy">,&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mQogPWWJRZmJeSW2Skn5OSm6mSWJOZnJSmCZ5Pyc%2FCJbJWU3NwMgULJzsdHPzSRDnytUXz6mPuwa1JQrjIxMLKyB%2BvKB%2BvKI1WcB1JBHikV6JNtgArFCHyRpBwBn1pOxdAEAAA%3D%3D" alt="bold italic D bold italic E bold almost equal to bold 8 bold. bold 84" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mQogPWWJRZmJeSW2Skn5OSm6mSWJOZnJSmCZ5Pyc%2FCJbJWU3NwMgULJztdHPzSRDnxtUXz6mPuwabIEa8oEa8ojVYArUkEeKDXqk2mBgDrFCHyRpBwA3EseMbQEAAA%3D%3D" alt="bold italic E bold italic F bold equals bold 5 bold. bold 07" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><br>Example 2 - Solving a ASA Triangle</span></h4>
+<p>Solve the triangle shown where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYeNvpAEsTyhLLy7WyBrHwgK8%2FO2AjIzLMDEkAtdgAqYHjjYQAAAA%3D%3D" alt="H I equals 32" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadB5CVCZayhYrl2ZlYAJl5MPVOMNX6IAvtAMgfV3p3AAAA" alt="angle H equals 48 degree" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCZayhYrl2RlaApl5MPVOMNX6IAvtADN208B3AAAA" alt="angle I equals 19 degree" loading="lazy">.</p>
+<p><img id="546021" style="margin-right: 20px; float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L05IMGLofSExASA.png" alt="MAT10M05L05IMGLofSExASA.png" width="642" height="250" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546021" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution:</span></h4>
+<ol style="list-style-type: decimal;">
+<li>To begin, we can find the 3rd angle of the triangle using the Triangle Sum Theorem; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCZbShorl2ZlYAJl5MPVOcNXIagwtcamxRaixMMCqSB%2FkcjsA7TCl6sAAAAA%3D" alt="angle G plus 48 degree plus 19 degree equals 180 degree" loading="lazy">.
+<ul style="list-style-type: circle;">
+<li>We will now add the two angles and subtract from 180 to solve for angle G; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCZayhYrl2RlaGADZeTANTnDl%2BXa6UFZaal5yagqQUZRfDtZjYgHXoo0wyBIiqA9Rpo%2FQhss6XbiomTlcEEmpoTFWl%2BmDwsIOACMVD4cSAQAA" alt="angle G equals 180 degree minus open parentheses 48 plus 19 close parentheses equals 180 minus 67 equals 113 degree" loading="lazy">.</li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKYKHk%2FJz8IlslZTc3AyBQslNTrjAyMjKwttHPzQfqy8TUp5tZkpiTmYxduztQXyYp9tlCLcojVoOhoTFQSx6JfnKC%2BUgfpMAOAD0liChCAQAA" alt="bold angle bold italic G bold equals bold 113 bold degree" loading="lazy">.</li>
+</ul>
+</li>
+<li>Next, we need to identify the ratio we will use to solve for the two missing sides. We will use the SAME ratio based on the side and angle opposite we are given. You should never use a side you solved for as it will be an estimation.
+<ul style="list-style-type: circle;">
+<li>We see that we are given side g and we found angle G. So, we can use the ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAq0y7dRh9I2uQW5ZeD%2BcWZeVCRfDs15QpHA2sgNx8s5Q6R0Ieo1YeaoQ%2By3A4AKnHQ%2FoMAAAA%3D" alt="fraction numerator g over denominator sin space G end fraction" loading="lazy"> or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87YyEYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlaGhMUSZPlxUH6JDH2qUPsgNdgAtRR9wigAAAA%3D%3D" alt="fraction numerator 32 over denominator sin open parentheses 113 close parentheses end fraction" loading="lazy">.</li>
+<li><span style="text-decoration: underline;"><span style="color: #000000; text-decoration: underline;"><strong>We do not calculate and approximate the sin(113) for the ratio. We leave as shown. We will not calculate anything until we isolate what we are solving for so as to not create truncated rounding. This is very important as it will throw your answers off if you do this.</strong></span></span></li>
+</ul>
+</li>
+<li>Now, let's set up our first proportion to solve for side h or GI.
+<ul style="list-style-type: circle;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87YyEYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlaGhMUSZPlxUH6JDH2ZUvp0tkJOPMDvTLgNqEF6jTSwImKwP8p0dAKAtbp7kAAAA" alt="fraction numerator 32 over denominator sin open parentheses 113 close parentheses end fraction equals fraction numerator h over denominator sin open parentheses 48 close parentheses end fraction" loading="lazy"></li>
+<li>We will use this proportion to cross-multiply and solve for h or side GI. Remember that the side opposite an angle can be labeled with the lowercase letter of the uppercase letter represented by the angle.</li>
+<li><img id="546100" src="https://optimaondemand.github.io/hs-geometry-honors/media/WorkASASide1.jpg" alt="WorkASASide1.jpg" width="242" height="195" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546100" data-api-returntype="File" loading="lazy"></li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-81af6395-cc50-4dce-9e5a-ed9a1547de6d.png" alt="image.png" width="517" height="66" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546103" data-api-returntype="File" loading="lazy"></li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mQogPWWJRZmJeSW2Skn5OSm6mSWJOZnJSmCZ5Pyc%2FCJbJWU3NwMgULJzt9HPzSRDnydUXz6mPuwa1JQrjIxMLKyB%2BvKB%2BvKI1WdkCtSRR4pNeqRaYWEMsUIfJGkHALFR8k51AQAA" alt="bold italic G bold italic I bold almost equal to bold 25 bold. bold 83" loading="lazy">.</li>
+</ul>
+</li>
+<li>Last, we will set up our next proportion to solve for side i or HG.
+<ul style="list-style-type: circle;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87YyEYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlaGhMUSZPlxUH6JDH2ZUvp0tkJOPMDvTLhNqEH6jLQmYrA%2FynR0AMEJ4MuQAAAA%3D" alt="fraction numerator 32 over denominator sin open parentheses 113 close parentheses end fraction equals fraction numerator i over denominator sin open parentheses 19 close parentheses end fraction" loading="lazy"></li>
+<li><img id="546115" src="https://optimaondemand.github.io/hs-geometry-honors/media/WorkASASide2.jpg" alt="WorkASASide2.jpg" width="245" height="208" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546115" data-api-returntype="File" loading="lazy"></li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-c911c973-13a7-424e-83c7-1b5c34fa0f76.png" alt="image.png" width="525" height="69" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546116" data-api-returntype="File" loading="lazy"></li>
+<li>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mQogPWWJRZmJeSW2Skn5OSm6mSWJOZnJSmCZ5Pyc%2FCJbJWU3NwMgULLzsNHPzSRDnztUXz6mPuwa1JQrjIxMLKyB%2BvKB%2BvKI1WdoCNSRR4pNeqRaYWwEsUIfJGkHAAeyOP91AQAA" alt="bold italic H bold italic G bold almost equal to bold 11 bold. bold 32" loading="lazy"></li>
+</ul>
+</li>
+</ol>
+<p>Final Answer:</p>
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BQogPWWJRZmJeSW2Skn5OSlKYKHk%2FJz8IlslZTc3AyBQslNTrjAyMjKwttHPzQfqy8TUp5tZkpiTmYxduztQXyYp9tlCLcojVoOhoTFQSx6JfnKC%2BUgfpMAOAD0liChCAQAA" alt="bold angle bold italic G bold equals bold 113 bold degree" loading="lazy">,&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mQogPWWJRZmJeSW2Skn5OSm6mSWJOZnJSmCZ5Pyc%2FCJbJWU3NwMgULJzt9HPzSRDnydUXz6mPuwa1JQrjIxMLKyB%2BvKB%2BvKI1WdkCtSRR4pNeqRaYWEMsUIfJGkHALFR8k51AQAA" alt="bold italic G bold italic I bold almost equal to bold 25 bold. bold 83" loading="lazy">, and&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mQogPWWJRZmJeSW2Skn5OSm6mSWJOZnJSmCZ5Pyc%2FCJbJWU3NwMgULLzsNHPzSRDnztUXz6mPuwa1JQrjIxMLKyB%2BvKB%2BvKI1WdoCNSRR4pNeqRaYWwEsUIfJGkHAAeyOP91AQAA" alt="bold italic H bold italic G bold almost equal to bold 11 bold. bold 32" loading="lazy">.</li>
+</ul>
+<h4><span style="color: #843fa1;"><strong><br><br>The Ambiguous Case in SSA</strong></span></h4>
+<p>Consider a triangle in which&nbsp;<em>a,</em>&nbsp;<em>b,</em> and&nbsp;<em>A</em> are given. The information may result in one of the following cases:</p>
+<ul>
+<li>No Triangle
+<ul>
+<li><em>a</em> is less than the height and not long enough to form a triangle.</li>
+</ul>
+</li>
+<li>One Right Triangle
+<ul>
+<li><em>a</em> = the height and just the right length to form a right triangle.</li>
+</ul>
+</li>
+<li>Two Triangles
+<ul>
+<li><em>a</em> is greater than the height and&nbsp;<em>a</em> is less than&nbsp;<em>b</em>. Two distinct triangles are formed.</li>
+</ul>
+</li>
+<li>One Triangle
+<ul>
+<li><em>a&nbsp;</em>is greater than the height and&nbsp;<em>a</em> is greater than&nbsp;<em>b</em>. One triangle is formed.</li>
+</ul>
+</li>
+</ul>
+<p>Now, let's look at 3 examples to test for the Ambiguous Case.</p>
+<h4><br><span style="color: #e67e23;">Example 1 - SSA Triangle</span></h4>
+<p>Solve <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AH3f8gtnAAAA" alt="triangle A B C" loading="lazy"> where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpA0iY3384WyMoHsvLszAyBzDywoJpyhZOBNURGH2S%2BHQCCD64cZgAAAA%3D%3D" alt="A equals 61 degree" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHsvLsTE2BzDw7IAFUaAcAv0Tg41cAAAA%3D" alt="a equals 55" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJNvpA0iY3384WyMoHsvLsjE2BzDw7IAFUaAcAZa0mUlcAAAA%3D" alt="c equals 35" loading="lazy">.</p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<ol style="list-style-type: decimal;">
+<li>We begin with the known ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87U1EYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlZkhRJU%2BXFAfokEfapI%2ByAl2AGUNPRSJAAAA" alt="fraction numerator 55 over denominator sin open parentheses 61 close parentheses end fraction" loading="lazy">.
+<ul style="list-style-type: disc;">
+<li>Remember, if you were to sketch a triangle to represent the given information, the lowercase letters go opposite the angles with the uppercase letter. So, side a is opposite angle A; side c is opposite angle C, and side b is opposite angle B.</li>
+</ul>
+</li>
+<li>We will begin with solving for angle&nbsp;<em>C</em>. Let's set up our proportion using the known ratio.
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87U1EYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlZkhRJU%2BXFAfokEfZlK%2BnS2Qk49stDFuo%2FPt1JQrHA2soVoy7ZwhEmim6oM8ZgcAq%2ByqBt8AAAA%3D" alt="fraction numerator 55 over denominator sin open parentheses 61 close parentheses end fraction equals fraction numerator 35 over denominator sin space C end fraction" loading="lazy"></li>
+<li><img id="546145" src="https://optimaondemand.github.io/hs-geometry-honors/media/WorkSSAEx1Angle1.jpg" alt="WorkSSAEx1Angle1.jpg" width="286" height="248" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546145" data-api-returntype="File" loading="lazy"></li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-b43d7f0f-0745-4665-8331-3328874b98b2.png" alt="image.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546148" data-api-returntype="File" loading="lazy"></li>
+<li>There are actually 2 possible angles for C when <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjffTk25wtHAGsjNB0s5wyVsoWJpqXnJqSkgRlFiMpAqyi8Hknl2xqZABXkY5mlAteXZmRlCFeTbaUIE9eGaTaGa9aGm6iOsATvJyMjEwhpukgHcID24mKmpmRnMDKDX7ADl97dQCQEAAA%3D%3D" alt="sin space C equals open parentheses fraction numerator 35 sin left parenthesis 61 right parenthesis over denominator 55 end fraction close parentheses almost equal to 0.5566" loading="lazy">.
+<ul style="list-style-type: disc;">
+<li>The one shown above which we will call <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTztlGH0ja5ObZGQJZeXZAAiKVb6emXGFkZGJhDRTKB6swNoYoAXL14IIWcDGgeicDqGp9kIvsAMs2TT2YAAAA" alt="C subscript 1 almost equal to 33.8 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTztlGH0ja5ObZGQFZeXZAAiKVb2cLZOeDpQwtDCCSQL4uXNTYGC6oBxe0gIupKVc4GVhDJVBMMzHDotEIq0Z9kM%2FsADC4xVvgAAAA" alt="C subscript 2 equals 180 minus 33.8 degree equals 146.2 degree" loading="lazy"></li>
+<li>This is how you check for the Ambiguous Case.</li>
+<li>Notice that&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTztlGH0ja5ObZGQFZeXZAAiKVb2cLZOeDpQwtDCCSQL4uXNTYGC6oBxe0gIupKVc4GVhDJVBMMzHDotEIq0Z9kM%2FsADC4xVvgAAAA" alt="C subscript 2 equals 180 minus 33.8 degree equals 146.2 degree" loading="lazy"> will not work since we know <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpA0iY3384WyMoHsvLszAyBzDywoJpyhZOBNURGH2S%2BHQCCD64cZgAAAA%3D%3D" alt="A equals 61 degree" loading="lazy"> and the 3 angles in a triangle equals 180 degrees.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGJmY2%2BkDaJjffTg%2FIygeLGsHFtOFiZoZwQbX0Emu4uKGFAURCH2S%2FHQAqiINdhgAAAA%3D%3D" alt="146.2 plus 61 greater than 180" loading="lazy">, therefore it DOES NOT make a 2nd triangle.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Next, we will find angle&nbsp;<em>B</em> using Triangle Sum Theorem.
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCZbShorl2ZkZApl5MPVOcNXIaoyN4Wr04IIWuPTZwpUYWhhgV1RckJicqpCTmZeaVJSamG2rlJdaDuIp6RNyOBGG59vpwlka2PxJtMc0qehcC1MsVhlh9YE%2BKLLtALjeVnbzAQAA" alt="angle B plus 61 degree plus 33.8 degree equals 180 degree
+angle B equals 180 degree minus left parenthesis 61 plus 33.8 right parenthesis
+angle B equals 85.2 degree" loading="lazy"></li>
+</ul>
+</li>
+<li>Finally, we will set up a proportion to solve for our third side,&nbsp;<em>b</em>.
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGVP0Q6CMAz8FcOTvqxBMgNm9AvkIxBBlrjVjCXz86lszkRf7prr9S5Vpvfz7mUedmmL2fvnGSCEIEIlyN2hbJoaOrZs0F0KVGZy%2FcBkUUoFTMo4CowaF21Z0TwT7nmizXYqk43wEEWIF%2FCJImyTOwkarynoP3oa7TDe8spiLXO%2ByKXHqH2b0tVPNbzfxxW0dvPvBQEAAA%3D%3D" alt="fraction numerator 55 over denominator sin left parenthesis 61 right parenthesis end fraction equals fraction numerator b over denominator sin open parentheses 85.2 close parentheses end fraction" loading="lazy"> **Note: This is the one place we will use an approximation of the angle measure for&nbsp;<em>B</em> since we were only given 1 angle measure to begin with.</li>
+<li><img id="546190" src="https://optimaondemand.github.io/hs-geometry-honors/media/WorkSSAEx1Side1.jpg" alt="WorkSSAEx1Side1.jpg" width="371" height="279" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546190" data-api-returntype="File" loading="lazy"></li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-fc12d442-24d6-4031-a160-89f7d58065a8.png" alt="image.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546192" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+</ol>
+<p><span style="color: #e03e2d;">Final Answer</span></p>
+<p><span style="color: #34495e;">One triangle</span></p>
+<p><span style="color: #34495e;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAL2Syw6CMBREf4XUxJVSbX2AQhNxKx9RJIEmtDXYWD7f4msjXpGFm27mzG1nbiPJTek1slLnGJXGnDYYW2t9S31dF3gehgFOHXI70gNikdRe67nwWnBlYpTpKkdsPGoIIbNthKV2jHhnpsLwShwR2ztGgHMWwXOO6mIodar6NMGHrAHkdHcnrwSdxAQSnX0H238oKYFKisGIy8HtkH%2B1AyXnj%2BQQo3ow%2BZdv1u812eA9rMA2wT2s707cSuwKP16ccqIDAAA%3D" alt="bold angle bold italic C bold almost equal to bold 33 bold. bold 8 bold degree bold comma bold space bold angle bold italic B bold equals bold 85 bold. bold 2 bold degree bold comma bold space bold italic a bold italic n bold italic d bold space bold italic b bold equals bold 62 bold. bold 7" loading="lazy"></span></p>
+<h4><span style="color: #e67e23;"><br>Example 2 - SSA Triangle</span></h4>
+<p>Solve <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AH3f8gtnAAAA" alt="triangle A B C" loading="lazy"> where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpA0iY3384WyMoHsvLszE2BzDywoJpyhZOBNURGH2S%2BHQDSIn55ZgAAAA%3D%3D" alt="A equals 75 degree" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHsvLsTA2BzDw7IAFUaAcAKS5ZI1cAAAA%3D" alt="a equals 51" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpA0iY3384WyMoHsvLszA2BzDw7IAFUaAcA3hmxr1cAAAA%3D" alt="b equals 71" loading="lazy">.</p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<ol style="list-style-type: decimal;">
+<li>We begin with the known ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87U0EYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlbkpRJU%2BXFAfokEfapI%2ByAl2ALw1nVWJAAAA" alt="fraction numerator 51 over denominator sin open parentheses 75 close parentheses end fraction" loading="lazy">.
+<ul style="list-style-type: disc;">
+<li>Remember, if you were to sketch a triangle to represent the given information, the lowercase letters go opposite the angles with the uppercase letter. So, side a is opposite angle A; side c is opposite angle C, and side b is opposite angle B.</li>
+</ul>
+</li>
+<li>We will begin with solving for angle&nbsp;<em>B </em>since we are given side <em>b</em>. Let's set up our proportion using the known ratio.
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87U0EYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlbkpRJU%2BXFAfokEfZlK%2BnS2Qk49stDluo%2FPt1JQrHA2soVoy7ZwgEmim6oM8ZgcA0UXqjN8AAAA%3D" alt="fraction numerator 51 over denominator sin open parentheses 75 close parentheses end fraction equals fraction numerator 71 over denominator sin space B end fraction" loading="lazy"></li>
+<li><span style="text-decoration: underline;"><strong>One thing to note as we we begin to solve for B. The sine of ANY angle must be less than or equal to 1 only. So, if we get <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjffTk25wtHAGsjNB0s5ISTSS2DCeXaGQFaeHZAAmmIHAKvcYxZ0AAAA" alt="sin space B greater than 1" loading="lazy">, then there is no angle. This will result in no triangle possible.</strong></span></li>
+<li><img id="546254" src="https://optimaondemand.github.io/hs-geometry-honors/media/WorkSSAEx2Angle1.jpg" alt="WorkSSAEx2Angle1.jpg" width="278" height="215" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546254" data-api-returntype="File" loading="lazy"></li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-7ae78b09-0cc9-4cbc-ab18-2c0f3834355f.png" alt="image.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546256" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+</ol>
+<p><span style="color: #e03e2d;">Final Answer</span></p>
+<p>Since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjffTk25wtHAGsjNB0s5ISTSS2DCeXaGQFaeHZAAmmIHAKvcYxZ0AAAA" alt="sin space B greater than 1" loading="lazy">, no triangle exists.</p>
+<h4><span style="color: #e67e23;"><br><br>Example 3 - SSA Triangle</span></h4>
+<p>Solve <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AH3f8gtnAAAA" alt="triangle A B C" loading="lazy"> where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpA0iY3384WyMoHsvLsTAyAzDywoJpyhZOBNURGH2S%2BHQDXQBTbZgAAAA%3D%3D" alt="A equals 40 degree" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHsvLsTE2AzDw7IAFUaAcAOp12PlcAAAA%3D" alt="a equals 54" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpA0iY3384WyMoHsvLszIyAzDw7IAFUaAcAZpR0j1cAAAA%3D" alt="b equals 62" loading="lazy">.</p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<ol style="list-style-type: decimal;">
+<li>We begin with the known ratio <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87UxEYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlYkBRJU%2BXFAfokEfapI%2ByAl2AOtW5YqJAAAA" alt="fraction numerator 54 over denominator sin open parentheses 40 close parentheses end fraction" loading="lazy">.
+<ul style="list-style-type: disc;">
+<li>Remember, if you were to sketch a triangle to represent the given information, the lowercase letters go opposite the angles with the uppercase letter. So, side a is opposite angle A; side c is opposite angle C, and side b is opposite angle B.</li>
+</ul>
+</li>
+<li>We will begin with solving for angle&nbsp;<em>B </em>since we are given side <em>b</em>. Let's set up our proportion using the known ratio.
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87UxEYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlYkBRJU%2BXFAfokEfZlK%2BnS2Qk49stJkRTqPz7dSUKxwNrKFaMu2cIBJopuqDPGYHAMDTtFffAAAA" alt="fraction numerator 54 over denominator sin open parentheses 40 close parentheses end fraction equals fraction numerator 62 over denominator sin space B end fraction" loading="lazy"></li>
+<li><img id="546342" src="https://optimaondemand.github.io/hs-geometry-honors/media/WorkSSAEx3Angle1.jpg" alt="WorkSSAEx3Angle1.jpg" width="320" height="306" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546342" data-api-returntype="File" loading="lazy"></li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-69b60614-5a6b-408a-ae7c-7b81b23679df.png" alt="image.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/546343" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+<li>Since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXYm5jb6QMomN99OD8jKBwuawcW04WImBnBBtZwSa7i4oQWShHKFkwFUSh%2FkGjsAkAl14JQAAAA%3D" alt="47.6 plus 40 less than 180 degree" loading="lazy"> for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTzslGH0ja5ObZGQJZeXZAAiylDzLSDgBm2NzGWQAAAA%3D%3D" alt="B subscript 1" loading="lazy"> AND <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGxkY2%2BkDaJjffTg%2FIygeLmsDFtBFiBnBBtZwSa7i4oQWShHKFkwFUSh%2FkHDsA1sQDe5UAAAA%3D" alt="132.4 plus 40 less than 180 degree" loading="lazy"> for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTzslGH0ja5ObZGQFZeXZAAiylDzLSDgCslXVpWQAAAA%3D%3D" alt="B subscript 2" loading="lazy"> there are 2 distinct triangles we MUST solve for.</li>
+<li>
+<table style="border-collapse: collapse; width: 75.5223%; height: 89px;" border="1">
+<tbody>
+<tr>
+<td style="width: 49.9574%;">Solving For Triangle 1 where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpA0iY3384WyMoHsvLsTAyAzDywoJpyhZOBNURGH2S%2BHQDXQBTbZgAAAA%3D%3D" alt="A equals 40 degree" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHsvLsTE2AzDw7IAFUaAcAOp12PlcAAAA%3D" alt="a equals 54" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpA0iY3384WyMoHsvLszIyAzDw7IAFUaAcAZpR0j1cAAAA%3D" alt="b equals 62" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTzslGH0ja5ObZGQJZeXZAAiKVb6emXGFkZGJhDRTKB6swsYAogcg5GUBl9EG22wEAT9XsUIQAAAA%3D" alt="B subscript 1 almost equal to 48 degree" loading="lazy"></td>
+<td style="width: 49.9574%;">Solving for Triangle 2 where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpA0iY3384WyMoHsvLsTAyAzDywoJpyhZOBNURGH2S%2BHQDXQBTbZgAAAA%3D%3D" alt="A equals 40 degree" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3384WyMoHsvLsTE2AzDw7IAFUaAcAOp12PlcAAAA%3D" alt="a equals 54" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZJNvpA0iY3384WyMoHsvLszIyAzDw7IAFUaAcAZpR0j1cAAAA%3D" alt="b equals 62" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTzslGH0ja5ObZGQFZeXZAAiKVb6emXGFkZGJhDRTKB6swNIaqgUg6GUCl9EHW2wEAX79D7YUAAAA%3D" alt="B subscript 2 almost equal to 132 degree" loading="lazy"></td>
+</tr>
+<tr>
+<td style="width: 49.9574%;">
+<p>1. Now that we know A and<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTzslGH0ja5ObZGQJZeXZAAiylDzLSDgBm2NzGWQAAAA%3D%3D" alt="B subscript 1" loading="lazy">, we can find <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTztlGH0ja5ObZGQJZeXZAAiylDzLSDgBuO7z6WQAAAA%3D%3D" alt="C subscript 1" loading="lazy">.</p>
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCZbShorl2ZkYAJl56IIWcEFbuKChBUIp0GgnuMHFBYnJqQo5mXmpSUWpidm2Snmp5SCekj4hZxBheL6dLpSVlpqXnJoCZBTllxN2uj5EmT5CGzWcaWmE1ZX6oOixAwC9hX6NpQEAAA%3D%3D" alt="angle C plus 40 plus 48 equals 180 degree
+angle C equals 180 degree minus open parentheses 40 plus 48 close parentheses
+angle C equals 92 degree" loading="lazy"></li>
+</ul>
+<p>2. Now, we will set up a proportion to solve for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTLtlGH0ja5ObZGQJZeXZAAiylDzLSDgBqQ2QbWQAAAA%3D%3D" alt="c subscript 1" loading="lazy">.</p>
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87UxEYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlYkBRJU%2BXFAfokEfZlK%2BnS2Qk48wOtMuGWoOXpMtjQiYrA%2FynB0AjnBxvOMAAAA%3D" alt="fraction numerator 54 over denominator sin open parentheses 40 close parentheses end fraction equals fraction numerator c over denominator sin open parentheses 92 close parentheses end fraction" loading="lazy"></li>
+<li>Cross-multiply to get <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJNvpA0iY3305NucLJ3BrIzQdLFGfmQaXSUvOSU1OAjDw7EwOgWJ4dkIAL5tvZQvXk2ZmaQKSJNM3SCN00fZAX7ABiZVUEyQAAAA%3D%3D" alt="c times sin open parentheses 40 close parentheses equals 54 times sin open parentheses 92 close parentheses" loading="lazy"></li>
+<li>Divide both sides by sin(40) to get <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWPTQ7CIBCFr2Jq4rKjiBGUzsK1PUSDrW0iYCgJPb4TCu66eTN5%2Bd78KNOFcbeYj52bagzhewOIMdbxXDv%2FhpOUAlpCkrTPCpWZUCsgVcZhQ52jbvCdpuJdJLV44eTbRBz2y%2BN6z9iE82RzeOit7l8Jl2zF4W9CHrXqRowfN2JQ7knrGeOiHGBR8BKih%2FAHMCmRt%2F8AAAA%3D" alt="c equals fraction numerator 54 times sin open parentheses 92 close parentheses over denominator sin open parentheses 40 close parentheses end fraction almost equal to 84" loading="lazy"></li>
+</ul>
+<p>&nbsp;</p>
+</td>
+<td style="width: 49.9574%;">
+<p>1. Now that we know A and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTzslGH0ja5ObZGQFZeXZAAiylDzLSDgCslXVpWQAAAA%3D%3D" alt="B subscript 2" loading="lazy">, we can find <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTztlGH0ja5ObZGQFZeXZAAiylDzLSDgCkdhVVWQAAAA%3D%3D" alt="C subscript 2" loading="lazy">.</p>
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCZbShorl2ZkYAJl5aIKGxkZwUVuEqAVCLdBsJ7jJxQWJyakKOZl5qUlFqYnZtkp5qeUgnpI%2BIXcQYXi%2BnS6cpUG8szWp6DYLrC7TB8WJHQAEaIA1mgEAAA%3D%3D" alt="angle C plus 40 plus 132 equals 180 degree
+angle C equals 180 degree minus left parenthesis 40 plus 132 right parenthesis
+angle C equals 8 degree" loading="lazy"></li>
+</ul>
+<p>2. Now, we will set up a proportion to solve for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5xaVJQDLTLtlGH0ja5ObZGQFZeXZAAiylDzLSDgCgDs20WQAAAA%3D%3D" alt="c subscript 2" loading="lazy">.</p>
+<ul style="list-style-type: disc;">
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87UxEYfSNnkFuWXA8lMu%2BLMPKBIJkhNal5yagpYlYkBRJU%2BXFAfokEfZlK%2BnS2Qk48wOtMuGWoOXpMtCBisD%2FKbHQCVNha94gAAAA%3D%3D" alt="fraction numerator 54 over denominator sin open parentheses 40 close parentheses end fraction equals fraction numerator c over denominator sin open parentheses 8 close parentheses end fraction" loading="lazy"></li>
+<li>Cross-multiply to get <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJNvpA0iY3305NucLJ3BrIzQdLFGfmQaXSUvOSU1OAjDw7EwOgWJ4dkIAL5tvZQvXk2ZmaQKSJNM0C3TB9kA%2FsAGOFL8LIAAAA" alt="c times sin open parentheses 40 close parentheses equals 54 times sin open parentheses 8 close parentheses" loading="lazy">.</li>
+<li>Divide both sides by sin(40) to get <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWPwQ6CMAyGX8Vg4pHKnHHo6MGzPASZICRsM2PJeHybsXnj8rdpvr9%2FK3Xnx8OqZ7M0xej99w4QQijDpbTuA1VdC2gJidK%2BCpR6QiWBVGqLDXWWusF1ioqzgdTgldPcROJ0XJ%2B3R8ImXCaTzENvVP%2BOuNho%2BM8gbdp0x8XPOzbI58R0xrjI%2BQYrlk30D%2F4AcIZswP4AAAA%3D" alt="c equals fraction numerator 54 times sin open parentheses 8 close parentheses over denominator sin open parentheses 40 close parentheses end fraction almost equal to 12" loading="lazy"></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td style="width: 49.9574%;">
+<p>Triangle 1</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJWR0QqCMBSGX0UWdBXOzEJrHtBu8yGmjRy5TVSYj98UGRWL8Obwb%2F8533%2FGiKBD7Y2ikX2K6mFozxhrrX198FX3wPskiXFhWuZS3BAQwSEj2FQiFKRGKaMkRIGRcr7cbsY8uCyOgp1VxsiswSF3YeLVGLpgOEir7hb91Xx1ZCahO7NvacW8hktWdow%2BUySZnk4If%2BS%2Bo46RRf3ct3TMncL%2Fc6veWTlC4mU5PP05vABd0bn4%2BgEAAA%3D%3D" alt="A equals 40 degree comma space B equals 48 degree comma space a n d space C equals 92 degree
+a equals 54 comma space b equals 62 comma space a n d space c equals 84" loading="lazy"></p>
+</td>
+<td style="width: 49.9574%;">
+<p>Triangle 2</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAJWRXQuCMBSG%2F4os6CqcX4XWPKDd5o%2BYJjlym6gwf35TZFQswpvDu73nPO8%2BCKdj40y8FUOKmnHszhgrpVwVurJ%2FYD9JYlzolqUUNwSEM8gI1pVwCalWUisBkaelWDb3uyn3Lqsj4WCUNjJjMMgtGD8MNnPoymEgjLob9lfz1RIa2yOHjla10zJRl31NnykStZpXCH%2FEvpOOkUH9PG5pmTsF%2F%2Bc2XbOyve0aguc%2FhxfTTmJS%2BgEAAA%3D%3D" alt="A equals 40 degree comma space B equals 132 degree comma space a n d space C equals 8 degree
+a equals 54 comma space b equals 62 comma space a n d space c equals 12" loading="lazy"></p>
+</td>
+</tr>
+</tbody>
+</table>
+</li>
+</ol>
+<h4><br><br>Conclusion</h4>
+<p>The Law of Sines is a powerful tool for solving non-right triangles in both mathematical and real-world contexts. By understanding its formula and applications, you can solve triangles by finding missing sides and angles with ease. Mastering these steps will prepare you for more advanced trigonometric applications.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is the Law of Sines, and how is it derived?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. In what types of triangles can the Law of Sines be applied?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How can the Law of Sines be used to find missing sides or angles in a triangle?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How does the Law of Sines help solve real-world problems involving triangles?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.05 &middot; Law of Sines (Honors Only)</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.02 Parallelograms</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Quadrilaterals</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.02</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Quadrilaterals</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.02</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Parallelograms</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Adjacent Angles</strong>: Two angles in a polygon that share a common side.</p>
+<p><strong>Adjacent Sides</strong>: Two sides of a polygon that meet at a vertex.</p>
+<p><strong>Angle</strong>: The figure formed by two rays or line segments that share a common endpoint, called the vertex.</p>
+<p><strong>Angle Bisector</strong>: A ray or line segment that divides an angle into two congruent angles.</p>
+<p><strong>Diagonal</strong>: A line segment connecting two non-adjacent vertices of a polygon.</p>
+<p><strong>Opposite Angles</strong>: Two angles in a polygon that do not share a common side.</p>
+<p><strong>Opposite Sides</strong>: Two sides of a polygon that do not meet at a vertex.</p>
+<p><strong>Parallelogram (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QA6QAErZAQA4wyeZSQAAAA%3D%3D" alt="parallelogram" loading="lazy">)</strong>: A quadrilateral with two pairs of opposite sides that are parallel.</p>
+<p><strong>Quadrilateral</strong>: A polygon with exactly four sides, four vertices, and four angles.</p>
+<p><strong>Sum of Interior Angles</strong>: The total measure of all the interior angles of a quadrilateral is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3305NucLF3BrIzQdLGFoYIEs5GcCk8u1s4YqMzbAr0gc5xQ4AR8Y94pEAAAA%3D" alt="2 cross times 180 degree equals 360 degree" loading="lazy">.</p>
+<p><strong>Supplementary Angles</strong>: Two angles whose measures add up to <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGFgY2%2BkDaJjffTk25wsnAGsjNtwMSQEV2ALOIhv9TAAAA" alt="180 degree" loading="lazy">.</p>
+<p><strong>Transversal</strong>: A line that intersects two or more lines at distinct points.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore the fascinating world of parallelograms, a special type of quadrilateral with unique properties. You will learn what makes a quadrilateral a parallelogram and discover the key characteristics that distinguish parallelograms from other shapes. We will investigate how properties such as opposite sides, opposite angles, consecutive angles, and bisecting diagonals define parallelograms. Additionally, you will learn how to use these properties to solve for missing side lengths, angle measures, and diagonals, whether the measurements are given directly or expressed algebraically. By the end of this lesson, you will be confident in identifying and working with parallelograms using their properties.</p>
+<h4><strong><br><span style="color: #843fa1;">What is a Parallelogram?</span></strong></h4>
+<p>A <strong>parallelogram</strong> (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QA6QAErZAQA4wyeZSQAAAA%3D%3D" alt="parallelogram" loading="lazy">) is a quadrilateral with two pairs of opposite sides that are parallel. This simple definition leads to several important properties that make parallelograms unique.</p>
+<p><img id="552769" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGParallelogram.png" alt="MAT10M06L02IMGParallelogram.png" width="537" height="211" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/552769" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #843fa1;"><strong><br><br>Key Properties of Parallelograms</strong></span></h4>
+<ol>
+<li>
+<p><strong>Opposite Sides Are Congruent</strong>:</p>
+<ul>
+<li>In a parallelogram, both pairs of opposite sides have equal lengths.</li>
+<li>Example: In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QI5NbqadI5CVCWY5wVkucJYzhKUPssoOAICiKJlxAAAA" alt="parallelogram A B D C" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS5w85yJMU8f5AE7AH3YxHbHAAAA" alt="stack A B with bar on top approximately equal to stack D C with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS5w85yIMU8f5AE7AAUh%2F4bHAAAA" alt="stack A C with bar on top approximately equal to stack D B with bar on top" loading="lazy">.</li>
+<li><img id="552768" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGOppositeSides.png" alt="MAT10M06L02IMGOppositeSides.png" width="409" height="162" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/552768" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+<li>
+<p><strong>Opposite Angles Are Congruent</strong>:</p>
+<ul>
+<li>The angles opposite each other in a parallelogram are equal in measure.</li>
+<li>Example: In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QI5NbqadI5CVCWY5wVkucJYzhKUPssoOAICiKJlxAAAA" alt="parallelogram A B D C" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CViZAyMYVJYVHrAlGrD7LYDgDd2t%2F3fwAAAA%3D%3D" alt="angle A approximately equal to angle D" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CViZAyMYVJYVHrBFGrD7LYDgDIoW9mfwAAAA%3D%3D" alt="angle C approximately equal to angle B" loading="lazy">.</li>
+<li><img id="552767" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGOppositeAngles.png" alt="MAT10M06L02IMGOppositeAngles.png" width="404" height="159" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/552767" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+<li>
+<p><strong>Consecutive Angles Are Supplementary</strong>:</p>
+<ul>
+<li>Any two adjacent angles in a parallelogram add up to <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGFgY2%2BkDaJjffTk25wsnAGsjNtwMSQEV2ALOIhv9TAAAA" alt="180 degree" loading="lazy">.</li>
+<li>Example: In&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QI5NbqadI5CVCWY5wVkucJYzhKUPssoOAICiKJlxAAAA" alt="parallelogram A B D C" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyhktpw8XwKHeBS9lCxfLsDC0MgOw8mAYnmHJ9kFPtAIwd5AexAAAA" alt="m angle C plus m angle D equals 180 degree" loading="lazy">. The same goes for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVaQckgIrsAGE%2Bcz9TAAAA" alt="angle B" loading="lazy">.</li>
+<li><img id="552765" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGConsecutiveAngles.png" alt="MAT10M06L02IMGConsecutiveAngles.png" width="405" height="161" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/552765" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+<li>
+<p><strong>Diagonals Bisect Each Other</strong>:</p>
+<ul>
+<li>The diagonals of a parallelogram divide each other into two equal parts.</li>
+<li>Example: In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QI5NbqadI5CVCWY5wVkucJYzhKUPssoOAICiKJlxAAAA" alt="parallelogram A B D C" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS6kmacP8oAdAC3K54zHAAAA" alt="stack A E with bar on top approximately equal to stack D E with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eU6kmacP8oAdANaH0WrHAAAA" alt="stack C E with bar on top approximately equal to stack B E with bar on top" loading="lazy">.</li>
+<li><img id="552766" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGDiagonals.png" alt="MAT10M06L02IMGDiagonals.png" width="420" height="166" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/552766" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+</ol>
+<p>These properties allow us to identify whether a quadrilateral is a parallelogram and solve for unknown values.</p>
+<p>5. <strong>Alternate Interior Angles</strong></p>
+<ul>
+<li>If you have a parallelogram with a diagonal, the diagonal acts a transveral between two parallel lines. Therfore, the alternate interior angles would be congruent.</li>
+<li>Example: If <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eS5w85yJMU8f5AE7AGCmnRbHAAAA" alt="stack A B with bar on top parallel to stack D C with bar on top" loading="lazy"> with diagonal <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBnysiydwAAAA%3D%3D" alt="stack B C with bar on top" loading="lazy"> in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QI5NbqadI5CVCWY5wVkucJYzhKUPssoOAICiKJlxAAAA" alt="parallelogram A B D C" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1lOUBZUuYkpTDkW%2FS4YuuAm6YMcaAcAUe0dkacAAAA%3D" alt="angle A C B approximately equal to angle D B C" loading="lazy">. The same would be true for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AIk74HxnAAAA" alt="angle A B C" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVCWY5w1lOEJY%2ByAI7AOfbPddnAAAA" alt="angle D C B" loading="lazy">.</li>
+<li><img id="552830" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGAltInteriorAngles.png" alt="MAT10M06L02IMGAltInteriorAngles.png" width="498" height="208" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/552830" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<h4><br><br><strong><span style="color: #843fa1;">Using Properties to Solve Problems</span></strong></h4>
+<h4><span style="color: #e67e23;">Example 1</span></h4>
+<p>In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QI5NbqadI5CVCWY5wVkucJYzhKUPssoOAICiKJlxAAAA" alt="parallelogram A B D C" loading="lazy">, one pair of opposite sides is labeled <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRygrLy7WyBrHwgK8%2FOGMjKA8tWwGW14bKmEFl9kL12AHnVcnt%2BAAAA" alt="A B equals 3 x plus 5" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbONvpAEsRygbLy7WyBrHwgK8%2FO0BzIzLMDEkAtdgB8AJmiYQAAAA%3D%3D" alt="C D equals 17" loading="lazy">. Find <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpAEkgAxewANN2YBUIAAAA%3D" alt="x" loading="lazy">.</p>
+<p><img id="552833" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGUsingOppositeSidesEx.png" alt="MAT10M06L02IMGUsingOppositeSidesEx.png" width="645" height="273" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/552833" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<ul>
+<li>Since the labeled sides are opposite sides in a parallelogram, we know that opposite sides are congruent.</li>
+<li>So, we can create an equation by setting the two sides equal to each other; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGNvpA0iY3064CyMoEsvLttIGsfLCsKVQ2384WLmZoDhHUB1lnBwBE2o9fdQAAAA%3D%3D" alt="3 x plus 5 equals 17" loading="lazy">.</li>
+<li>Now we can use that equation to solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1SywrCMBD8lRLBi2isD3w1AS%2Be9CNiDTaYZEu7mH6%2Baa1WUKugOSy7O5nZzZDICEyCwmibM5IgpktKnXMDNx5AdqThYjGnO3%2BlCrst4ZGxfBxRHyOjeOEz5TPgPZ9BhU5rFDi798JZ3cxTEctAKyv3mRQnRqx0ZUVoxeh2ivVwVdN%2BK%2FsvFvqvXutbpI015DKwgAIVWEb2gAjmvYMPbo2uML2pfBrWCP7VwrayGdm6mQrKD3YWmRIWSw%2F0oa9QaBWTColBQ8ZIZ7MZ%2BkMaO555rwl3174lTG7eeoxfAApGJzX%2FAgAA" alt="3 x plus 5 equals 17
+space space space space space minus 5 space space space space minus 5
+bottom enclose 3 x equals 12 end enclose
+3 space space space space space space space 3
+bold italic x bold equals bold 4" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QI5NbqadI5CVCWY5wVkucJYzhKUPssoOAICiKJlxAAAA" alt="parallelogram A B D C" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEvZQsXy7TSgrDw7UyArD6yuGK5OE64OaJgTzCh9kLvsABWfpY%2BeAAAA" alt="m angle A equals left parenthesis 5 s right parenthesis degree" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygkvZQsXy7TSgrDw7IyArD6yuBK5OGy5raACVzrfThGsG2uAEM18f5Fg7ALaPH0mzAAAA" alt="m angle B equals left parenthesis 2 t plus 10 right parenthesis degree" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhkvZQsXy7TSgrDw7YyArD6yuBK5OFy5raAqVzrfThGsG2uAEM18f5Fg7AEkcdSqzAAAA" alt="m angle C equals left parenthesis 3 t minus 15 right parenthesis degree" loading="lazy">. Find <em>s</em> and <em>t</em>.</p>
+<p><img id="552834" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGUsingAnglesEx.png" alt="MAT10M06L02IMGUsingAnglesEx.png" width="591" height="242" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/552834" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<ul>
+<li>Since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRygrOc4SwXCEsfZLIdAH6aSThgAAAA" alt="A B C D" loading="lazy"> is a parallelogram, we know that opposite angles are congruent and adjacent angles are supplementary.</li>
+<li>We will begin by finding the value of&nbsp;<em>t</em>, since the expressions are opposite angles. We will create an equation by setting them equal to each other.</li>
+<li>So, we create the equation <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXbGNvpA0iY3064EyMoEsvLtdIGsfLCsoSlUOt%2FOFi5ohEWLNkKLAURaH%2BQaOwCDgmgHlAAAAA%3D%3D" alt="3 t minus 15 equals 2 t plus 10" loading="lazy">.</li>
+<li>Now we can solve that equation to find the value of t first.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1S3QqCMBR%2BFZnQjej8Ichyg268yoeYJjWam%2BhoPn5TTKOGGLWLwzn7znd%2Bvi2piLxaXcV4i8BVynoPoVLKU5EnmgsM4ngHM50ymOwEcFJxHCVQ26SiWGqPak9gV3tiQIPtCAuMpsvQQHFmij%2FCbU2K0mKUl3lTkhsCvFR9BODA2Njd0T%2BMtN9CxzTvH%2Bt%2F3X1xdbPma%2BUNV%2FV4fUNTvbcVlpIX%2B1Cr%2F3N30lDCJQK5YGeXSsJoAQakEEw0CNhp6usD5gk%2BeWbCJMtawlMf2IP4Acx0oPUTAwAA" alt="3 t minus 15 equals 2 t plus 10
+space space space space space plus 15 space space space space space space space plus 15
+3 t equals 2 t plus 25
+minus 2 t space minus 2 t
+bold italic t bold equals bold 25" loading="lazy"></li>
+<li>Next, we can substitute the value of <em>t</em> into either expression to find the measure of the angle.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygkvZQsXy7IyArDwgKy01Lzk1BSJkChHTRwjm22nDdRgaQLUgG2OKECSg0gwhCHSgE8x5%2BiC%2F2gEAuasOPfIAAAA%3D" alt="m angle B equals 2 open parentheses 25 close parentheses plus 10 equals 50 plus 10 equals 60 degree" loading="lazy"></li>
+<li>Angles A and B are adjacent angles and are therefore supplementary angles. This means their sum is 180 degrees.</li>
+<li>So, we can create an equation to solve for <em>s</em> such as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMztdEHkja5mXbFQFamHZAAS%2BkjlObbqSlXOBlYA8XywVxtKCvPzswAqh1DjS1cjaEFdkX6INfbAQAEQDfhxAAAAA%3D%3D" alt="open parentheses 5 s close parentheses degree plus 60 degree equals 180 degree" loading="lazy">.</li>
+<li>Next, we will solve this equation to find the value of&nbsp;<em>s</em>.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALVSyw7CIBD8lQYTL0ZpfaVqIfHiST8CK1EisKbdSD9f2rTWRK0elMNmd4eZXSYkRuApKIy2OSMnxMuSUufcyE1GkB1ptFjEdOevVGG3JTwxls8S6mNiFM99pnwGfOAzqNB5WMPA2b0ZxU03v4hUBlpZuc%2BkODNipSsrQitKv1esw1XN%2B2k5fLXhf%2FU73yptqiGXgQUUqMAysgdEMO89frBzXI%2Bgjcynaa3iPz3uKtsNOhdVQfklryJTwmLpiT4MFQqtUlIhKWjIGOltNqE%2FpLXnmfeacHfxW8J42njtQX4D0961AzIDAAA%3D" alt="5 s plus 60 equals 180
+space space space space space space minus 60 space space space space space minus 60
+bottom enclose 5 s equals 120 end enclose
+5 space space space space space space space space 5
+bold italic s bold equals bold 24" loading="lazy"></li>
+</ul>
+<p>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI3LwQ6CMBAE0F8h6xlWNCZi2h45yUdUTGSTtmvqhvL5LFz14BzmMvNM9DJVSwzpY2ESed8QSylNOTecX9h23RUHvew13MGZSNVmZp%2FJJ7Hw4PCsSXygEfZl5MDZwqHvjxpwYjCSOv52v4FVwArSv%2BB0UZGclo5uBUiIm4zTAAAA" alt="bold italic t bold equals bold 25" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI3LsQ7CMAwE0F%2BpzNwaKANFScZO9CNCkailJK5Si%2FD5uF3LwA233D0TvUzVJ4a0WJhE5htiKaUpbcP5haeuu%2BKgl62GOzgTqVrN22fySSw8ODxrEh9ohG0ZOXC2cOj7owbcYjCSOt6738AqYAXpX3C%2BqEhOS0f3BXDB5cTTAAAA" alt="bold italic s bold equals bold 24" loading="lazy">.</p>
+<h4><br><br><span style="color: #e67e23;">Example 3</span></h4>
+<p>In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk6G1jb6QI5NbqadI5CVCWY5wVkucJYzhKUPssoOAICiKJlxAAAA" alt="parallelogram A B D C" loading="lazy">,&nbsp;<a target="_blank"></a><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRyhbLy7WyBrHwgK8%2FODMjKA4upKVc4GlhDJTLtEuHa8uCsFLgBaIpd8NphCrUj064SLqsLl7WEyOqD%2FGYHABnWbsriAAAA" alt="A E equals 6 space a n d space D E equals 5 y minus 9" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbONvpAEsRyhbLy7WyBrHwgK8%2FOCMjKA8tWwGW1MWTz7dSUKxwNrKESmXaJcEPz4KwUuAFoip3wusAUiwt04bKGBhBpfZDX7QCR%2BtQaAQEAAA%3D%3D" alt="C E equals 2 x plus 2 space a n d space B E equals 5 x minus 10" loading="lazy">. Find x and y.</p>
+<p><img id="553270" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L02IMGUsingDiagonalsEx.png" alt="MAT10M06L02IMGUsingDiagonalsEx.png" width="622" height="275" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/553270" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<ul>
+<li><span style="color: #34495e;">We know that in a parallelogram, diagonals bisect each other. This means that E is a midpoint of both AD and BC, splitting them into two equal segments.</span></li>
+<li><span style="color: #34495e;">We can create an equation using CE and BE to solve for x such as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZGNvpA0iY3064CyMoEsvLttIGsfBTZfDtbuJgpFh26cFlDA4i0PsgxdgBbCnu7kwAAAA%3D%3D" alt="2 x plus 2 equals 5 x minus 10" loading="lazy">.</span></li>
+<li><span style="color: #34495e;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1Ty67CIBD9lQYTN0ZprTfRayFx40o%2FAitRcoEx7UT6%2BVIfNSrhmiiLyQyHA%2BcMUBiB%2B6Qx2taM7BEPv5Q650YuH0G1o9lsNqVrv%2BQc1ivCC2P5uKA%2BFkbxxmfKZ8AHPoMHFDjr5n4CjGGHZukVrg%2BilIlWVm4qKf4YsdK1FaFPjJCCfq9ZpPPrks%2FK2EFRjWH3%2BVfcD14Zn7kMbBiVIG2poZaJBRSowDKyAUQwl0eRveWc3nb5v5P5V0zGyvsZUSkqaT%2FJUVRKWGxN6%2B1QodCqJGekBA0VI73lMvWD3C%2F5lRcmdP16lzC5yKYtxk8%2F3HV9wwMAAA%3D%3D" alt="2 x plus 2 equals 5 x minus 10
+minus 2 x space space space space space minus 2 x
+2 equals 3 x minus 10
+plus 10 space space space space plus 10
+bottom enclose 12 equals 3 x end enclose
+3 space space space space space space 3
+bold italic x bold equals bold 4" loading="lazy"></span></li>
+<li><span style="color: #34495e;">Next, we can use AE and DE to create an equation to solve for y such as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3064SyMoEsvLtdIGsfLCsJVQ2384WLmYGEdMH2WYHAC8Dt%2FR0AAAA" alt="5 y minus 9 equals 6" loading="lazy">.</span></li>
+<li><span style="color: #34495e;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK2SwQrCMAyGX2V04EW0DlGcrgUvnvQhullcsW1kC3a%2Bvd3Y3EGdgvZQkvz9k%2FDRxAjMg8poWzKSI17WlDrnpm4%2BheJEozhe0YN%2F0lyHPeGJsXyRUH8nRvGbj5SPgE98BI0atypw9qgt21p5EZkMtLIyLaQ4M2KlqzNCG8MorLazTev6LR2%2F2OfHBoPLS5tpKGVgAQUqsIykgAjmPbGeTtTKtOvyaVjf8K%2FMhtJ%2B5OBmKqg%2F1FUUSlisGejjRKHQKiONkoGGgpFwt5v5Q3ocz77Xhge1bw3zjq3X%2BB3XigYl7wIAAA%3D%3D" alt="5 y minus 9 equals 6
+space space space space space plus 9 space space space plus 9
+bottom enclose 5 y equals 15 end enclose
+5 space space space space space space space 5
+bold italic y bold equals bold 3" loading="lazy"></span></li>
+</ul>
+<p><span style="color: #34495e;">So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI3LsQ6DMAwE0F9B7gxuRQeokoxM5SNSKoGlJK5Sq%2BHzMazt0BtuuXsmelmqNYb0trCIvG6IpZSmtA3nGS993%2BGol6PGOzgTqdrNx2fySSw8ODxrEh9ogmOZOHC2cBqGswbcajCSOv52v4FVwArSv%2BCqIDkt3dwGWVEw5tIAAAA%3D" alt="bold italic x bold equals bold 4" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI3LsQ7CMAwE0F%2BpzEwN6kJRkjET%2FYhQJGopiVFqNe3fY7rCwA233D2TgkzNmmKeLUwirytirbWtXcvliee%2Bv%2BCgl72GGziTqPmYJRQKWSzcOT6OJCHSCPsycuRi4eD9SQNuM5hIHX%2B738AqYAX5X9ApyE5LN%2FcGr4f9DdIAAAA%3D" alt="bold italic y bold equals bold 3" loading="lazy">.</span></p>
+<h4><span style="color: #34495e;"><strong><br><br>Conclusion</strong></span></h4>
+<p><span style="color: #34495e;">In this lesson, we explored the properties of parallelograms and learned how to identify what makes a quadrilateral a parallelogram. The key properties—opposite sides being congruent, opposite angles being congruent, consecutive angles being supplementary, and diagonals bisecting each other—help us classify and solve problems involving parallelograms. We applied these properties to find missing side lengths, angle measures, and diagonal segments using both numerical and algebraic expressions. These skills are essential for understanding parallelograms and will serve as a foundation for proving their properties in our next lesson.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What makes a quadrilateral a parallelogram?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. What are the key properties of a parallelogram, and how can they be applied?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How can we find missing side lengths and angles in a parallelogram using its properties?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.02 &middot; Parallelograms</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

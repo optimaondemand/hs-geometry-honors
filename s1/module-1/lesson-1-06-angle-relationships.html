@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.06 Angle Relationships</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Introduction to Geometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.06</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Introduction to Geometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.06</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Angle Relationships</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Angle Addition</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> The Angle Addition Postulate states that if a point lies inside an angle, then the sum of the two smaller angles formed is equal to the measure of the larger angle. For example, if point D is inside <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AIk74HxnAAAA" alt="angle A B C" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEpl2jnBWS5w5dpwdXiMcMFihDNcuS0xRmBzBdQIfZCH7QAIUB829wAAAA%3D%3D" alt="m angle A B D plus m angle D B C equals m angle A B C" loading="lazy">.</span></p>
+<p><strong>Arc Marks:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">&nbsp;Arc marks are curved lines used to denote congruent angles or to indicate the points of intersection in geometric constructions. In diagrams, congruent angles are often marked with the same number of arc marks.</span></p>
+<p><strong>Between</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A point is said to be between two other points on a line segment if it lies on the line segment connecting the two points. For example, point B is between points A and C if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRygrLy7bSBrHwUsUw7Z7isLVzWEV1WH%2BQCOwD87akViAAAAA%3D%3D" alt="A B plus B C equals A C" loading="lazy">.</span><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi></mi></mrow></semantics></math></p>
+<p><strong>Complementary Angles</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Two angles are complementary if the sum of their measures is 90 degrees. For example, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdBJCVaQckgIrsAJ3%2BK7FTAAAA" alt="angle X" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdJJCVaQckgIrsABgnvWxTAAAA" alt="angle Y" loading="lazy"> are complementary, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5aKgEtpw8XwKI%2BES9lCxfLsLA2AzDyYeieYan2QS%2B0AWuSlGbAAAAA%3D" alt="m angle X plus m angle Y equals 90 degree" loading="lazy">.</span></p>
+<p><strong>Congruent</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Figures or shapes that are the same size and shape. Congruent angles have the same measure, and congruent segments have the same length.</span></p>
+<p><strong>Initial Point</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> The starting point of a ray. For example, in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtADkGyqF5AAAA" alt="stack A B with rightwards arrow on top" loading="lazy">, Point A is the initial point.</span></p>
+<p><strong>Linear Pair</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A pair of adjacent angles whose non-common sides form a straight line. The angles in a linear pair are supplementary, meaning their measures add up to 180 degrees.</span></p>
+<p><strong>Opposite Rays</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Two rays that share the same initial point and extend in opposite directions, forming a straight line. For example, if Point O is the initial point, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdvoA0kQyxHC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAA1MZJl5AAAA" alt="stack O A with rightwards arrow on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdvoA0kQywnC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAJgyr6Z5AAAA" alt="stack O B with rightwards arrow on top" loading="lazy"> are opposite rays.</span></p>
+<p><strong>Point</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A location in space with no size or dimension, represented by a dot and usually labeled with a capital letter (e.g., Point A).</span></p>
+<p><strong>Ray</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A part of a line that starts at an initial point and extends infinitely in one direction. It is represented by its initial point and another point on the ray (e.g., <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtADkGyqF5AAAA" alt="stack A B with rightwards arrow on top" loading="lazy">).</span></p>
+<p><strong>Supplementary Angles</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Two angles are supplementary if the sum of their measures is 180 degrees. For example, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdAJCVaQckgIrsAPAtKOtTAAAA" alt="angle P" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdIJCVaQckgIrsAHX0vjZTAAAA" alt="angle Q" loading="lazy"> are supplementary, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKgEtpw8XwKA%2BES9lCxfLsDC0MgOw8mAYnmHJ9kFPtAAB87nixAAAA" alt="m angle P plus m angle Q equals 180 degree" loading="lazy">.</span></p>
+<p><strong>Vertical Angles</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Angles that are opposite each other when two lines intersect. Vertical angles are always congruent. For example, if two lines intersect and form angles <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVaQckgIrsAGE%2Bcz9TAAAA" alt="angle B" loading="lazy"></span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVaQckgIrsAGE%2Bcz9TAAAA" alt="angle B" loading="lazy"> </span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">are vertical angles and have equal measures.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore various angle pair relationships, such as supplementary, vertical, adjacent, and linear pairs. We will learn how to use numerical values to find angle measures within these relationships and apply algebraic expressions to represent angle measures. Additionally, we will study the Angle Addition Postulate and how to use it to solve problems. By the end of this lesson, you will be equipped to identify and work with different angle pairs and apply these concepts to both geometric configurations and real-world contexts.</p>
+<h4><strong><br><span style="color: #e67e23;">Supplementary Angles Theorem</span></strong></h4>
+<ul>
+<li><strong>Theorem:</strong> If two angles are supplementary then the sum of their measures is 180 degrees.</li>
+<li><strong>Example: </strong>If <strong><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhUpl2rnAWW5w5bZQdXl25gZAZh7MDCeYCfog59gBAM5eUo6VAAAA" alt="m angle E D F equals 70 degree" loading="lazy"></strong> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zygkpl2jnCWc5w5bZQdXl2hoYGQHYezBAnmBH6IPfYAQDDCU%2FplgAAAA%3D%3D" alt="m angle B A C equals 110 degree" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhUpl2rnAWW5w5dpwdXiMcIJrdISznOHKbaHq8uwMLQyA7DyYIU4wI%2FRBXrIDALqdThzZAAAA" alt="m angle E D F plus m angle B A C equals 180 degree" loading="lazy">.</li>
+<li><img id="379847" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGSupplementaryAngles.png" alt="MAT10M01L06IMGSupplementaryAngles.png" width="529" height="253" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379847" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><strong>Complementary Angles Theorem</strong></span></h4>
+<ul>
+<li><strong>Theorem:</strong> If two angles are complementary, then the sum of their measures is 90 degrees.</li>
+<li><strong>Example:&nbsp;</strong>If <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5bygUpl2nnBWd5w5bZQdXl2JgZAZh7MDCeYCfog59gBAJR41s6VAAAA" alt="m angle L J K equals 40 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5bygEpl2rnDWZ5w5bZQdXl2pgZAZh7MDCeYCfog59gBANszaGGVAAAA" alt="m angle H G I equals 50 degree" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5bygUpl2nnBWd5w5dpwdXiM8IBrdIezPOHKbaHq8uwsDYDMPJgZTjAT9EE%2BsgMAaelFVNgAAAA%3D" alt="m angle L J K plus m angle H G I equals 90 degree" loading="lazy">.</li>
+<li><img id="379845" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGComplementaryAngles.png" alt="MAT10M01L06IMGComplementaryAngles.png" width="331" height="230" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379845" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><strong>Vertical Angles Theorem</strong></span></h4>
+<ul>
+<li><strong>Theorem:</strong> Vertical angles are congruent. When two lines intersect, they form two pairs of vertical angles that are opposite each other. These pairs of angles are always equal in measure.</li>
+<li><strong>Example:</strong> If two lines <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKwzC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtAJcQme55AAAA" alt="stack T V with left right arrow on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKxjC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtADggx4x5AAAA" alt="stack U S with left right arrow on top" loading="lazy"> intersect and point R to form angles <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdMJCVCWYFwVkhEJY%2ByAI7ABM%2FyABnAAAA" alt="angle S R T" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdGJCVCWYFwVmhEJY%2ByAI7AKk1ZjBnAAAA" alt="angle V R U" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdMJCVCWYFwVkhUBZUuYkpTDkW%2FWFY9IdCWPogB9oBADbvyN6nAAAA" alt="angle S R T approximately equal to angle V R U" loading="lazy">. The other pair of angles are congruent as well, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdCJCVCWYFwVmhUBZUuYkpTDkW%2FcFY9IdBWPogB9oBAOtyrNynAAAA" alt="angle T R U approximately equal to angle S R V" loading="lazy">.</li>
+<li><img id="379927" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGVerticalAngles.png" alt="MAT10M01L06IMGVerticalAngles.png" width="420" height="254" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379927" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><strong>Adjacent Angles</strong></span></h4>
+<ul>
+<li><strong>Definition:</strong> Two angles that share a common side and vertex but do not overlap.</li>
+<li><strong>Example:&nbsp;</strong>If <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdKJCVCWYFwVkhEJY%2ByAI7ADld57ZnAAAA" alt="angle U R T" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdCJCVCWYFwVnBEJY%2ByAI7AJLLZv1nAAAA" alt="angle T R S" loading="lazy"> share a common side <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKwTC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QDla5SWdwAAAA%3D%3D" alt="stack R T with bar on top" loading="lazy">, then they are adjacent angles.</li>
+<li><img id="379843" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGAdjacentAngles.png" alt="MAT10M01L06IMGAdjacentAngles.png" width="446" height="184" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379843" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><strong>Linear Pair Postulate</strong></span></h4>
+<ul>
+<li><strong>Postulate:</strong> If two angles form a linear pair, then they are supplementary. This means that the sum of the two angles is 180 degrees.</li>
+<li><strong>Example:&nbsp;</strong>If <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdGJCVCWZFwVkhEJY%2ByAI7AAqvSe1nAAAA" alt="angle V Z T" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdCJCVCWZFwVnhEJY%2ByAI7ACLiZj1nAAAA" alt="angle T Z W" loading="lazy"> form a linear pair, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKg0pl2kXBWSFw5dpwdXiMCMFiRDhcuS1UXZ6doYUBkJ0HM8QJZoQ%2ByEt2AEVSLj3ZAAAA" alt="m angle V Z T plus m angle T Z W equals 180 degree" loading="lazy">.</li>
+<li><img id="379846" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGLinearPair.png" alt="MAT10M01L06IMGLinearPair.png" width="411" height="192" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379846" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<h4><span style="color: #e67e23;"><strong>Angle Addition Postulate</strong></span></h4>
+<ul>
+<li><strong>Postulate:</strong> If a point lies inside an angle and a ray is drawn from the vertex to that point creating a ray, then the sum of the two smaller angles formed is equal to the measure of the larger angle.</li>
+<li><strong>Example:</strong> If point T is inside the angle creating <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKwTC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAK62PMx5AAAA" alt="stack R T with rightwards arrow on top" loading="lazy">, then the sum of the measures of the two angles formed, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdKJCVCWYFwVkhEJY%2ByAI7ADld57ZnAAAA" alt="angle U R T" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdCJCVCWYFwVnBEJY%2ByAI7AJLLZv1nAAAA" alt="angle T R S" loading="lazy"> equals the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdKJCVCWYFwVnBEJY%2ByAI7AGFblMtnAAAA" alt="angle U R S" loading="lazy">.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhUpl2gXBWSFw5dpwdXiMCMFiRDBcuS0xRmBzBcyI4oLE5FSFnMy81KSi1MRsW6W81HIQT0kfKJlnZ2EGVJcHM9YJbijC8Xl2psa41NjC1RgaW2JVpA8KcDsAqV246XcBAAA%3D" alt="m angle U R T plus m angle T R S equals m angle U R S
+86 degree plus 53 degree equals 139 degree" loading="lazy"></li>
+<li>So, by the angle addition postulate <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhUpl2gXBWcFw5bZQdXl2hsaWQHYezBAnmBH6IPfYAQDvYydRlgAAAA%3D%3D" alt="m angle U R S equals 139 degree" loading="lazy">.</li>
+<li><img id="379859" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGAngleAddition.png" alt="MAT10M01L06IMGAngleAddition.png" width="488" height="220" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379859" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<p><br><br>Now, let's look at some examples of questions.</p>
+<h4><span style="color: #b96ad9;">Example 1 - Supplementary</span></h4>
+<p>If <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVaQckgIrsAGE%2Bcz9TAAAA" alt="angle B" loading="lazy"> are supplementary and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCZayhYrl2ZmZApl5MPVOMNX6IAvtAHh5s9J3AAAA" alt="angle B equals 65 degree" loading="lazy">, what is the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy">?</p>
+<ul>
+<li>Since the two angles are supplementary, then the sum of their measures equals 180 degrees.</li>
+<li>To find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy">, then we can subtract the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVaQckgIrsAGE%2Bcz9TAAAA" alt="angle B" loading="lazy"> from 180.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEtpw8XwKHeCS9lCxfLsDC0MgOw8mAYnuHIw1xEv18jQ0og45ST6Is%2FOzBTuKpxupbPjsLtDF8PJ%2BqBItgMAD4J4gOsBAAA%3D" alt="m angle A plus m angle B equals 180 degree space space rightwards arrow space space m angle A plus 65 equals 180 space space rightwards arrow space space m angle A equals 180 minus 65" loading="lazy"></li>
+<li>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEvZQsXy7AwNTYHsPJgGJ5hyfZDddgDt7T0CggAAAA%3D%3D" alt="m angle A equals 115 degree" loading="lazy">.</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 2 - Complementary</span></h4>
+<p>If <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdAJCVaQckgIrsAPAtKOtTAAAA" alt="angle P" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdIJCVaQckgIrsAHX0vjZTAAAA" alt="angle Q" loading="lazy"> are complementary and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdAJCVCZayhYrl2RmZA5l5MPVOMNX6IAvtAIllyNt3AAAA" alt="angle P equals 27 degree" loading="lazy">, what is the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdIJCVaQckgIrsAHX0vjZTAAAA" alt="angle Q" loading="lazy">?</p>
+<ul>
+<li>Since the two angles are complementary, then the sum of their measures equals 90 degrees.</li>
+<li>To find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdIJCVaQckgIrsAHX0vjZTAAAA" alt="angle Q" loading="lazy">, then we can subtract the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdAJCVaQckgIrsAPAtKOtTAAAA" alt="angle P" loading="lazy"> from 90.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKgEtpw8XwKA%2BES9lCxfLsLA2AzDyYeie4ajDXES%2FXyNDSiDjleXZG5risGdwup8RVuhi%2B1wfFvx0AJdMkmgYCAAA%3D" alt="m angle P plus m angle Q equals 90 degree space space rightwards arrow space space 27 degree plus m angle Q equals 90 degree space space rightwards arrow space space m angle Q equals 90 minus 27" loading="lazy"></li>
+<li>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhEvZQsXy7MyMgcw8mHonmGp9kNV2AC7PBIqBAAAA" alt="m angle Q equals 63 degree" loading="lazy">.</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 3 - Linear Pair</span></h4>
+<p>Points C and D form a straight line so that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCWa5wlnuEJY%2ByAI7AFfoBadnAAAA" alt="angle C E G" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVCWa5wlnuEJY%2ByAI7AI4a2CdnAAAA" alt="angle D E G" loading="lazy"> are a linear pair. The measures of the angles are expressed as algebraic expressions as shown in the image.</p>
+<p>Find the exact measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadM5CVCWa5wlnuEJY%2ByAI7AFfoBadnAAAA" alt="angle C E G" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVCWa5wlnuEJY%2ByAI7AI4a2CdnAAAA" alt="angle D E G" loading="lazy">.</p>
+<p><img id="379923" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGLinearPairEx.png" alt="MAT10M01L06IMGLinearPairEx.png" width="505" height="253" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379923" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>Since the two angles form a linear pair, then they are supplementary. This means the sum of their measures equals 180 degrees.</li>
+<li>We can use the algebraic expressions representing the angle measures to create an equation that we can use to solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aal5yakpQEZRfjmQzLMztdEHkja5mXYVQFYmkJVvpwtk5YNljQwg0voQ9foI%2Ffl2asoVTgbWUKX5dtpQFoYNxlhs0IbbYEi8DbYITRZQXWiK9EEBYgcAA0uGKBcBAAA%3D" alt="open parentheses 5 x minus 20 close parentheses degree plus open parentheses 3 x plus 10 close parentheses degree equals 180 degree" loading="lazy"></li>
+<li>We can combine like terms and then use opposite operations to solve for x with the equation we just found.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3064CyMoEsvLtdIGsfLCskQFUOt9OGy5ojEULQtYQocUWIWgBEy0uSExOVcjJzEtNKkpNzLZVykstB%2FGU9MEKLfA6hxKz8%2B3UlCscDayh%2BqjKxep7KhtIRsAhhZEl8WHkZm4N12dBFd%2FgMBSvU7D7w8gY7iA9uKA5NA3rg9K%2FHQBRgPJMBgMAAA%3D%3D" alt="5 x minus 20 plus 3 x plus 10 equals 180
+8 x minus 10 equals 180
+space space space space space space plus 10 space space space space plus 10
+8 x equals 190
+divided by 8 space space space space divided by 8
+x equals 23.75" loading="lazy"></li>
+<li>Next, we can substitute the value of x back into each expression to find the exact measure of each angle.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAH2QwQrCMBBEf0UqeDNbU4qtpntQxIv9CNHaFkwiNZB8vjENCVr0MiyZl51hGT%2Brbmb4XTyrpFPqsQHQWhOdETm0sCrLAmqLOKlPCTLeI2dglXGJi7mhlKZb%2ByCdtfdWj4cwHQNeee7WiEtztcMgtVWBuTWEg02Alx4WSNPRhpGH%2BN812IX8mBBXTrJo5h2JJNDr%2FHfEtMhHUFn82ffVEN7nxhcoHMLWdQEAAA%3D%3D" alt="m angle C E G equals open parentheses 5 x minus 20 close parentheses degree equals 5 open parentheses 23.75 close parentheses minus 20 equals 98.75 degree" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWQUQuCMBSF%2F0oY9BJ43UTSmvchil7yR0SZCm0LE%2BbPb811LayXw%2BWeb%2FccJuSpq2e9vKlHHtRdd18DGGNCE4e6rYBlWQqFRZwUxwCFbFAKsCqkxsW855xHG7vQztp5q8E9TQfCc89dS3UuL3ZotbGqMLaGcnBP8NLDClk02DDwML53DbaUPyaMJydZ%2FO1oDIleJf8jpkW%2BglL24x5PaPnZEF7fjU8lpM3kdQEAAA%3D%3D" alt="m angle D E G equals open parentheses 3 x plus 10 close parentheses degree equals 3 open parentheses 23.75 close parentheses plus 10 equals 81.25 degree" loading="lazy"></li>
+<li>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyhkpl2rnCWe5w5bZQdXl2lhZAZh5YUA8uaG4KFwQa7AQzVh%2FkRjsA%2FoKFDaoAAAA%3D" alt="m angle C E G equals 98.75 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygUpl2rnCWe5w5bZQdXl2FoZAZh5YUA8uaGQKFwQa7AQzVh%2FkRjsASezkV6oAAAA%3D" alt="m angle D E G equals 81.25 degree" loading="lazy">.</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 4 - Adjacent Angles and the Angle Addition Postulate</span></h4>
+<p>Given that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedroA0kQyxfC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtADkcQKp5AAAA" alt="stack I M with rightwards arrow on top" loading="lazy"> is inside <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadB5CVCWZ5wlnuEJY%2ByAI7AC46EpBnAAAA" alt="angle H I G" loading="lazy"> creating two adjacent angles and that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5bygEpl2nnCWe5w5bZQdXl2lhZAZh7MDCeYCfog59gBANvG%2B%2FGVAAAA" alt="m angle H I G equals 98 degree" loading="lazy"> as shown in the image, find the exact measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadB5CVCWZ5wlm%2BEJY%2ByAI7AAhcTapnAAAA" alt="angle H I M" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadL5CVCWZ5wlnuEJY%2ByAI7ABHpKn1nAAAA" alt="angle M I G" loading="lazy">.</p>
+<p><img id="379924" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGAngleAdditionEx.png" alt="MAT10M01L06IMGAngleAdditionEx.png" width="381" height="293" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379924" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>Since the two angles are adjacent and the larger angle they form equals 98, then the sum of their measures equals 98 degrees.</li>
+<li>We can use the algebraic expressions representing their angle measures to create an equation and solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAI2RUQuCMBSF%2F0oY9CJ5dRK4moN6saD9iChLoW1hwvz5rSlXBQtfDpd7vnvOYExe6mLRyKd6p15R168tgDEmMHGgqwdElCYgLOJEnD3OZMklA6tMar5aNoSQcGcX2lnHzir5CSeBuI%2FcnwgxEZEhns6JmHpFNsT3CLfXESWjRe%2Ffc3XNb3aotLGq%2BMYayiU2mLjuYMVJ60KLQ3%2FuYg%2BDWv9XQTxR4GNBFM5uSPGIJl3mmIHv5%2FMP7FY0AgMCAAA%3D" alt="m angle H I M plus m angle M I G equals m angle H I G space rightwards arrow space open parentheses 5 x minus 2 close parentheses degree plus open parentheses 3 x plus 10 close parentheses degree equals 98 degree" loading="lazy"></li>
+<li>We can use this equation to collect like terms and move terms to isolate and solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1TwQqDMAz9Felgl6HViaBbLew%2BP0KlzDLbiBbq569Kpzs4kc1LSF6SR%2FLSEpGryulFLbsUVUo1F4y11p4OPWgfOEiSGGemZDTZHVEiJI0INpYITnvjceMBdY0HY%2FZss0BPExYudMzZwJ9a0glMYgt2TV4yp%2BaSFS3LnymSTA8RwmNdvEod%2F8wM9Hjob%2F7Vtv0XugsD7cu3uguTZQ0dcySoXHGQKSpAKRDoq4Ifatnj4DfL9pPsKuFauFGG5QWDYBrXmx9xtIEQD5%2BHvgAAulcSQwMAAA%3D%3D" alt="5 x minus 2 plus 3 x plus 10 equals 98
+8 x plus 8 equals 98
+space space space space space minus 8 space space space space minus 8
+bottom enclose 8 x equals 90 end enclose
+8 space space space space space space space 8
+x equals 11.25
+" loading="lazy"></li>
+<li>Next, we can substitute the value of x back into each expression to find the exact measure of each angle.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAH2QUQvCIBSF%2F0os6C1vWoNW7j70VJA%2FImq1QWosQX9%2B5kSpUS%2BHi%2BfznsPl8mTaiZN39ayL1pjHBsBaS%2ByS6P4GtKrWIDwSRBwL5LJDycErlxpnU8cYW2z9gw7WPlodHtIkEl5H7tqoc3PxQ6%2BtV4WlN1SAXYLnEVbIBhcGHPL3UGCX4nNA3jiKojQ6GklOKH9HjHp85qz%2BrPsqCO9j4wtf3JfocwEAAA%3D%3D" alt="m angle H I M equals open parentheses 5 x minus 2 close parentheses degree equals 5 open parentheses 11.25 close parentheses minus 2 equals 54.25 degree" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWQwQrCMBBEf0UqeBG6TWLRaroHLyKYjxCtbcEkUgvp5xvTkCjVy7DsvOwM4fLcN7NB3tWzTJq%2Bf2wBjDGpYanuaiBFsQFhESfilCCXLUoOVrnUuJgPlNJsZxfaWcJbLR7DdAh46blbpS7V1Q6dNlYVMmsoBw8BXnpYIclGG0Ye4nvXYB%2FyY0I8OckixDsa00DT%2FH%2FEtMhX0Ir9uLfOw%2FKzIby%2FG1%2BK5tVddQEAAA%3D%3D" alt="m angle M I G equals open parentheses 3 x plus 10 close parentheses degree equals 3 open parentheses 11.25 close parentheses plus 10 equals 43.75 degree" loading="lazy"></li>
+<li>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5bygEpl2nnCWb5w5bZQdXl2piZAZh5YUA8uaGQKFwQa7AQzVh%2FkRjsAHrFIQaoAAAA%3D" alt="m angle H I M equals 54.25 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5byhUpl2nnCWe5w5bZQdXl2JsZAZh5YUA8uaG4KFwQa7AQzVh%2FkRjsArY3tJqoAAAA%3D" alt="m angle M I G equals 43.75 degree" loading="lazy">.</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 5 - Vertical Angles</span></h4>
+<p>Lines <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdvoA0kQKxTC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtAHJ3WD95AAAA" alt="stack S U with left right arrow on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdjoA0kQKwzC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtAJcQme55AAAA" alt="stack T V with left right arrow on top" loading="lazy"> intersect forming vertical angles. The measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdMJCVCWYFwVkhEJY%2ByAI7ABM%2FyABnAAAA" alt="angle S R T" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdGJCVCWYFwVmhEJY%2ByAI7AKk1ZjBnAAAA" alt="angle V R U" loading="lazy"> are expressed as algebraic expressions in the image.</p>
+<p>Find the exact measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdGJCVCWYFwVmhEJY%2ByAI7AKk1ZjBnAAAA" alt="angle V R U" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdMJCVCWYFwVkhEJY%2ByAI7ABM%2FyABnAAAA" alt="angle S R T" loading="lazy">.</p>
+<p><img id="379926" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGVerticalAnglesEx.png" alt="MAT10M01L06IMGVerticalAnglesEx.png" width="423" height="257" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379926" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>Since the two angles are vertical, then their measures are equal.</li>
+<li>We can use the algebraic expressions representing their angle measures to create an equation and solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhkpl2gXBWSFw5bZwdXiMCMNiRCiycke4YohuQ0sjFAGEfFpqXnJqCpBRlF8OJPPszIASeWATK%2BAm6kIV59kZGkCk9SHq9RH6weY6Idlri8sGEyw2aMNtMCLSBn1QtNgBALWCFRCdAQAA" alt="m angle S R T equals m angle V R U space rightwards arrow space open parentheses 6 x minus 10 close parentheses degree equals open parentheses 4 x plus 20 close parentheses degree" loading="lazy"></li>
+<li>We can use this equation to move terms to isolate and solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAL1TywqDMBD8FUmhF6nR2pbaxkDv9SNUQpWarGggfn6j%2BIBig0LxsuxmM7szQ0J4LDOr4YWoQ5RJWd4wVko5ynegemEvCK440le6ED0RJVzQC8E6Ep7TRme5zoAedAZd13P7NtBwPDzNQOyxexwgdRmnzCpywZKKxe8QCabaCuGvJXPz9rvm4d77KxuWJlZGQVr4eieXevVHgfYco9UQI18m0gJqZgmQscxBhCgBKYGjnzZNjvj9BjxMWe77Zq9kWmlkNi%2FQOy%2FA4vYn0w%2BL9TK%2F0AMAAA%3D%3D" alt="6 x minus 10 equals 4 x plus 20
+minus 4 x space space space space space space space space minus 4 x
+2 x minus 10 equals 20
+space space space space space plus 10 space space plus 10
+bottom enclose 2 x equals 30 end enclose
+2 space space space space space space space 2
+x equals 15
+" loading="lazy"></li>
+<li>Next, we can substitute the value of x back into each expression to find the exact measure of each angle.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhkpl2gXBWSFw5bZQdWmpecmpKUBGUX45kMyzMwNK5IEVV8AV60IV59kZGkCk9SHq9RH6wS5wgtuPsAFhJFwt0BxTmDlIBmBag2KMBUIQ2Sp9ULjZAQD5s3EoPgEAAA%3D%3D" alt="m angle S R T equals open parentheses 6 x minus 10 close parentheses degree equals 6 open parentheses 15 close parentheses minus 10 equals 80 degree" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKg0pl2gXBWaFw5bZQdWmpecmpKUBGUX45kMyzMwFK5IEVV8AVa0MV59kZGUCk9SHq9RH6wS5wgtuPsAFhJFxtnp2hKcwcJAMwrUExxgIhiGyVPijc7AB%2BxG0lPgEAAA%3D%3D" alt="m angle V R U equals open parentheses 4 x plus 20 close parentheses degree equals 4 open parentheses 15 close parentheses plus 20 equals 80 degree" loading="lazy"> (Technically, you do NEED to substitute 15 into this one. Since the angles are vertical they should equal the same measure. However, it is a good way to check your math.)</li>
+<li>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKhkpl2gXBWSFw5bZQdXl2FgZAZh7MDCeYCfog59gBAHi2i6%2BVAAAA" alt="m angle S R T equals 80 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5YKg0pl2gXBWaFw5bZQdXl2FgZAZh7MDCeYCfog59gBAGUYIReVAAAA" alt="m angle V R U equals 80 degree" loading="lazy">.</li>
+</ul>
+<p><br>Here are a few images of angles in VR locations where we could solve problems as well in real-world contexts.</p>
+<p><img id="379976" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGAngles.jpg" alt="MAT10M01L06IMGAngles.jpg" width="585" height="329" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379976" data-api-returntype="File" loading="lazy"></p>
+<p>The angles in this image form a right angle. So ray BD that goes through the angle is creating two angles that are complementary.</p>
+<p><img id="379977" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L06IMGVerticalVR.jpg" alt="MAT10M01L06IMGVerticalVR.jpg" width="586" height="330" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379977" data-api-returntype="File" loading="lazy"></p>
+<p>This image shows two intersecting lines that are forming vertical angles in a hand railing. It would be important for the vertical angles to be congruent.</p>
+<p><img id="379975" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10L06IMGLinearVR.jpg" alt="MAT10L06IMGLinearVR.jpg" width="587" height="330" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/379975" data-api-returntype="File" loading="lazy"></p>
+<p>This final image shows how the vertical beam makes a linear pair with the railing. If we knew what angle we wanted the railing at, then we could use the linear pair to ensure the beam is at the right angle.</p>
+<h4><br>Conclusion</h4>
+<p>Understanding angle pair relationships is essential in geometry and has practical applications in many real-world contexts. By mastering the identification and calculation of supplementary, complementary, vertical, and adjacent angles, you can solve a variety of geometric problems. Applying these concepts to real-world situations enhances your problem-solving skills and demonstrates the importance of geometry in everyday life. Practice these skills regularly to strengthen your understanding and proficiency in working with angles.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol>
+<li>How do angle relationships help in solving geometric problems?</li>
+<li>Why is it important to understand the different types of angle pairs and their properties?</li>
+<li>How can knowledge of angle relationships be applied in practical situations, such as construction or design?</li>
+<li>What strategies can be used to find unknown angles when given relationships among angles?</li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.06 &middot; Angle Relationships</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

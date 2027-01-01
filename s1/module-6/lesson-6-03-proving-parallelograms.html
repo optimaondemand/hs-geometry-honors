@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.03 Proving Parallelograms</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Quadrilaterals</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.03</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Quadrilaterals</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.03</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Proving Parallelograms</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Adjacent Angles</strong>: Two angles in a polygon that share a common side.</p>
+<p><strong>Angle</strong>: The figure formed by two rays or line segments that share a common endpoint, called the vertex.</p>
+<p><strong>Angle Bisector</strong>: A ray or line segment that divides an angle into two congruent angles.</p>
+<p><strong>Consecutive Angles</strong>: Two angles in a parallelogram that share a common side and are supplementary.</p>
+<p><strong>Diagonal</strong>: A line segment connecting two non-adjacent vertices of a polygon.</p>
+<p><strong>Opposite Angles</strong>: Two angles in a polygon that do not share a common side.</p>
+<p><strong>Opposite Sides</strong>: Two sides in a polygon that do not meet at a vertex.</p>
+<p><strong>Parallelogram</strong>: A quadrilateral with two pairs of opposite sides that are parallel.</p>
+<p><strong>Proof</strong>: A logical argument that uses definitions, properties, postulates, and theorems to demonstrate the truth of a statement.</p>
+<p><strong>Quadrilateral</strong>: A polygon with exactly four sides, four vertices, and four angles.</p>
+<p><strong>Supplementary Angles</strong>: Two angles whose measures add up tov<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGFgY2%2BkDaJjffTk25wsnAGsjNtwMSQEV2ALOIhv9TAAAA" alt="180 degree" loading="lazy">.</p>
+<p><strong>Transversal</strong>: A line that intersects two or more lines at distinct points.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore how to use the properties of parallelograms to identify whether a quadrilateral is a parallelogram. Parallelograms have distinct characteristics, including opposite sides being parallel and congruent, opposite angles being congruent, consecutive angles being supplementary, and diagonals that bisect each other. You will learn how to apply these properties to determine if a shape qualifies as a parallelogram through specific examples. Additionally, we will dive into writing proofs involving parallelograms. These proofs will show how parallelogram properties can be used to prove other geometric properties or to confirm that a quadrilateral is a parallelogram. Let’s begin our exploration!</p>
+<h4><span style="color: #843fa1;"><strong><br>Using Properties to Identify Parallelograms</strong></span></h4>
+<p>A quadrilateral can be classified as a parallelogram if it satisfies at least one of the following criteria:</p>
+<ol>
+<li>Both pairs of opposite sides are parallel.</li>
+<li>Both pairs of opposite sides are congruent.</li>
+<li>One pair of opposite sides is both congruent and parallel.</li>
+<li>Both pairs of opposite angles are congruent.</li>
+<li>Diagonals bisect each other.</li>
+<li>Consecutive angles are supplementary.</li>
+</ol>
+<p>Now we will look at some examples and decide if the properties shown are enough to exclusively state it is a parallelogram. It is very important that you NEVER assume just because it looks like it. The properties marked must match one of the 6 options above to be able to definitively state a quadrilateral is a parallelogram.</p>
+<h4><br><span style="color: #e67e23;">Example 1</span></h4>
+<p>Quadrilateral <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsRyh7M84CxPCEsfZLIdAISVC%2BpgAAAA" alt="F G H I" loading="lazy"> is shown with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQyw3C0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eR5w8zyJMU8f5AE7AMm1DFDHAAAA" alt="stack G F with bar on top parallel to stack H I with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eZ5w89yJMU8f5AE7AIG%2FDpLHAAAA" alt="stack F H with bar on top parallel to stack I G with bar on top" loading="lazy">.</p>
+<p>Is the quadrilateral a parallelogram based on those properties?</p>
+<p><img id="553332" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L03IMGParallelogramEx1.png" alt="MAT10M06L03IMGParallelogramEx1.png" width="511" height="431" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/553332" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<p>The quadrilateral is a parallelogram since both pairs of opposite sides are parallel. This follows one of the properties that defines a parallelogram.</p>
+<h4><br><span style="color: #e67e23;">Example 2</span></h4>
+<p>Quadrilateral <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsRyh7M84CxPCEsfZLIdAISVC%2BpgAAAA" alt="F G H I" loading="lazy"> is shown with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsTygrLy7WyBrHwgK8%2FOFMjKA4vpQMXy7dSUKxwNrKHcTDtPSg3wwGuAOWEDEuEG5MFZKXCj0BR7wZW447ZNHxSSdgD8YzjuUAEAAA%3D%3D" alt="F J equals 5 comma space I J equals 5 comma space H J equals 7 comma space a n d space J G equals 7" loading="lazy">.</p>
+<p>Is the quadrilateral a parallelogram based on those properties?</p>
+<p><img id="553333" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L03IMGParallelogramEx2.png" alt="MAT10M06L03IMGParallelogramEx2.png" width="437" height="417" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/553333" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<p>Since FJ=5 and IJ=5 as well as HJ=7 and GJ=7, this means that point J is a midpoint. Since point J is a midpoint, then FI and GH bisect each other. Therefore, the quadrilateral is a parallelogram since the diagonals bisect each other.</p>
+<h4><span style="color: #e67e23;"><br>Example 3</span></h4>
+<p>Quadrilateral <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsRyh7M84CxPCEsfZLIdAISVC%2BpgAAAA" alt="F G H I" loading="lazy"> is shown with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsRyh7Ly7WyBrHywmCdc1gPC0gfZYQcA4SNpOWoAAAA%3D" alt="F G equals I H" loading="lazy">.</p>
+<p>Is the quadrilateral a parallelogram based on those properties?</p>
+<p><img id="553334" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L03IMGParallelogramEx3.png" alt="MAT10M06L03IMGParallelogramEx3.png" width="559" height="353" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/553334" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #e03e2d;">Solution:</span></p>
+<p>One pair of opposite sides being congruent is not sufficient to classify the quadrilateral as a parallelogram. Therefore, the quadrilateral is not a parallelogram since it does not satisfy one of the 6 properties.</p>
+<h4><span style="color: #e67e23;"><br>Example 4</span></h4>
+<p>Quadrilateral <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsRyh7M84CxPCEsfZLIdAISVC%2BpgAAAA" alt="F G H I" loading="lazy"> is shown with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsRyh7Ly7WyBrHywmCdc1gPC0gfZYQcA4SNpOWoAAAA%3D" alt="F G equals I H" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eZ5w89yJMU8f5AE7AIG%2FDpLHAAAA" alt="stack F H with bar on top parallel to stack I G with bar on top" loading="lazy">.</p>
+<p>Is the quadrilateral a parallelogram based on those properties?</p>
+<p><img id="553331" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L03IMGParallelogramEx4.png" alt="MAT10M06L03IMGParallelogramEx4.png" width="445" height="461" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/553331" data-api-returntype="File" loading="lazy"></p>
+<p>Solution:</p>
+<p>There is not sufficient information to classify the quadrilateral as a parallelogram since the same pair of opposite sides is not congruent and parallel. One pair is parallel and the other pair is congruent. Therefore, the quadrilateral is not a parallelogram.</p>
+<h4><span style="color: #843fa1;"><strong><br><br>Writing Proofs Involving Parallelograms</strong></span></h4>
+<p>Writing proofs involves using logical reasoning and known properties to demonstrate that a statement is true. In the context of parallelograms, we often write proofs to:</p>
+<ul>
+<li>Prove that a quadrilateral is a parallelogram.</li>
+<li>Use parallelogram properties to prove additional properties or relationships.</li>
+</ul>
+<h4><br><span style="color: #e67e23;">Proof Example 1</span></h4>
+<p><img id="553346" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L03IMGProofEx1.png" alt="MAT10M06L03IMGProofEx1.png" width="329" height="350" loading="lazy"></p>
+<p>Given</p>
+<ul>
+<li>Quadrilateral FGHI</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eZ5w89yJMU8f5AE7AIG%2FDpLHAAAA" alt="stack F H with bar on top parallel to stack I G with bar on top" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsTygLLy7WyBrHwgK8%2FODMjKswMSQB12APCSog9gAAAA" alt="F H equals 6" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaeNvpAEsRyh7Ly7WyBrHwgK8%2FODMjKswMSQB12AEuanLhgAAAA" alt="I G equals 6" loading="lazy"></li>
+</ul>
+<p><br>Prove</p>
+<ul>
+<li>FGHI is a parallelogram</li>
+</ul>
+<p><br>Proof</p>
+<table style="border-collapse: collapse; width: 50.6319%; height: 134px;" border="1">
+<tbody>
+<tr style="height: 28px;">
+<td style="width: 33.9064%; height: 28px;">Statements</td>
+<td style="width: 66.001%; height: 28px;">Reasons</td>
+</tr>
+<tr style="height: 34px;">
+<td style="width: 33.9064%; height: 34px;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eZ5w89yJMU8f5AE7AIG%2FDpLHAAAA" alt="stack F H with bar on top parallel to stack I G with bar on top" loading="lazy"></td>
+<td style="width: 66.001%; height: 34px;">Given</td>
+</tr>
+<tr style="height: 28px;">
+<td style="width: 33.9064%; height: 28px;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsTygLLy7WyBrHwgK8%2FODMjKswMSQB12APCSog9gAAAA" alt="F H equals 6" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaeNvpAEsRyh7Ly7WyBrHwgK8%2FODMjKswMSQB12AEuanLhgAAAA" alt="I G equals 6" loading="lazy"></td>
+<td style="width: 66.001%; height: 28px;">Given</td>
+</tr>
+<tr style="height: 28px;">
+<td style="width: 33.9064%; height: 28px;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsTygLLy7WyBrHywmCdc1h3C0gfZYQcAb40fRWoAAAA%3D" alt="F H equals I G" loading="lazy"></td>
+<td style="width: 66.001%; height: 28px;">Property of Equality</td>
+</tr>
+<tr>
+<td style="width: 33.9064%;">4. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eZ5w89yJMU8f5AE7AJzBV%2FLHAAAA" alt="stack F H with bar on top approximately equal to stack I G with bar on top" loading="lazy"></td>
+<td style="width: 66.001%;">Definition of Congruence</td>
+</tr>
+<tr style="height: 16px;">
+<td style="width: 33.9064%; height: 16px;">5. FGHI is a parallelogram</td>
+<td style="width: 66.001%; height: 16px;">
+<p>One pair of opposite sides is both congruent and parallel.</p>
+</td>
+</tr>
+</tbody>
+</table>
+<h4><br><span style="color: #e67e23;">Proof Example 2</span></h4>
+<p><img id="553347" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L03IMGProofEx2.png" alt="MAT10M06L03IMGProofEx2.png" width="495" height="217" loading="lazy"></p>
+<p>Given</p>
+<ul>
+<li>ABCD is a parallelogram</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS5w85yIMU8f5AE7AAUh%2F4bHAAAA" alt="stack A C with bar on top approximately equal to stack D B with bar on top" loading="lazy"></li>
+</ul>
+<p><br>Prove</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAE3Ks%2FdwAAAA%3D%3D" alt="stack A D with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQywnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QDdjAOLdwAAAA%3D%3D" alt="stack C B with bar on top" loading="lazy"> bisect each other</li>
+</ul>
+<p><br><br>Proof</p>
+<table style="border-collapse: collapse; width: 44.9975%; height: 194px;" border="1">
+<tbody>
+<tr>
+<td style="width: 49.9537%;">Statements</td>
+<td style="width: 49.9537%;">Reasons</td>
+</tr>
+<tr>
+<td style="width: 49.9537%;">1. ABCD is a parallelogram</td>
+<td style="width: 49.9537%;">Given</td>
+</tr>
+<tr>
+<td style="width: 49.9537%;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eS5w85yIMU8f5AE7ABhfpubHAAAA" alt="stack A C with bar on top parallel to stack D B with bar on top" loading="lazy"></td>
+<td style="width: 49.9537%;">Definition of a Parallelogram</td>
+</tr>
+<tr>
+<td style="width: 49.9537%;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1lOUBZUuYkpTDkW%2FS4YuuAm6YMcaAcAUe0dkacAAAA%3D" alt="angle A C B approximately equal to angle D B C" loading="lazy"></td>
+<td style="width: 49.9537%;">Alternate Interior Angles</td>
+</tr>
+<tr>
+<td style="width: 49.9537%;">4. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWa5wlnOUBZUuYkpTDkW%2FS5Y9DtBWPogB9oBANp2MaGnAAAA" alt="angle A E C approximately equal to angle D E B" loading="lazy"></td>
+<td style="width: 49.9537%;">Vertical Angles</td>
+</tr>
+<tr>
+<td style="width: 49.9537%;">5. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS5w85yIMU8f5AE7AAUh%2F4bHAAAA" alt="stack A C with bar on top approximately equal to stack D B with bar on top" loading="lazy"></td>
+<td style="width: 49.9537%;">Given</td>
+</tr>
+<tr>
+<td style="width: 49.9537%;">6. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWa5wlnOUBZEuZGJKUw5Fv0uWPQ7QVj6IAfaAQDB%2F4A9pwAAAA%3D%3D" alt="triangle A E C approximately equal to triangle D E B" loading="lazy"></td>
+<td style="width: 49.9537%;">AAS Congruence Theorem</td>
+</tr>
+<tr>
+<td style="width: 49.9537%;">7. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS6kmacP8oAdAC3K54zHAAAA" alt="stack A E with bar on top approximately equal to stack D E with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eU6kmacP8oAdANaH0WrHAAAA" alt="stack C E with bar on top approximately equal to stack B E with bar on top" loading="lazy"></td>
+<td style="width: 49.9537%;">CPCTC</td>
+</tr>
+<tr>
+<td style="width: 49.9537%;">8. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAE3Ks%2FdwAAAA%3D%3D" alt="stack A D with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQywnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QDdjAOLdwAAAA%3D%3D" alt="stack C B with bar on top" loading="lazy"> bisect each other</td>
+<td style="width: 49.9537%;">Definition of Bisectors</td>
+</tr>
+</tbody>
+</table>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>In this lesson, we learned how to identify whether a quadrilateral is a parallelogram by applying its properties. We also practiced writing proofs to demonstrate either that a shape is a parallelogram or that its properties lead to additional conclusions. These logical arguments strengthen your understanding of parallelograms and provide a foundation for more advanced geometric reasoning. In the next lesson, we will explore using these skills to prove theorems about parallelograms and related shapes.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can the properties of parallelograms be used to write proofs?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. What criteria can be used to determine if a quadrilateral is a parallelogram?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. Why is it important to use logical reasoning and properties to justify geometric conclusions?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.03 &middot; Proving Parallelograms</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

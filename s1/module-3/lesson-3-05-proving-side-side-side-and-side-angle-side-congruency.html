@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.05 Proving Side-Side-Side and Side-Angle-Side Congruency</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Triangle Relationships and Congruency</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.05</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Triangle Relationships and Congruency</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.05</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Proving Side-Side-Side and Side-Angle-Side Congruency</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Altitude in a Triangle</strong>: A line segment from a vertex of a triangle that is perpendicular to the line containing the opposite side. It forms a right angle with the side it intersects and can lie inside, outside, or on the triangle.</p>
+<p><strong>Angle Bisector in a Triangle</strong>: A line segment that divides an angle of a triangle into two equal angles.</p>
+<p><strong>Congruent</strong>: Having the same size and shape. Two figures are congruent if one can be transformed into the other through rigid motions such as rotations, reflections, or translations.</p>
+<p><strong>Congruent Triangles</strong>: Triangles that have the same size and shape, meaning all corresponding sides and angles are equal.</p>
+<p><strong>Corresponding Angles</strong>: Angles that are in the same relative position in two congruent or similar figures.</p>
+<p><strong>Corresponding Parts</strong>: The sides and angles of one triangle that match with the sides and angles of another triangle in the same relative positions.</p>
+<p><strong>Corresponding Parts of Congruent Triangles are Congruent (CPCTC)</strong>: A theorem that states if two triangles are proven congruent, then all of their corresponding sides and angles are also congruent.</p>
+<p><strong>Corresponding Sides</strong>: Sides that are in the same relative position in two congruent or similar figures.</p>
+<p><strong>Included Angle</strong>: The angle formed between two sides of a triangle.</p>
+<p><strong>Median in a Triangle</strong>: A line segment that connects a vertex of the triangle to the midpoint of the opposite side.</p>
+<p><strong>Side-Angle-Side (SAS)</strong>: A triangle congruence postulate that states if two sides and the included angle of one triangle are congruent to two sides and the included angle of another triangle, then the triangles are congruent.</p>
+<p><strong>Side-Side-Side (SSS)</strong>: A triangle congruence postulate that states if all three sides of one triangle are congruent to all three sides of another triangle, then the triangles are congruent.</p>
+<p><strong>Triangle</strong>: A polygon with three sides and three angles.</p>
+<p><strong>Vertical Angles</strong>: Angles that are opposite each other when two lines intersect. Vertical angles are always congruent.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore what it means for two triangles to be congruent using the Side-Side-Side (SSS) and Side-Angle-Side (SAS) congruence postulates. We will learn how to determine if two triangles can be proven congruent by looking at images marked with hash marks and arc marks. Additionally, we will discuss how to prove two triangles are congruent and then use the theorem <strong>Corresponding Parts of Congruent Triangles are Congruent</strong> (CPCTC) to show that corresponding angles and sides are congruent after proving congruence through SSS and SAS.</p>
+<h4><br><span style="color: #843fa1;">Triangle Congruence Using Side-Side-Side (SSS)</span></h4>
+<p><strong>What Does Congruence Mean Using SSS?</strong></p>
+<p>The <strong>Side-Side-Side (SSS) Congruence Postulate</strong> states that if all three sides of one triangle are congruent to all three sides of another triangle, then the two triangles are congruent. This means that the triangles are identical in shape and size, with corresponding sides having equal lengths.</p>
+<p><span style="color: #e67e23;">Example</span></p>
+<p><span style="color: #e67e23;"><img id="473566" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGSSSExample.png" alt="MAT10M03L05IMGSSSExample.png" width="475" height="382" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/473566" data-api-returntype="File" loading="lazy"></span></p>
+<p style="text-align: left;">If:</p>
+<ul>
+<li style="text-align: left;"><strong><span style="color: #2dc26b;">Side</span></strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5qXnJOfnFqQp5%2BSWJJZn5ebZKJfkFIIlMO0cbfSAJYjlDWPow1UDBfDs15QojIxNTa6BwPn6DXPAYpA9ysh0ACm08%2FbkAAAA%3D" alt="top enclose A C end enclose approximately equal to top enclose D C end enclose" loading="lazy"></li>
+<li style="text-align: left;"><span style="color: #2dc26b;"><strong>Side</strong></span> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5qXnJOfnFqQp5%2BSWJJZn5ebZKJfkFIIlMO0cbfSAJYjlBWPow1UDBfDs15QojIxNTa6BwPn6DXOAGuWIYpA9ysh0AS5q0OLkAAAA%3D" alt="top enclose A B end enclose approximately equal to top enclose D E end enclose" loading="lazy"></li>
+<li style="text-align: left;"><span style="color: #2dc26b;"><strong>Side</strong></span> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5qXnJOfnFqQp5%2BSWJJZn5ebZKJfkFIIlMOycbfSAJYjlDWPow1UDBfDs15QojIxNTa6BwPn6DXPEYpA9ysh0AciKVE7kAAAA%3D" alt="top enclose B C end enclose approximately equal to top enclose E C end enclose" loading="lazy"></li>
+</ul>
+<p>Then:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUBZEuZGJKUw5Fv0ucF2u6Pr1QQ60AwCKnwcXpwAAAA%3D%3D" alt="triangle A B C approximately equal to triangle D E C" loading="lazy"></li>
+</ul>
+<p>The triangles are congruent by SSS because all three pairs of corresponding sides are equal.<br><br><br><br><br><br><br><br><br><br></p>
+<h4><span style="color: #843fa1;">Determining Congruence Using SSS from an Image</span></h4>
+<p>When given an image of two triangles, you can determine if they are congruent using SSS by looking at the <strong>hash marks</strong> on the sides of the triangles. Hash marks indicate which sides are congruent.</p>
+<p><strong>Steps</strong>:</p>
+<ol>
+<li><strong>Check the hash marks</strong>: Look for matching numbers of hash marks on the sides of each triangle.</li>
+<li><strong>Confirm three pairs of corresponding sides</strong>: If all three sides of one triangle are marked with the same number of hash marks as the corresponding sides of the other triangle, the triangles are congruent by SSS.</li>
+</ol>
+<p><span style="color: #e67e23;">Example</span></p>
+<p>Determine if there is enough information in the image to prove that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadG5CVCWa5w1keUBZYuaMBQnEiXEkenJWCXTEWqzzgejzhLKj1%2BiC%2F2AEAYcR%2FYdIAAAA%3D" alt="triangle F G H space a n d space triangle H I F" loading="lazy"> are congruent by SSS.</p>
+<p><img id="474024" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGUsingSSSEx1.png" alt="MAT10M03L05IMGUsingSSSEx1.png" width="420" height="277" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/474024" data-api-returntype="File" loading="lazy"></p>
+<p>Answer:</p>
+<ul>
+<li>We know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQyx3C0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eR5w8zyJMU8f5AE7AEmxt5rHAAAA" alt="stack F G with bar on top approximately equal to stack H I with bar on top" loading="lazy"> as given in the image.</li>
+<li>We also know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eZ5w89yIMU8f5AE7AHlCjqjHAAAA" alt="stack G H with bar on top approximately equal to stack I F with bar on top" loading="lazy"> as given in the image.</li>
+<li>Lastly, we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eR5w89yIMU8f5AE7ACaHnMvHAAAA" alt="stack F H with bar on top approximately equal to stack H F with bar on top" loading="lazy"> by the reflexive property.</li>
+<li>Therefore, it CAN be determined that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadG5CVCWa5w1keUBZEuZGJKUw5Fv0ecF2ecBbUTH2QA%2B0AkraOeacAAAA%3D" alt="triangle F G H approximately equal to triangle H I F" loading="lazy"> by SSS.</li>
+</ul>
+<p><strong>Reflexive Property</strong>: A property that states any geometric figure is congruent to itself. In the context of triangles, the reflexive property is often used to show that a side shared by two triangles is congruent to itself, which can be helpful when proving triangles are congruent. As seen in the example above.</p>
+<h4><br><span style="text-decoration: underline; color: #e67e23;">Writing a Proof Using SSS</span></h4>
+<p><strong><img id="474089" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGProvingSSS.png" alt="MAT10M03L05IMGProvingSSS.png" width="390" height="305" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/474089" data-api-returntype="File" loading="lazy"></strong></p>
+<p><strong>Given:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQywfC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ed6kmacP8oAdAE9Pl7vHAAAA" alt="stack J L with bar on top approximately equal to stack K L with bar on top" loading="lazy"></p>
+<p><em>M</em> is a midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQyxvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QD2%2BeOndwAAAA%3D%3D" alt="stack J K with bar on top" loading="lazy"></p>
+<p><strong>Prove:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadF5CVCWb5wFm%2BUBZEuZGJKUw5Fv3euPXrgxxoBwAm2O96pwAAAA%3D%3D" alt="triangle J L M approximately equal to triangle K L M" loading="lazy"></p>
+<h4><br><br><br><br><br><br><span style="text-decoration: underline;">Proof</span></h4>
+<table style="border-collapse: collapse; width: 30.3641%; height: 203px;" border="1">
+<tbody>
+<tr style="height: 29px;">
+<td style="width: 47.9489%; height: 29px;"><strong>Statement</strong></td>
+<td style="width: 51.9825%; height: 29px;"><strong>Reason</strong></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 47.9489%; height: 29px;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQywfC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ed6kmacP8oAdAE9Pl7vHAAAA" alt="stack J L with bar on top approximately equal to stack K L with bar on top" loading="lazy"></td>
+<td style="width: 51.9825%; height: 29px;">1. Given</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 47.9489%; height: 29px;">2. <em>M</em> is a midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQyxvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QD2%2BeOndwAAAA%3D%3D" alt="stack J K with bar on top" loading="lazy"></td>
+<td style="width: 51.9825%; height: 29px;">2. Given</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 47.9489%; height: 29px;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZeNvpAEsTyhbLy7WyBrHywmDe6rD7IDjsAOVrPcmoAAAA%3D" alt="J M equals K M" loading="lazy"></td>
+<td style="width: 51.9825%; height: 29px;">3. Midpoint Theorem</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 47.9489%; height: 29px;">4. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQyxfC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ed6kmacP8oAdADe2rEvHAAAA" alt="stack J M with bar on top approximately equal to stack K M with bar on top" loading="lazy"></td>
+<td style="width: 51.9825%; height: 29px;">4. Definition of Congruence</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 47.9489%; height: 29px;">5. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdjoA0kQyxfC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqASF5umDPGAHAPWfa6THAAAA" alt="stack L M with bar on top approximately equal to stack L M with bar on top" loading="lazy"></td>
+<td style="width: 51.9825%; height: 29px;">5. Reflexive Property</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 47.9489%; height: 29px;">6. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadF5CVCWb5wFm%2BUBZEuZGJKUw5Fv3euPXrgxxoBwAm2O96pwAAAA%3D%3D" alt="triangle J L M approximately equal to triangle K L M" loading="lazy"></td>
+<td style="width: 51.9825%; height: 29px;">6. SSS Congruence Postulate</td>
+</tr>
+</tbody>
+</table>
+<h4><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT10M03L05VIDProvingTriwithSSS" src="https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1/MAT10M03L05VIDProvingTriwithSSS.mp4">Your browser cannot play this video.</video><br><br><span style="color: #843fa1;">Corresponding Parts of Congruent Triangles are Congruent - CPCTC</span></h4>
+<p><strong>CPCTC</strong> is a theorem that states once two triangles are proven to be congruent, then all of their corresponding parts (both sides and angles) are congruent as well. This means that if we have proven two triangles are congruent, we can conclude that all the corresponding angles and sides of these triangles are equal.</p>
+<p><span style="color: #e67e23;">Example</span></p>
+<p><span style="color: #34495e;"><img id="474089" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGProvingSSS.png" alt="MAT10M03L05IMGProvingSSS.png" width="373" height="292" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/474089" data-api-returntype="File" loading="lazy"></span></p>
+<p><strong>Given:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQywfC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ed6kmacP8oAdAE9Pl7vHAAAA" alt="stack J L with bar on top approximately equal to stack K L with bar on top" loading="lazy"></p>
+<p><em>M</em> is a midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQyxvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QD2%2BeOndwAAAA%3D%3D" alt="stack J K with bar on top" loading="lazy"></p>
+<p><strong>Prove:</strong></p>
+<p><strong><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadD5CVCWZ5wVm%2BUBZUuYkpTDle%2Fd7o%2BvVBDrQDANdmGqynAAAA" alt="angle L J M approximately equal to angle L K M" loading="lazy"></strong></p>
+<p><strong><br><br><br><br><br></strong>In the previous proof, we demonstrated that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadF5CVCWb5wFm%2BUBZEuZGJKUw5Fv3euPXrgxxoBwAm2O96pwAAAA%3D%3D" alt="triangle J L M approximately equal to triangle K L M" loading="lazy">&nbsp;using the Side-Side-Side (SSS) Congruence Postulate. Since these two triangles are congruent, we can now apply CPCTC to show that their corresponding angles are congruent.</p>
+<p>So, we will reuse our proof and add a 7th statement and reason. For this example though, we will show it as a flow proof. Notice that the steps and progression of the proof are the same, but with the extra statement and reason at the end of the proof.</p>
+<h4><img id="486018" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGSSSEx1FlowProof.png" alt="MAT10M03L05IMGSSSEx1FlowProof.png" width="595" height="508" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/486018" data-api-returntype="File" loading="lazy"><br><br><br><br><span style="color: #843fa1;">Triangle Congruence Using Side-Angle-Side (SAS)</span></h4>
+<p><strong>What Does Congruence Mean Using SAS?</strong></p>
+<p>The <strong>Side-Angle-Side (SAS) Congruence Postulate</strong> states that if two sides and the included angle of one triangle are congruent to two sides and the included angle of another triangle, then the two triangles are congruent. The "included angle" is the angle formed between the two congruent sides.</p>
+<p><span style="color: #e67e23;">Example</span></p>
+<p><img id="474448" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGSASEx.png" alt="MAT10M03L05IMGSASEx.png" width="614" height="493" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/474448" data-api-returntype="File" loading="lazy"></p>
+<p style="text-align: left;">If:</p>
+<ul>
+<li style="text-align: left;"><strong><span style="color: #2dc26b;">Side</span></strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5qXnJOfnFqQp5%2BSWJJZn5ebZKJfkFIIlMO0cbfSAJYjlDWPow1UDBfDs15QojIxNTa6BwPn6DXPAYpA9ysh0ACm08%2FbkAAAA%3D" alt="top enclose A C end enclose approximately equal to top enclose D C end enclose" loading="lazy"></li>
+<li style="text-align: left;"><span style="color: #2dc26b;"><strong>Angle</strong></span> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1lOUBZUuYkpTDkW%2FS5Y9LtCWPogB9oBAFjYi6qnAAAA" alt="angle A C B approximately equal to angle D C E" loading="lazy"></li>
+<li style="text-align: left;"><span style="color: #2dc26b;"><strong>Side</strong></span> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5qXnJOfnFqQp5%2BSWJJZn5ebZKJfkFIIlMOycbfSAJYjlDWPow1UDBfDs15QojIxNTa6BwPn6DXPEYpA9ysh0AciKVE7kAAAA%3D" alt="top enclose B C end enclose approximately equal to top enclose E C end enclose" loading="lazy"></li>
+</ul>
+<p>Then:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUBZEuZGJKUw5Fv0ucF2u6Pr1QQ60AwCKnwcXpwAAAA%3D%3D" alt="triangle A B C approximately equal to triangle D E C" loading="lazy"></li>
+</ul>
+<p>The triangles are congruent by SAS because two pairs of corresponding sides are congruent and the included angle (angle between the two sides) is congruent to the corresponding angle.</p>
+<p>&nbsp;</p>
+<h4><br><br><br><br><br><br><br><br><br><span style="color: #843fa1;"><br>Determining Congruence Using SAS from an Image</span></h4>
+<p>To determine if two triangles are congruent using SAS, look at the <strong>hash marks</strong> on the sides and the <strong>arc marks</strong> on the angles in the image.</p>
+<p><strong>Steps</strong>:</p>
+<ol>
+<li><strong>Check the hash marks</strong>: Look for matching numbers of hash marks on two sides of each triangle.</li>
+<li><strong>Check the arc marks</strong>: Look for matching arc marks indicating that the included angles are congruent.</li>
+<li><strong>Confirm the included angle</strong>: Make sure the congruent angle is between the two sides with hash marks.</li>
+</ol>
+<p><span style="color: #e67e23;">Example</span></p>
+<p>Determine if there is enough information in the image to prove that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadH5CVCWYFwFmBUBZYuaMBQnEiXEkenJWCXTEWq%2FxxW6UP8osdAEtho4%2FSAAAA" alt="triangle N P Q space a n d space triangle O P Q" loading="lazy"> are congruent by SAS.</p>
+<p><img id="474447" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGDetermineSASEx1.png" alt="MAT10M03L05IMGDetermineSASEx1.png" width="516" height="251" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/474447" data-api-returntype="File" loading="lazy"></p>
+<p>Answer:</p>
+<ul>
+<li>We know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdnoA0kQKwDC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ef6kmacP8oAdAB3E%2FXXHAAAA" alt="stack N P with bar on top approximately equal to stack O P with bar on top" loading="lazy">&nbsp;as given in the image.</li>
+<li>Lastly, we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eR5w89yIMU8f5AE7ACaHnMvHAAAA" alt="stack F H with bar on top approximately equal to stack H F with bar on top" loading="lazy"> by the reflexive property.</li>
+<li>We also know the included angles <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadH5CVCWYFwFmBUBZUuYkpTDkW%2Ff649euDHGgHAIJOw9WnAAAA" alt="angle N P Q approximately equal to angle O P Q" loading="lazy"> by Right Angle Theorem</li>
+<li>Therefore, it CAN be determined that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadH5CVCWYFwFmBUBZEuZGJKUw5Fv3%2BuPXrgxxoBwCZx3JJpwAAAA%3D%3D" alt="triangle N P Q approximately equal to triangle O P Q" loading="lazy"> by SAS.</li>
+</ul>
+<h4><span style="color: #e03e2d;">Right Angle Theorem</span></h4>
+<p>The <strong>Right Angle Theorem</strong> states that <strong>all right angles are congruent</strong>. A right angle is defined as an angle that measures exactly <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaWBjb6QMomN99OTbnCycAayM23AxJANXYAgJmUllIAAAA%3D" alt="90 degree" loading="lazy">. Since all right angles measure the same, they are congruent to each other.</p>
+<h4><span style="color: #e03e2d;">Formal Statement:</span></h4>
+<p>If two angles are right angles, then they are congruent.</p>
+<h4><br><br><span style="text-decoration: underline; color: #e67e23;"><strong>Writing a Proof Using SAS</strong></span></h4>
+<p><img id="474446" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGProveSAS.png" alt="MAT10M03L05IMGProveSAS.png" width="521" height="286" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/474446" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Given:</strong></p>
+<p><em><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKxjC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBFrZ6YdwAAAA%3D%3D" alt="stack R S with bar on top" loading="lazy"> </em>intersects <em><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwzC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCVkcm7dwAAAA%3D%3D" alt="stack U V with bar on top" loading="lazy"></em> at <em>T</em></p>
+<p><em>T</em> is a midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKxjC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBFrZ6YdwAAAA%3D%3D" alt="stack R S with bar on top" loading="lazy"> and <em><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwzC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCVkcm7dwAAAA%3D%3D" alt="stack U V with bar on top" loading="lazy"></em></p>
+<p>&nbsp;</p>
+<p><strong>Prove:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdEJCVCWaFwFmhUBZEuZGJKUw5Fv3BWPSHQVj6IAfaAQAX1PcRpwAAAA%3D%3D" alt="triangle R T U approximately equal to triangle S T V" loading="lazy"></p>
+<h4><span style="text-decoration: underline;"><br><br><br>Flow Proof</span></h4>
+<p><span style="color: #843fa1;"><img id="486062" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGEx2SASFlowProof.png" alt="MAT10M03L05IMGEx2SASFlowProof.png" width="656" height="424" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/486062" data-api-returntype="File" loading="lazy"></span></p>
+<h4><span style="color: #843fa1;"><br><br>Corresponding Parts of Congruent Triangles are Congruent - CPCTC</span></h4>
+<p><strong>CPCTC</strong> is a theorem that states once two triangles are proven to be congruent, then all of their corresponding parts (both sides and angles) are congruent as well. This means that if we have proven two triangles are congruent, we can conclude that all the corresponding angles and sides of these triangles are equal.</p>
+<p><strong><img id="474446" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L05IMGProveSAS.png" alt="MAT10M03L05IMGProveSAS.png" width="490" height="269" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/474446" data-api-returntype="File" loading="lazy"></strong></p>
+<p><strong>Given:</strong></p>
+<p><em><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKxjC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBFrZ6YdwAAAA%3D%3D" alt="stack R S with bar on top" loading="lazy"> </em>intersects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwzC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCVkcm7dwAAAA%3D%3D" alt="stack U V with bar on top" loading="lazy"> at <em>T</em></p>
+<p><em>T</em> is a midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKxjC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBFrZ6YdwAAAA%3D%3D" alt="stack R S with bar on top" loading="lazy"> and <em><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwzC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCVkcm7dwAAAA%3D%3D" alt="stack U V with bar on top" loading="lazy"></em></p>
+<p>&nbsp;</p>
+<p><strong>Prove:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwjC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eWFw84KJMU8f5AE7APuFg3jHAAAA" alt="stack U R with bar on top approximately equal to stack V S with bar on top" loading="lazy"></p>
+<p><br><br><br></p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT10M03L05VIDUsingCPCTC" src="https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1/MAT10M03L05VIDUsingCPCTC.mp4">Your browser cannot play this video.</video></p>
+<p>In the previous proof, we demonstrated that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdEJCVCWaFwFmhUBZEuZGJKUw5Fv3BWPSHQVj6IAfaAQAX1PcRpwAAAA%3D%3D" alt="triangle R T U approximately equal to triangle S T V" loading="lazy"> using the Side-Anlgle-Side (SAS) Congruence Postulate. Since these two triangles are congruent, we can now apply CPCTC to show that their corresponding sides are congruent.</p>
+<p>So, we will reuse our proof and add a 9th statement and reason.</p>
+<table style="border-collapse: collapse; width: 39.0886%; height: 203px;" border="1">
+<tbody>
+<tr style="height: 29px;">
+<td style="width: 53.5728%; height: 29px;"><strong>Statement</strong></td>
+<td style="width: 46.3586%; height: 29px;"><strong>Reason</strong></td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 53.5728%; height: 29px;">1. <em><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKxjC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBFrZ6YdwAAAA%3D%3D" alt="stack R S with bar on top" loading="lazy"> intersects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwzC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCVkcm7dwAAAA%3D%3D" alt="stack U V with bar on top" loading="lazy"> at T</em></td>
+<td style="width: 46.3586%; height: 29px;">1. Given</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 53.5728%; height: 29px;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdEJCVCWaFwFmhEJY%2ByAI7AB8EZgZnAAAA" alt="angle R T U" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdMJCVCWaFwFlhEJY%2ByAI7ACL4Xo1nAAAA" alt="angle S T V" loading="lazy"> are vertical angles</td>
+<td style="width: 46.3586%; height: 29px;">2. Definition of Vertical Angles</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 53.5728%; height: 29px;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdEJCVCWaFwFmhUBZUuYkpTDkW%2FcFY9IdBWPogB9oBAAxdRo2nAAAA" alt="angle R T U approximately equal to angle S T V" loading="lazy"></td>
+<td style="width: 46.3586%; height: 29px;">3. Vertical Angle Theorem</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 53.5728%; height: 29px;">4. <em>T</em> is a midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKxjC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBFrZ6YdwAAAA%3D%3D" alt="stack R S with bar on top" loading="lazy"> and <em><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwzC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCVkcm7dwAAAA%3D%3D" alt="stack U V with bar on top" loading="lazy"></em></td>
+<td style="width: 46.3586%; height: 29px;">4. Given</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 53.5728%; height: 29px;">5. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZBNvpAEsQKgbLy7WyBrHywWDC6rD7IDjsAKZH4OGoAAAA%3D" alt="R T equals S T" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXahNvpAEsQKgbLy7WyBrHywWBi6rD7IDjsA6M2tAGoAAAA%3D" alt="U T equals V T" loading="lazy"></td>
+<td style="width: 46.3586%; height: 29px;">5. Midpoint Theorem</td>
+</tr>
+<tr style="height: 29px;">
+<td style="width: 53.5728%; height: 29px;">6. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdnoA0kQKwTC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ecGkmacP8oAdAI1SJ33HAAAA" alt="stack R T with bar on top approximately equal to stack S T with bar on top" loading="lazy"></td>
+<td style="width: 46.3586%; height: 29px;">6. Definition of Congruent</td>
+</tr>
+<tr>
+<td style="width: 53.5728%;">7. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwTC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eWGkmacP8oAdANNum3LHAAAA" alt="stack U T with bar on top approximately equal to stack V T with bar on top" loading="lazy"></td>
+<td style="width: 46.3586%;">7. Definition of Congruent</td>
+</tr>
+<tr>
+<td style="width: 53.5728%;">8. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdEJCVCWaFwFmhUBZEuZGJKUw5Fv3BWPSHQVj6IAfaAQAX1PcRpwAAAA%3D%3D" alt="triangle R T U approximately equal to triangle S T V" loading="lazy"></td>
+<td style="width: 46.3586%;">8. SAS Congruence Theorem</td>
+</tr>
+<tr>
+<td style="width: 53.5728%;">9. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdroA0kQKwjC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eWFw84KJMU8f5AE7APuFg3jHAAAA" alt="stack U R with bar on top approximately equal to stack V S with bar on top" loading="lazy"></td>
+<td style="width: 46.3586%;">9. CPCTC</td>
+</tr>
+</tbody>
+</table>
+<p><br>**Note**</p>
+<p>In a proof when trying to prove two parts of a triangle congruent, the proof MUST begin with proving the triangles congruent first using either SSS or SAS. Once the triangles are proven congruent, then you can prove any corresponding parts congruent using the Congruent Parts of Congruent Triangles are Congruent (CPCTC) Theorem.</p>
+<h4><br><br>Conclusion</h4>
+<p>In this lesson, we explored how to prove triangles congruent using the <strong>Side-Side-Side (SSS)</strong> and <strong>Side-Angle-Side (SAS)</strong> congruence postulates. We also learned how to determine if two triangles are congruent by looking at images with hash marks and arc marks. Finally, we applied the <strong>Corresponding Parts of Congruent Triangles are Congruent (CPCTC)</strong> theorem to show that once two triangles are proven congruent, all of their corresponding sides and angles are congruent. By mastering these postulates and techniques, you can confidently work with congruent triangles and solve related geometric problems.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can the Side-Side-Side (SSS) Congruence Postulate be used to solve problems and prove triangles congruent?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. What is the Side-Angle-Side (SAS) Congruence Postulate, and how can it be applied to prove triangles are congruent?</span></p>
+<p>3. Why is it important to prove that corresponding parts of congruent triangles are congruent, and how is CPCTC used in geometric proofs?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.05 &middot; Proving Side-Side-Side and Side-Angle-Side Congruency</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

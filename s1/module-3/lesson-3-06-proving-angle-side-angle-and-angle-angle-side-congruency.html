@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 3.06 Proving Angle-Side-Angle and Angle-Angle-Side Congruency</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 3</div>
+        <div style="font-size: 13px; color: #666;">Triangle Relationships and Congruency</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">3.06</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Triangle Relationships and Congruency</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">3.06</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Proving Angle-Side-Angle and Angle-Angle-Side Congruency</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Adjacent Side</strong>: A side that forms part of a given angle in a triangle. In any angle, the two sides that create the angle are called adjacent sides.</p>
+<p><strong>Angle-Angle-Side (AAS)</strong>: A triangle congruence postulate that states if two angles and a non-included side of one triangle are congruent to two angles and the corresponding non-included side of another triangle, then the triangles are congruent.</p>
+<p><strong>Angle-Side-Angle (ASA)</strong>: A triangle congruence postulate that states if two angles and the included side of one triangle are congruent to two angles and the included side of another triangle, then the triangles are congruent.</p>
+<p><strong>Congruent</strong>: Having the same size and shape. Two figures are congruent if one can be exactly mapped onto the other through rigid motions (such as translations, rotations, or reflections).</p>
+<p><strong>Congruent Triangles</strong>: Triangles that are identical in size and shape, with all three corresponding sides and all three corresponding angles congruent.</p>
+<p><strong>Corresponding Angles</strong>: Angles that are in the same relative position in two congruent or similar figures.</p>
+<p><strong>Corresponding Parts</strong>: The sides or angles of one triangle that match with the sides or angles of another congruent triangle.</p>
+<p><strong>Corresponding Parts of Congruent Triangles are Congruent (CPCTC)</strong>: A theorem that states if two triangles are proven congruent, then all of their corresponding sides and angles are congruent.</p>
+<p><strong>Corresponding Sides</strong>: Sides that are in the same relative position in two congruent or similar figures.</p>
+<p><strong>Included Side</strong>: The side located between two given angles in a triangle.</p>
+<p><strong>Reflexive Property</strong>: A property that states any geometric figure is congruent to itself. For example, a line segment or angle is always congruent to itself.</p>
+<p><strong>Triangle</strong>: A polygon with three edges (sides) and three vertices (corners).</p>
+<p><strong>Vertical Angles</strong>: Angles that are opposite each other when two lines intersect. Vertical angles are always congruent.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore two important triangle congruence postulates: <strong>Angle-Side-Angle (ASA)</strong> and <strong>Angle-Angle-Side (AAS)</strong>. These postulates provide methods for proving that two triangles are congruent. We will learn how to determine if two triangles can be proven congruent by looking at images marked with hash marks (for sides) and arc marks (for angles). Additionally, we will discuss how to use the <strong>Corresponding Parts of Congruent Triangles are Congruent (CPCTC)</strong> theorem to show that corresponding angles and sides are congruent after proving triangles congruent using ASA or AAS.</p>
+<h4><br><span style="color: #b96ad9;">Triangle Congruence Using Angle-Side-Angle (ASA)</span></h4>
+<p><strong>What Does Congruence Mean Using ASA?</strong></p>
+<p>The <strong>Angle-Side-Angle (ASA) Congruence Postulate</strong> states that if two angles and the <strong>included side</strong> of one triangle are congruent to two angles and the included side of another triangle, then the two triangles are congruent. The <strong>included side</strong> is the side that is located between the two angles.</p>
+<p><span style="color: #e67e23;">Example</span></p>
+<p><img id="477154" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L06IMGASAEx.png" alt="MAT10M03L06IMGASAEx.png" width="332" height="374" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/477154" data-api-returntype="File" loading="lazy"></p>
+<p>If:</p>
+<ul>
+<li><strong><span style="color: #2dc26b;">Angle</span></strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadK5CVCWa5wFluUBZUuYkpTDkW%2FU5wXY5wljOEpQ9yoB0AZ%2B0%2BGqcAAAA%3D" alt="angle E D F approximately equal to angle B A C" loading="lazy"></li>
+<li><strong><span style="color: #2dc26b;">Side</span></strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eY5w85yIMU8f5AE7AO%2FaxbbHAAAA" alt="stack D E with bar on top approximately equal to stack A B with bar on top" loading="lazy"> (Side included between the two angles)</li>
+<li><span style="color: #2dc26b;"><strong>Angle</strong></span> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVCWa5wlluUBZUuYkpTDkW%2FY5wXU5wljOEpQ9yoB0AKvyE76cAAAA%3D" alt="angle D E F approximately equal to angle A B C" loading="lazy"></li>
+</ul>
+<p>&nbsp;</p>
+<p>Then:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUBZEuZGJKUw5Fv0ucF2ucJYbhKUPcqAdAJksKAqnAAAA" alt="triangle A B C approximately equal to triangle D E F" loading="lazy"></li>
+</ul>
+<p>The triangles are congruent by ASA because two pairs of corresponding angles and the side included (between the two angles) is congruent to the corresponding side.<br><br><br><br><br><br></p>
+<h4><br><span style="color: #b96ad9;">Determining Congruence Using ASA from an Image</span></h4>
+<p>When given an image of two triangles, you can determine if they are congruent using ASA by looking at the <strong>arc marks</strong> for angles and <strong>hash marks</strong> for sides. Here's how to do it:</p>
+<p><strong>Steps</strong>:</p>
+<ol>
+<li><strong>Check the arc marks</strong>: Look for matching arc marks that indicate congruent angles.</li>
+<li><strong>Check the hash marks</strong>: Look for a side with matching hash marks that are located <strong>between</strong> the two angles with arc marks.</li>
+<li><strong>Confirm congruence</strong>: If two angles and the included side are congruent, the triangles are congruent by ASA.</li>
+</ol>
+<p><span style="color: #e67e23;">Example</span></p>
+<p><span>Determine if there is enough information in the image to prove that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadD5CVCWb5w1l%2BUBZYuaMBQnEiXEkenJWCXTEWq%2FzgenzhLKj1%2BiC%2F2AEAo6yWKNIAAAA%3D" alt="triangle L O N space a n d space triangle N M L" loading="lazy"></span><span>&nbsp;are congruent by ASA.</span></p>
+<p><span><img id="477156" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L06IMGDetermineASAEx1.png" alt="MAT10M03L06IMGDetermineASAEx1.png" width="502" height="302" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/477156" data-api-returntype="File" loading="lazy"></span></p>
+<p>Answer:</p>
+<ul>
+<li>We know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadH5CVCWb5wFn%2BUBZUuYkpTDkW%2FQhdCJN8ISx9kAPtAH1aHd6nAAAA" alt="angle N L O approximately equal to angle L N M" loading="lazy">&nbsp;as given in the image.</li>
+<li>We also know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadD5CVCWb5wVn%2BUBZUuYkpTDkW%2FQhdCJN8ISx9kAPtAPmcjjWnAAAA" alt="angle L N O approximately equal to angle N L M" loading="lazy">&nbsp;as given in the image.</li>
+<li>Lastly, we know that included side <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdjoA0kQyw%2FC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eX5w83yIMU8f5AE7AEgfwBzHAAAA" alt="stack L N with bar on top approximately equal to stack N L with bar on top" loading="lazy">&nbsp;by the reflexive property.</li>
+<li>Therefore, it CAN be determined that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadD5CVCWb5w1l%2BUBZEuZGJKUw5Fv1%2BcF2%2BcBbUTH2QA%2B0A3UXIg6cAAAA%3D" alt="triangle L O N approximately equal to triangle N M L" loading="lazy"> by ASA.</li>
+</ul>
+<p><strong>Reflexive Property</strong>: A property that states any geometric figure is congruent to itself. In the context of triangles, the reflexive property is often used to show that a side shared by two triangles is congruent to itself, which can be helpful when proving triangles are congruent. As seen in the example above.</p>
+<h4><span style="text-decoration: underline;"><strong><span style="color: #e67e23; text-decoration: underline;"><br>Writing a Proof Using ASA</span></strong></span></h4>
+<p><img id="477152" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L06IMGProvingASA.png" alt="MAT10M03L06IMGProvingASA.png" width="358" height="288" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/477152" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Given:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQywvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBMvyiedwAAAA%3D%3D" alt="stack K J with bar on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5w1keEJY%2ByAI7AAGsBmxnAAAA" alt="angle I K H" loading="lazy"></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQywvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBMvyiedwAAAA%3D%3D" alt="stack K J with bar on top" loading="lazy"> is an altitude</p>
+<p><br><strong>Prove:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadJ5CVCWZ5wVneUBZEuZGJKUw5Fv0euPXrgxxoBwCCZhVBpwAAAA%3D%3D" alt="triangle I J K approximately equal to triangle H J K" loading="lazy"></p>
+<h4><br><br><br><br><br><span style="text-decoration: underline;">Proof</span></h4>
+<table style="border-collapse: collapse; width: 38.539%;" border="1">
+<tbody>
+<tr>
+<td style="width: 51.0881%;"><strong>Statements</strong></td>
+<td style="width: 48.8433%;"><strong>Reasons</strong></td>
+</tr>
+<tr>
+<td style="width: 51.0881%;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQywvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBMvyiedwAAAA%3D%3D" alt="stack K J with bar on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5w1keEJY%2ByAI7AAGsBmxnAAAA" alt="angle I K H" loading="lazy"></td>
+<td style="width: 48.8433%;">1. Given</td>
+</tr>
+<tr>
+<td style="width: 51.0881%;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5byhEpl2nnDWV5w5bZwdXiM8MBthD7ItXYAVA8sSLQAAAA%3D" alt="m angle I K J equals m angle H K J" loading="lazy"></td>
+<td style="width: 48.8433%;">2. Definition of an angle bisector</td>
+</tr>
+<tr>
+<td style="width: 51.0881%;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5w1leUBZUuYkpTDkW%2FR649euDHGgHAKa%2FU%2FenAAAA" alt="angle I K J approximately equal to angle H K J" loading="lazy">&nbsp;<strong>(angle)</strong></td>
+<td style="width: 48.8433%;">3. Definition of Congruence</td>
+</tr>
+<tr>
+<td style="width: 51.0881%;">4. &nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQywvC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqASF5umDPGAHAIInVuvHAAAA" alt="stack K J with bar on top approximately equal to stack K J with bar on top" loading="lazy">&nbsp;<strong>(side)</strong></td>
+<td style="width: 48.8433%;">4. Reflexive Property</td>
+</tr>
+<tr>
+<td style="width: 51.0881%;">5.&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5wVneUBZYuSOS4kS4kjw4KwW7YixWeeC2Sh%2FkFzsANKRNz9IAAAA%3D" alt="angle I J K space a n d space angle H J K" loading="lazy"> are right angles</td>
+<td style="width: 48.8433%;">5. Definition of Perpendicular</td>
+</tr>
+<tr>
+<td style="width: 51.0881%;">6.&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5wVneUBZUuYkpTDkW%2FR649euDHGgHAJnvpN2nAAAA" alt="angle I J K approximately equal to angle H J K" loading="lazy">&nbsp;<strong>(angle)</strong></td>
+<td style="width: 48.8433%;">6. Right Angles Theorem</td>
+</tr>
+<tr>
+<td style="width: 51.0881%;">7. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadJ5CVCWZ5wVneUBZEuZGJKUw5Fv0euPXrgxxoBwCCZhVBpwAAAA%3D%3D" alt="triangle I J K approximately equal to triangle H J K" loading="lazy"></td>
+<td style="width: 48.8433%;">7. ASA Congruence Postulate</td>
+</tr>
+</tbody>
+</table>
+<h4><span style="color: #843fa1;"><br>Corresponding Parts of Congruent Triangles are Congruent - CPCTC</span></h4>
+<p><strong>CPCTC</strong> is a theorem that states once two triangles are proven to be congruent, then all of their corresponding parts (both sides and angles) are congruent as well. This means that if we have proven two triangles are congruent, we can conclude that all the corresponding angles and sides of these triangles are equal.</p>
+<p><strong><span style="color: #e67e23;">Example</span></strong></p>
+<p><img id="477152" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L06IMGProvingASA.png" alt="MAT10M03L06IMGProvingASA.png" width="358" height="288" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/477152" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Given:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQywvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBMvyiedwAAAA%3D%3D" alt="stack K J with bar on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5w1keEJY%2ByAI7AAGsBmxnAAAA" alt="angle I K H" loading="lazy"></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQywvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBMvyiedwAAAA%3D%3D" alt="stack K J with bar on top" loading="lazy"> is an altitude</p>
+<p><br><strong>Prove:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQyxPC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqARu8zyIMU8f5AE7ALDceGfHAAAA" alt="stack K I with bar on top approximately equal to stack K H with bar on top" loading="lazy"></p>
+<p><br><br><br><br></p>
+<p>In the previous proof, we demonstrated that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadJ5CVCWZ5wVneUBZEuZGJKUw5Fv0euPXrgxxoBwCCZhVBpwAAAA%3D%3D" alt="triangle I J K approximately equal to triangle H J K" loading="lazy"> using the Angle-Side-Angle (ASA) Congruence Postulate. Since these two triangles are congruent, we can now apply CPCTC to show that their corresponding sides are congruent.</p>
+<p>So, we will reuse our proof and add an 8th statement and reason.</p>
+<p>Here is a video on developing the proof. Then the actual two-column proof shown below.</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT10M03L06VIDProofEx1" src="https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1/MAT10M03L06VIDProofEx1.mp4">Your browser cannot play this video.</video></p>
+<table style="border-collapse: collapse; width: 35.5164%;" border="1">
+<tbody>
+<tr>
+<td style="width: 51.746%;"><strong>Statements</strong></td>
+<td style="width: 48.1854%;"><strong>Reasons</strong></td>
+</tr>
+<tr>
+<td style="width: 51.746%;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQywvC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBMvyiedwAAAA%3D%3D" alt="stack K J with bar on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5w1keEJY%2ByAI7AAGsBmxnAAAA" alt="angle I K H" loading="lazy"></td>
+<td style="width: 48.1854%;">1. Given</td>
+</tr>
+<tr>
+<td style="width: 51.746%;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5byhEpl2nnDWV5w5bZwdXiM8MBthD7ItXYAVA8sSLQAAAA%3D" alt="m angle I K J equals m angle H K J" loading="lazy"></td>
+<td style="width: 48.1854%;">2. Definition of an angle bisector</td>
+</tr>
+<tr>
+<td style="width: 51.746%;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5w1leUBZUuYkpTDkW%2FR649euDHGgHAKa%2FU%2FenAAAA" alt="angle I K J approximately equal to angle H K J" loading="lazy">&nbsp;<strong>(angle)</strong></td>
+<td style="width: 48.1854%;">3. Definition of Congruence</td>
+</tr>
+<tr>
+<td style="width: 51.746%;">4. &nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQywvC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqASF5umDPGAHAIInVuvHAAAA" alt="stack K J with bar on top approximately equal to stack K J with bar on top" loading="lazy">&nbsp;<strong>(side)</strong></td>
+<td style="width: 48.1854%;">4. Reflexive Property</td>
+</tr>
+<tr>
+<td style="width: 51.746%;">5.&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5wVneUBZYuSOS4kS4kjw4KwW7YixWeeC2Sh%2FkFzsANKRNz9IAAAA%3D" alt="angle I J K space a n d space angle H J K" loading="lazy"> are right angles</td>
+<td style="width: 48.1854%;">5. Definition of Perpendicular</td>
+</tr>
+<tr>
+<td style="width: 51.746%;">6.&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadJ5CVCWZ5wVneUBZUuYkpTDkW%2FR649euDHGgHAJnvpN2nAAAA" alt="angle I J K approximately equal to angle H J K" loading="lazy">&nbsp;<strong>(angle)</strong></td>
+<td style="width: 48.1854%;">6. Right Angles Theorem</td>
+</tr>
+<tr>
+<td style="width: 51.746%;">7. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadJ5CVCWZ5wVneUBZEuZGJKUw5Fv0euPXrgxxoBwCCZhVBpwAAAA%3D%3D" alt="triangle I J K approximately equal to triangle H J K" loading="lazy"></td>
+<td style="width: 48.1854%;">7. ASA Congruence Postulate</td>
+</tr>
+<tr>
+<td style="width: 51.746%;">8. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedvoA0kQyxPC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqARu8zyIMU8f5AE7ALDceGfHAAAA" alt="stack K I with bar on top approximately equal to stack K H with bar on top" loading="lazy"></td>
+<td style="width: 48.1854%;">8. CPCTC</td>
+</tr>
+</tbody>
+</table>
+<h4><br><br><br><span style="color: #b96ad9;">Congruence Using Angle-Angle-Side (AAS)</span></h4>
+<p><strong>What Does Congruence Mean Using AAS?</strong></p>
+<p>The <strong>Angle-Angle-Side (AAS) Congruence Postulate</strong> states that if two angles and a non-included side (an <strong>adjacent side</strong>) of one triangle are congruent to two angles and the corresponding side of another triangle, then the triangles are congruent. An <strong>adjacent side</strong> is a side of the triangle that is next to one of the congruent angles but <strong>not</strong> between the two angles.</p>
+<p>Example</p>
+<p><img id="477153" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L06IMGAASEx.png" alt="MAT10M03L06IMGAASEx.png" width="318" height="353" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/477153" data-api-returntype="File" loading="lazy"></p>
+<p>If:</p>
+<ul>
+<li><strong><span style="color: #2dc26b;">Angle</span></strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCWY5wlnOUBZUuYkpTDkW%2Fa5wXS5wlhuEpQ9yoB0AS3KwiKcAAAA%3D" alt="angle B A C approximately equal to angle E D F" loading="lazy"></li>
+<li><strong><span style="color: #2dc26b;">Angle</span></strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1lOUBZUuYkpTDkW%2FS5wXW5wliuEpQ9yoB0AH5OkMacAAAA%3D" alt="angle A C B approximately equal to angle D F E" loading="lazy"></li>
+<li><strong><span style="color: #2dc26b;">Side</span></strong> <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ea5w89yIMU8f5AE7AMvTRxnHAAAA" alt="stack B C with bar on top approximately equal to stack E F with bar on top" loading="lazy"></li>
+</ul>
+<p><br>Then:</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUBZEuZGJKUw5Fv0ucF2ucJYbhKUPcqAdAJksKAqnAAAA" alt="triangle A B C approximately equal to triangle D E F" loading="lazy"></li>
+</ul>
+<p>The triangles are congruent by AAS because two pairs of corresponding angles and a side adjacent to one of the angles is congruent to the corresponding side.</p>
+<p><br><br><br><br></p>
+<h4><br><span style="color: #b96ad9;">Determining Congruence Using AAS from an Image</span></h4>
+<p>To determine if two triangles are congruent using AAS, look at the <strong>arc marks</strong> for angles and the <strong>hash marks</strong> for sides.</p>
+<p><strong>Steps</strong>:</p>
+<ol>
+<li><strong>Check the arc marks</strong>: Look for two pairs of corresponding angles marked with arc marks.</li>
+<li><strong>Check the hash marks</strong>: Look for a side with matching hash marks that is <strong>next to</strong> one of the congruent angles (but not between the two angles).</li>
+<li><strong>Confirm congruence</strong>: If two angles and the adjacent side are congruent, the triangles are congruent by AAS.</li>
+</ol>
+<p>Example</p>
+<p>Determine if there is enough information in the image to prove that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdAJCVCWYFwllBUBZYuaMBQnEiXEkenJWCXTEWq4LhekLgrFAISx%2FkFzsAv2rKdNIAAAA%3D" alt="triangle P Q R space a n d space triangle S T U" loading="lazy"> are congruent by AAS.</p>
+<p><img id="477155" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L06IMGDetermineAASEx1.png" alt="MAT10M03L06IMGDetermineAASEx1.png" width="354" height="341" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/477155" data-api-returntype="File" loading="lazy"></p>
+<p>Answer:</p>
+<ul>
+<li>We know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdAJCVCWYFwVmBUBZUuYkpTDkW%2FcFwXaFwVgiEpQ9yoB0A4b2xdqcAAAA%3D" alt="angle P R Q approximately equal to angle S U T" loading="lazy">&nbsp;as given in the image.</li>
+<li>We also know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqZdEJCVCWYFwlkBUBZUuYkpTDkW%2FaFwXSFwVjCEpQ9yoB0AomRsIacAAAA%3D" alt="angle R Q P approximately equal to angle U T S" loading="lazy"> by the right angle theorem.</li>
+<li>Lastly, we know that the adjacent side <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdjoA0kQKxDC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ecFw80KIMU8f5AE7AP2DqEDHAAAA" alt="stack P Q with bar on top approximately equal to stack S T with bar on top" loading="lazy"> as given in the image.</li>
+<li>Therefore, it CAN be determined that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdAJCVCWYFwllBUBZEuZGJKUw5Fv3BcF0hcFYohKUPcqAdABmi0xinAAAA" alt="triangle P Q R approximately equal to triangle S T U" loading="lazy"> by AAS.</li>
+</ul>
+<p>The <strong>Right Angle Theorem</strong> states that <strong>all right angles are congruent</strong>. A right angle is defined as an angle that measures exactly <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaWBjb6QMomN99OTbnCycAayM23AxJANXYAgJmUllIAAAA%3D" alt="90 degree" loading="lazy">. Since all right angles measure the same, they are congruent to each other.</p>
+<h4><br>Writing a Proof Using AAS</h4>
+<p><img id="477157" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L06IMGProvingAAS.png" alt="MAT10M03L06IMGProvingAAS.png" width="347" height="521" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/477157" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Given:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCWY5wlnOUBZUuYkpTDle%2Fe7o%2BvVBDrQDALwKp2OnAAAA" alt="angle B A C approximately equal to angle B G C" loading="lazy"></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBnysiydwAAAA%3D%3D" alt="stack B C with bar on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1nuEJY%2ByAI7AMu7KidnAAAA" alt="angle A C G" loading="lazy"></p>
+<p><br><strong>Prove:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUBZEuZGJKUw5Fv3uuPXrgxxoBwAxtqk6pwAAAA%3D%3D" alt="triangle A B C approximately equal to triangle G B C" loading="lazy"></p>
+<p><br><br><br><br><br><br><br><br><br><br><br><br><br><br>Here is a video on how to develop the proof. The final two-column proof is shown below.</p>
+<h4><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT10M03L06VIDProofExample2" src="https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1/MAT10M03L06VIDProofExample2.mp4">Your browser cannot play this video.</video><br><span style="text-decoration: underline;">Proof</span></h4>
+<table style="border-collapse: collapse; width: 34.8293%;" border="1">
+<tbody>
+<tr>
+<td style="width: 53.516%;"><strong>Statements</strong></td>
+<td style="width: 46.4154%;"><strong>Reasons</strong>&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 53.516%;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCWY5wlnOUBZUuYkpTDle%2Fe7o%2BvVBDrQDALwKp2OnAAAA" alt="angle B A C approximately equal to angle B G C" loading="lazy"> <strong>(angle)</strong></td>
+<td style="width: 46.4154%;">1. Given</td>
+</tr>
+<tr>
+<td style="width: 53.516%;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBnysiydwAAAA%3D%3D" alt="stack B C with bar on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1nuEJY%2ByAI7AMu7KidnAAAA" alt="angle A C G" loading="lazy"></td>
+<td style="width: 46.4154%;">2. Given</td>
+</tr>
+<tr>
+<td style="width: 53.516%;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1lOUBZUuYkpTDkW%2Fe649euDHGgHABVv74ynAAAA" alt="angle A C B approximately equal to angle G C B" loading="lazy">&nbsp;<strong>(angle)</strong></td>
+<td style="width: 46.4154%;">3. Definition of Angle Bisector</td>
+</tr>
+<tr>
+<td style="width: 53.516%;">4. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqASF5umDPGAHABvvEDrHAAAA" alt="stack B C with bar on top approximately equal to stack B C with bar on top" loading="lazy">&nbsp;<strong>(side)</strong></td>
+<td style="width: 46.4154%;">4. Reflexive Property</td>
+</tr>
+<tr>
+<td style="width: 53.516%;">5. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUBZEuZGJKUw5Fv3uuPXrgxxoBwAxtqk6pwAAAA%3D%3D" alt="triangle A B C approximately equal to triangle G B C" loading="lazy"></td>
+<td style="width: 46.4154%;">5. AAS Congruence Postulate</td>
+</tr>
+</tbody>
+</table>
+<h4><span style="color: #843fa1;"><br>Corresponding Parts of Congruent Triangles are Congruent - CPCTC</span></h4>
+<p><strong>CPCTC</strong> is a theorem that states once two triangles are proven to be congruent, then all of their corresponding parts (both sides and angles) are congruent as well. This means that if we have proven two triangles are congruent, we can conclude that all the corresponding angles and sides of these triangles are equal.</p>
+<p><img id="477157" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M03L06IMGProvingAAS.png" alt="MAT10M03L06IMGProvingAAS.png" width="347" height="521" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/477157" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Given:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCWY5wlnOUBZUuYkpTDle%2Fe7o%2BvVBDrQDALwKp2OnAAAA" alt="angle B A C approximately equal to angle B G C" loading="lazy"></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBnysiydwAAAA%3D%3D" alt="stack B C with bar on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1nuEJY%2ByAI7AMu7KidnAAAA" alt="angle A C G" loading="lazy"></p>
+<p><br><strong>Prove:</strong></p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ee6kmacP8oAdAEX%2BvrLHAAAA" alt="stack A B with bar on top approximately equal to stack G B with bar on top" loading="lazy"></p>
+<h4><br><br><br><br><br><br><br><br><br><br><br><br></h4>
+<p>In the previous proof, we demonstrated that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUBZEuZGJKUw5Fv3uuPXrgxxoBwAxtqk6pwAAAA%3D%3D" alt="triangle A B C approximately equal to triangle G B C" loading="lazy"> using the Angle-Anlgle-Side (AAS) Congruence Postulate. Since these two triangles are congruent, we can now apply CPCTC to show that their corresponding sides are congruent.</p>
+<p>So, we will reuse our proof and add a 6th statement and reason.</p>
+<table style="border-collapse: collapse; width: 34.7607%;" border="1">
+<tbody>
+<tr>
+<td style="width: 53.9183%;"><strong>Statements</strong></td>
+<td style="width: 46.0131%;"><strong>Reasons</strong>&nbsp;</td>
+</tr>
+<tr>
+<td style="width: 53.9183%;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVCWY5wlnOUBZUuYkpTDle%2Fe7o%2BvVBDrQDALwKp2OnAAAA" alt="angle B A C approximately equal to angle B G C" loading="lazy"> <strong>(angle)</strong></td>
+<td style="width: 46.0131%;">1. Given</td>
+</tr>
+<tr>
+<td style="width: 53.9183%;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBnysiydwAAAA%3D%3D" alt="stack B C with bar on top" loading="lazy"> is an angle bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1nuEJY%2ByAI7AMu7KidnAAAA" alt="angle A C G" loading="lazy"></td>
+<td style="width: 46.0131%;">2. Given</td>
+</tr>
+<tr>
+<td style="width: 53.9183%;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVCWY5w1lOUBZUuYkpTDkW%2Fe649euDHGgHABVv74ynAAAA" alt="angle A C B approximately equal to angle G C B" loading="lazy">&nbsp;<strong>(angle)</strong></td>
+<td style="width: 46.0131%;">3. Definition of Angle Bisector</td>
+</tr>
+<tr>
+<td style="width: 53.9183%;">4. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQyxnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqASF5umDPGAHABvvEDrHAAAA" alt="stack B C with bar on top approximately equal to stack B C with bar on top" loading="lazy">&nbsp;<strong>(side)</strong></td>
+<td style="width: 46.0131%;">4. Reflexive Property</td>
+</tr>
+<tr>
+<td style="width: 53.9183%;">5. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUBZEuZGJKUw5Fv3uuPXrgxxoBwAxtqk6pwAAAA%3D%3D" alt="triangle A B C approximately equal to triangle G B C" loading="lazy"></td>
+<td style="width: 46.0131%;">5. AAS Congruence Postulate</td>
+</tr>
+<tr>
+<td style="width: 53.9183%;">6. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ee6kmacP8oAdAEX%2BvrLHAAAA" alt="stack A B with bar on top approximately equal to stack G B with bar on top" loading="lazy"></td>
+<td style="width: 46.0131%;">6. CPCTC</td>
+</tr>
+</tbody>
+</table>
+<p>**Note**</p>
+<p>In a proof when trying to prove two parts of a triangle congruent, the proof MUST begin with proving the triangles congruent first using either SSS or SAS. Once the triangles are proven congruent, then you can prove any corresponding parts congruent using the Congruent Parts of Congruent Triangles are Congruent (CPCTC) Theorem.</p>
+<h4><br>Conclusion</h4>
+<p>In this lesson, we learned how to prove that two triangles are congruent using the <strong>Angle-Side-Angle (ASA)</strong> and <strong>Angle-Angle-Side (AAS)</strong> congruence postulates. We also learned how to determine congruence by looking at images with hash marks and arc marks. After proving triangle congruence, we applied <strong>CPCTC</strong> to prove that the corresponding parts of congruent triangles are congruent. Mastering these postulates will help you confidently prove triangle congruence and solve related geometric problems.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. How can triangles be classified based on their sides and angles?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. What are the relationships between the interior and exterior angles of a triangle?</span></p>
+<p>3. How can the Triangle Sum Theorem and the Exterior Angle Theorem be used to solve problems and prove geometric properties?</p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">3.06 &middot; Proving Angle-Side-Angle and Angle-Angle-Side Congruency</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

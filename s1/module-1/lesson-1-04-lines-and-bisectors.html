@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.04 Lines and Bisectors</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Introduction to Geometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.04</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Introduction to Geometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.04</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Lines and Bisectors</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Accuracy: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The degree to which a measurement or calculation is close to the true value or standard. In geometry, accuracy refers to how precisely shapes, distances, and angles are measured or drawn.</span></p>
+<p><strong>Between: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">When a point is between two other points on the same line, it means it lies on the line segment connecting the two points. For example, Point B is between Points A and C if A, B, and C are collinear and AB + BC = AC.</span></p>
+<p><strong>Bisector: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A line, ray, or segment that divides another line segment or angle into two equal parts. For example, the perpendicular bisector of a segment cuts it into two equal lengths at a right angle.</span></p>
+<p><strong>Collinear: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Points that lie on the same straight line. For instance, Points A, B, and C are collinear if a single line can pass through all of them.</span></p>
+<p><strong>Compass: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A drawing tool used to create circles or arcs. It consists of two arms: one with a pointed end to anchor at a center point and the other with a pencil to draw the circle.</span></p>
+<p><strong>Congruence: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">When two geometric figures are the same size and shape. Congruent figures have corresponding sides and angles that are equal.</span></p>
+<p><strong>Construction: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The process of drawing geometric shapes, angles, or lines accurately using tools such as a compass and straightedge, rather than measurements.</span></p>
+<p><strong>Distance: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The length of the shortest path between two points. In geometry, distance can be measured between points, along a line segment, or around the perimeter of a shape.</span></p>
+<p><strong>Endpoints: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The points at either end of a line segment. For example, in Segment AB, Points A and B are the endpoints.</span></p>
+<p><strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">Equidistant:</span></strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> B<span>eing at the same distance from two or more points. In geometry, a point is said to be equidistant from two or more points if it is located at the same distance from each of those points.</span>&nbsp;</span></p>
+<p><strong>Intersect: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">When two or more geometric figures share one or more points. For example, two lines intersect if they share exactly one point.</span></p>
+<p><strong>Intersection: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The set of points that two or more geometric figures have in common. For example, the intersection of two lines might be a single point.</span></p>
+<p><strong>Line: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A straight path that extends infinitely in both directions with no thickness. It is often represented with two points (e.g., Line AB).</span></p>
+<p><strong>Line Segment: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A part of a line that is bounded by two distinct endpoints and contains every point on the line between its endpoints.</span></p>
+<p><strong>Measurement: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">The process of determining the size, length, or amount of something, typically using standard units. In geometry, measurement is used to determine lengths, angles, areas, and volumes.</span></p>
+<p><strong>Perpendicular (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRo6m1jb6QA6QAErZAQAv3g9sSQAAAA%3D%3D" alt="perpendicular" loading="lazy">) Bisector: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A line, ray, or segment that divides another line segment into two equal parts at a right angle (90 degrees).</span></p>
+<p><strong>Point: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A location in space with no size or dimension, represented by a dot and usually labeled with a capital letter (e.g., Point A).</span></p>
+<p><strong>Straightedge: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">A tool used for drawing straight lines. Unlike a ruler, a straightedge does not have measurement markings. It is used purely for making straight lines in geometric constructions.</span></p>
+<p><strong>Symmetry: </strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">When one shape becomes exactly like another shape when you move it in some way: turn, flip, or slide. A figure has symmetry if there is an isometry (distance-preserving transformation) that maps the figure onto itself. For example, a square has four lines of symmetry.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore the concepts of line segments and perpendicular bisectors, focusing on the relationships between segments and angles formed when a segment is bisected by a perpendicular line. Understanding these fundamental concepts is essential for solving various geometric problems. By the end of this lesson, you will be able to define and differentiate between lines, line segments, and bisectors, construct a perpendicular bisector using a compass and straightedge, explain the properties of line bisectors, and apply these concepts to solve geometric problems.</p>
+<p><br>Let's begin by reviewing some keywords and the main theorem for the lesson.</p>
+<h4><span style="color: #e67e23;"><strong>Lines, Line Segments, and Bisectors</strong></span></h4>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li><strong>Line:</strong> A straight path that extends infinitely in both directions with no thickness. It is represented by two points, line AB or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtALlcO9N5AAAA" alt="stack A B with left right arrow on top" loading="lazy">.
+<ul>
+<li><img id="339991" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L04IMGLine.png" alt="MAT10M01L04IMGLine.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/339991" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+<li><strong>Line Segment:</strong> A part of a line that has two endpoints and includes all points between them, segment CD or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQywXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCGvBrCdwAAAA%3D%3D" alt="stack C D with bar on top" loading="lazy">.
+<ul>
+<li><img id="339992" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L04IMGLineSegment.png" alt="MAT10M01L04IMGLineSegment.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/339992" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+<li><strong>Bisector:</strong> A line, segment, or ray that divides another line segment into two equal parts. A perpendicular bisector (symbol <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRo6m1jb6QA6QAErZAQAv3g9sSQAAAA%3D%3D" alt="perpendicular" loading="lazy">) is a specific type of bisector that intersects the segment at a right angle (90 degrees) and at its midpoint (point G). In the Image below, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyw3C0odK5dupKVc4ulkDBfJBolB9EGEDqDCEa2TkaIoigCSPapsz3DYXYmzTB3nPDgAgJ3Lp5QAAAA%3D%3D" alt="stack E F with bar on top space perpendicular space stack C D with bar on top" loading="lazy"> says that segment EF is perpendicular to segment CD.
+<ul>
+<li><img id="339990" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L04IMGLineSegmentBisector.png" alt="MAT10M01L04IMGLineSegmentBisector.png" width="273" height="224" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/339990" data-api-returntype="File" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #e67e23;"><strong>The Perpendicular Bisector Theorem</strong></span></h4>
+<p>Theorem: If a point is on the perpendicular bisector of a segment, then it is equidistant from the endpoints of the segment.<br>Formula: Using the image above, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQywXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCGvBrCdwAAAA%3D%3D" alt="stack C D with bar on top" loading="lazy"> bisected by <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyw3C0odK5dupKVc4ulkDBfJBohB9%2BiAL7QC39p%2BRdwAAAA%3D%3D" alt="stack E F with bar on top" loading="lazy">,a perpendicular bisector, at point G, therefore <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadK5CVCWa5w1kuEJY%2ByAI7AFo1dkFnAAAA" alt="angle E G D" loading="lazy"> is a right angle and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQyx3C0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS6kmacP8oAdAKDUdYzHAAAA" alt="stack C G with bar on top approximately equal to stack D G with bar on top" loading="lazy"> which means that CG=DG.</p>
+<p>It can also be determined that if you draw a segment joining points C and E and another segment joining points D and E, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eS6kmacP8oAdABEgc7fHAAAA" alt="stack C E with bar on top approximately equal to stack D E with bar on top" loading="lazy"> and CE=DE.</p>
+<p><br>Now, we will explore how to construct a perpendicular bisector to help understand why these relationships are formed. When doing a formal construction of a perpendicular bisector, there is one other segment relationship that can be determined. This applies to a formal construction or if it is given in an image. This extra relationship <strong>CANNOT</strong> be assumed just because a segment is called a perpendicular bisector.</p>
+<h4><span style="color: #e67e23;"><strong>Steps for Constructing a Perpendicular Bisector</strong></span></h4>
+<ol>
+<li>
+<p><strong>Draw Arcs from the Segment's Endpoints:</strong></p>
+<ul>
+<li>Place the compass point on one endpoint of the segment.</li>
+<li>Open the compass to a width that is more than halfway.</li>
+<li>Draw an arc that reaches well above and below the segment.</li>
+<li>Without changing the compass width, repeat the process from the other endpoint</li>
+<li>Be sure the two drawn arcs intersect.</li>
+</ul>
+</li>
+<li>
+<p><strong>Draw the Perpendicular Bisector:</strong></p>
+<ul>
+<li>Draw and label a point where the two arcs intersect above the given segment.</li>
+<li>Draw and label a point where the two arcs intersect below the given segment.</li>
+<li>Use a straightedge to draw a line through the points of intersection of the arcs. This line is the perpendicular bisector and will intersect the segment at its midpoint.</li>
+</ul>
+</li>
+<li>
+<p><strong>Label the Points:</strong></p>
+<ul>
+<li>Be sure that all relevant points are drawn and labeled, midpoint included, and mark the congruent segments and right angle as shown.</li>
+</ul>
+</li>
+</ol>
+<p>Video of Perpendicular Bisector Construction</p>
+<p><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT10M01L04VIDPerpendBisectConstruction" src="https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1/MAT10M01L04VIDPerpendBisectConstruction.mp4">Your browser cannot play this video.</video></p>
+<p>Image of the final result from the construction of a perpendicular bisector.</p>
+<p><img id="338429" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L04IMGPerpendBisectConstruction.jpg" alt="MAT10M01L04IMGPerpendBisectConstruction.jpg" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/338429" data-api-returntype="File" loading="lazy"></p>
+<h4><br><span style="color: #e67e23;"><strong>Properties of Line Bisectors</strong></span></h4>
+<ul>
+<li><strong>Equidistant Points:</strong> Any point on the perpendicular bisector is equidistant from the endpoints of the segment it bisects.
+<ul>
+<li>Example from the image above: If you draw a segment connecting points F and G as well as a segment connecting points E and G, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQyx3C0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ea6kmacP8oAdAIfFTpjHAAAA" alt="stack F G with bar on top approximately equal to stack E G with bar on top" loading="lazy"> meaning that point G is the same distance from point F as it is from point E; FG=EG. The same would be true if you drew segments from point H to the endpoints.</li>
+</ul>
+</li>
+<li><strong>Right Angle:</strong> The bisector intersects the segment at a right angle (90 degrees).
+<ul>
+<li>In the image above, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCWb5wlmuEJY%2ByAI7APZdKhxnAAAA" alt="angle G M E" loading="lazy"> is a right angle. The other angles around M would also be; <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVCWb5wlnuUFa%2BnQ5UHVijI1wbFnM8sJjjRsicTLtEuOI8OCsFro0cS10hLH1Q6NgBAIIYIVgkAQAA" alt="angle F M G comma space angle H M F comma space a n d space angle H M E" loading="lazy"></li>
+</ul>
+</li>
+<li><strong>Congruent Segments:</strong> The bisector divides the segment into two congruent segments.
+<ul>
+<li>Point M is a midpoint that divides <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQyxXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QB5PcLbdwAAAA%3D%3D" alt="stack F E with bar on top" loading="lazy"> into two congruent segments, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQyxfC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBigM6OdwAAAA%3D%3D" alt="stack F M with bar on top" loading="lazy">and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyxfC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QChUKcNdwAAAA%3D%3D" alt="stack E M with bar on top" loading="lazy">. Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQyxfC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6ea6kmacP8oAdAPLjU0%2FHAAAA" alt="stack F M with bar on top approximately equal to stack E M with bar on top" loading="lazy">.</li>
+<li>In a formal construction, it could also be stated that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQyxfC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eR6kmacP8oAdAGJvdUzHAAAA" alt="stack G M with bar on top approximately equal to stack H M with bar on top" loading="lazy">. This cannot be assumed in an image unless given. It can only be assumed that a point on the perpendicular bisector is equidistant from both endpoints of the segment it bisects.</li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 1</span></h4>
+<p>If line&nbsp;<em>m</em> is a perpendicular bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QD7XXMmdwAAAA%3D%3D" alt="stack D E with bar on top" loading="lazy"> and point C is on line&nbsp;<em>m</em>. What can be stated about point C? Which endpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QD7XXMmdwAAAA%3D%3D" alt="stack D E with bar on top" loading="lazy"> is point C closer to?</p>
+<p><img id="340046" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L04IMGBisectorExample.png" alt="MAT10M01L04IMGBisectorExample.png" width="416" height="353" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/340046" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>According to the properties of line bisectors; "Any point on the perpendicular bisector is equidistant from the endpoints of the segment it bisects."</li>
+<li>This means that point C is equidistance from point D as it is from point E.</li>
+<li>If we drew a segment from C to D and from C to E, then CD=CE. If CD = 5 units, then CE would also = 5 units.</li>
+<li>Remember, that point H is the midpoint of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QD7XXMmdwAAAA%3D%3D" alt="stack D E with bar on top" loading="lazy">. So, if HD=3 units, then EH=3 units.</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 2</span></h4>
+<p>Line&nbsp;<em>l</em> is a perpendicular bisector of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBf7LJ2dwAAAA%3D%3D" alt="stack A B with bar on top" loading="lazy">. Point D is on line <em>l.&nbsp;</em>A segment is drawn from point D to both endpoints to create <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAE3Ks%2FdwAAAA%3D%3D" alt="stack A D with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdnoA0kQywXC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QDHDMK8dwAAAA%3D%3D" alt="stack B D with bar on top" loading="lazy">. The lengths of those segments are given as algebraic expressions.</p>
+<p><img id="340047" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L04IMGBisectorExample2.png" alt="MAT10M01L04IMGBisectorExample2.png" width="352" height="484" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/340047" data-api-returntype="File" loading="lazy"></p>
+<p>Find the value x. Then find the exact measures of AD and BD.</p>
+<p>If AB=8.4 units, then what is AC and BC?</p>
+<ul>
+<li>First, we can begin by setting up an equation to find the value of x. Since D is on the perpendicular bisector, then point D is equidistant from A as it is from B. So, AD=BD.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRygbLy7WyBrHywmBMWWTXlCkcDa6gSMNfI0NIIRQAhn2dnCmTlgY2ogBuhC5c1gcoiLM2zM8aiQxsuawSR1Qd51g4A6hIf9%2FMAAAA%3D" alt="A D equals B D space rightwards arrow space 5 x minus 4 equals 3 x plus 2" loading="lazy"></li>
+<li>Now, that we have an equation, we can solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamNvpA0iY3064CyMoEsvLtdIGsfLCsCVQ2384WLmaMRYc2XNYIKltckJicqpCTmZeaVJSamG2rlJdaDuIp6aNZgc04NeUKRwNrqBKqcvHZi9fJCJ8RH1JEhgUl%2FtHG4gBSdZDhb4QfzYgxBLtWaAzog5KtHQBvGepfvQIAAA%3D%3D" alt="5 x minus 4 equals 3 x plus 2
+minus 3 x space space space space space space minus 3 x
+2 x minus 4 equals 2
+space space space space plus 4 space space plus 4
+2 x equals 6
+x equals 3" loading="lazy"></li>
+<li>Now that we know the value of x, we can substitute it into one of the expressions to find the exact measure.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRygbLy7WyBrHwgK8%2FOFMjKA8tWwGV14bImUNl8OzXlCkcDa6gEmGtkaGmEIoCQRxiblpqXnJoCFjKGCOkjxKhik6EpXCc20xA%2BNTSEOQAYOHYA2RVALksBAAA%3D" alt="A D equals 5 x minus 4 space rightwards arrow space 5 open parentheses 3 close parentheses minus 4 space rightwards arrow space 15 minus 4 equals 11" loading="lazy"></li>
+<li>We find that AD = 11. Since AD=BD, then BD also equals 11.</li>
+<li>Last, we can find the lengths of AC and BC. Since line&nbsp;<em>l</em> is a bisector, then point C is a midpoint.</li>
+<li>AB = 8.4. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRyhrLy7WyBrHwgK60oMRlIFeWXA8k8OwugcB5YgR5UQZ6dCURMH67ICCYA1YwwDa4YxQC4eqCb7ADqTwASwgAAAA%3D%3D" alt="A C equals fraction numerator 8.4 over denominator 2 end fraction equals 4.2" loading="lazy">.</li>
+<li>Since AC=4.2 units, then BC=4.2 units.</li>
+</ul>
+<h4><br>Conclusion</h4>
+<p>Understanding line segments and perpendicular bisectors is crucial in geometry and has practical applications in many fields. By mastering the construction of bisectors and recognizing their properties, you can solve geometric problems with greater accuracy and confidence. The skills learned in this lesson are foundational for more advanced geometric concepts and real-world problem-solving.</p>
+<p>Remember, the ability to construct and analyze bisectors not only helps in academic settings but also in practical scenarios, making these concepts valuable and widely applicable.</p>
+<h4><br><span style="color: #e67e23;"><strong>Real-World Applications of Bisectors</strong></span></h4>
+<ol>
+<li>Engineering and Construction:
+<ul>
+<li>In designing structures, perpendicular bisectors help ensure components are evenly spaced and aligned.</li>
+</ul>
+</li>
+<li>Navigation:
+<ul>
+<li>In navigation, bisectors can be used to find equidistant points from two locations, such as determining a midpoint for a meeting location.</li>
+</ul>
+</li>
+<li>Computer Graphics:
+<ul>
+<li>In computer graphics, bisectors are used for symmetrical designs and animations.</li>
+</ul>
+</li>
+</ol>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol>
+<li>Why is the construction of a bisector important in geometry?</li>
+<li>What are the properties of a line segment's bisector and how do they affect other geometric constructions and proofs?</li>
+<li>How do the concepts of symmetry and congruence relate to the construction of bisectors?</li>
+<li>In what real-world situations might the construction of a bisector be applicable or necessary?</li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.04 &middot; Lines and Bisectors</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

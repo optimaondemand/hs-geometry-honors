@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.05 Triangle Proportionality</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Similarity and Proportional Relationships</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.05</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Similarity and Proportional Relationships</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.05</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Triangle Proportionality</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Angle Bisector Theorem:</strong> A theorem stating that the angle bisector of a triangle divides the opposite side into segments that are proportional to the lengths of the other two sides.</p>
+<p><strong>Corresponding Sides:</strong> Sides that occupy the same relative positions in similar or congruent triangles. In similar triangles, corresponding sides are proportional.</p>
+<p><strong>Parallel Lines Proportionality Theorem (Triangle Proportionality Theorem):</strong> A theorem stating that if a line parallel to one side of a triangle intersects the other two sides, it divides those sides proportionally.</p>
+<p><strong>Proportionality Statement:</strong> A mathematical expression that shows two or more ratios are equal. In geometry, it refers to the proportional relationship between corresponding sides of similar triangles or between segments divided by an angle bisector or parallel lines.</p>
+<p><strong>Ratio:</strong> A comparison of two quantities by division, often expressed as a fraction or with a colon.</p>
+<p><strong>Similar Triangles:</strong> Triangles that have the same shape but not necessarily the same size. Their corresponding angles are congruent, and their corresponding sides are proportional.</p>
+<p><strong>Triangle Proportionality Theorem (also known as Parallel Lines Proportionality Theorem):</strong> A theorem that states that if a line parallel to one side of a triangle intersects the other two sides, it divides those sides proportionally.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore how to use proportional relationships in triangles to solve for missing lengths. Building on our previous lessons on similar triangles, parallel lines in triangles, and midsegments, we will dive into the <strong>Triangle Proportionality Theorem</strong>, which establishes proportional relationships when parallel lines intersect a triangle. We will also learn how to apply proportional relationships in similar triangles to find unknown side lengths and explore the <strong>Angle Bisector Theorem</strong> to determine missing side lengths when a ray bisects an angle in a triangle. By the end of this lesson, you’ll have a solid understanding of how proportional relationships can be used to solve problems involving triangles.</p>
+<h4><br><strong><span style="color: #843fa1;">Parallel Lines and Proportional Relationships in Triangles</span></strong></h4>
+<p>When a line parallel to one side of a triangle intersects the other two sides, it divides them proportionally. This concept is formalized in the <strong>Triangle Proportionality Theorem</strong>. According to this theorem, if a line parallel to one side of a triangle intersects the other two sides, it creates segments that are proportional to each other.</p>
+<p><img id="514918" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L05IMGTriProp.png" alt="MAT10M04L05IMGTriProp.png" width="366" height="334" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/514918" data-api-returntype="File" loading="lazy"></p>
+<p><strong><span style="color: #843fa1;">Triangle Proportionality Theorem</span></strong>: If a line is parallel to one side of a triangle and intersects the other two sides, then it divides those sides into proportional segments.</p>
+<p>Mathematically, if <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eY5w85yJMU8f5AE7AAlSj5HHAAAA" alt="stack D E with bar on top parallel to stack A C with bar on top" loading="lazy"> in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AH3f8gtnAAAA" alt="triangle A B C" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdroA0kQywXC0odKwRS4wBU4oSjQh5mUb2cL5ORjGu2KQydcgTNcgStWo%2FVBvrMDAI6wgJbkAAAA" alt="fraction numerator A D over denominator D B end fraction equals fraction numerator E B over denominator C E end fraction" loading="lazy">.</p>
+<p>This theorem allows us to set up proportions and solve for missing segment lengths when we know that a line is parallel to one side of the triangle.</p>
+<h4><br><br><br><br><br><br><br><br><br><span style="color: #e67e23;">Example - Triangle Proportionality</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eU5w85yJMU8f5AE7AMqC5hLHAAAA" alt="stack D E with bar on top parallel to stack B C with bar on top" loading="lazy"> in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOEJY%2ByAI7AH3f8gtnAAAA" alt="triangle A B C" loading="lazy">, find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudroA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QDh3bIRdwAAAA%3D%3D" alt="stack E C with bar on top" loading="lazy">.</p>
+<p><img id="514927" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L05IMGTriPropLessonEx.png" alt="MAT10M04L05IMGTriPropLessonEx.png" width="398" height="385" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/514927" data-api-returntype="File" loading="lazy"></p>
+<p>In this example, to find the value of x, we can use the triangle proportionality theorem.</p>
+<p>Since we know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6eU5w85yJMU8f5AE7AMqC5hLHAAAA" alt="stack D E with bar on top parallel to stack B C with bar on top" loading="lazy">, we can set up the proportion <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdroA0kQywXC0odKwRQ44VCgDzMp384WyMnHZ7QrdqOdcSiAGa0P8p0dAH2bQXDkAAAA" alt="fraction numerator A D over denominator B D end fraction equals fraction numerator A E over denominator C E end fraction" loading="lazy">.</p>
+<p>Now, we can substitute the values we know and solve for the one we do not know labeled x.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdroA0kQywXC0odKwRQ44VCgDzMp384WyMnHZ7QrdqOdcShAMlpNucLRwBpqPphrZGhphCKAkIfqyrMzBgrkgVmmEBZux%2BbZmUAVZ9pVwFwBkdMHBa4dAHBB3VNjAQAA" alt="fraction numerator A D over denominator B D end fraction equals fraction numerator A E over denominator C E end fraction space rightwards arrow space 3 over 5 equals 4 over x" loading="lazy"></p>
+<p>Now, we can use cross multiplication to create an equation we can use to solve for x.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87YRh9IglimEJY%2BTC7fzhbIyUdWbAJVnGlXAWRloihWU65wNLCG6gBzjQwtjVAEEPIIe%2BFGIdmXZ2dkAJUm0Vyoa4ryy7Fboo8uhc%2B3cEdgqNYHBbgdADQWJEN3AQAA" alt="3 over 5 equals 4 over x space rightwards arrow space 3 x equals 20 space rightwards arrow space fraction numerator 3 x over denominator 3 end fraction equals 20 over 3" loading="lazy"></p>
+<p>If we try to divide 20 by 3, we get a repeating decimal. Rounding this would create an approximate answer and not an exact one. We want to use exact answers unless the question states to round.</p>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHstKKEpOBVJ6dkQFQJA%2FMNIaw9KGS%2BiCb7AAfGHFjcAAAAA%3D%3D" alt="x equals 20 over 3" loading="lazy">.</p>
+<p>We will leave the answer as a fraction.</p>
+<h4><br><span style="color: #843fa1;"><strong><br><br>Angle Bisector Theorem and Proportional Relationships</strong></span></h4>
+<p>Another important proportional relationship in triangles comes from the <strong>Angle Bisector Theorem</strong>. This theorem states that if a ray bisects an angle of a triangle, it divides the opposite side into segments that are proportional to the other two sides of the triangle.</p>
+<p><img id="514937" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L05IMGBisectorProp.png" alt="MAT10M04L05IMGBisectorProp.png" width="472" height="235" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/514937" data-api-returntype="File" loading="lazy"></p>
+<p><strong><span style="color: #843fa1;">Angle Bisector Theorem</span></strong></p>
+<p><span style="color: #34495e;">If <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQyxPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCO7Sg3dwAAAA%3D%3D" alt="stack G I with bar on top" loading="lazy"> bisects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVCWa5w1keEJY%2ByAI7ALQ924BnAAAA" alt="angle F G H" loading="lazy"> in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadG5CVCWa5w1keEJY%2ByAI7AEDZyfdnAAAA" alt="triangle F G H" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaudnoA0kQyxPC0odKwRR4whV4oCjQh5mUb2cL5OTjM9odu9EeOBTAjNYH%2Bc4OAAxkdWjkAAAA" alt="fraction numerator F I over denominator I H end fraction equals fraction numerator F G over denominator H G end fraction" loading="lazy">.</span></p>
+<p><span style="color: #34495e;">This theorem is useful for solving problems where an angle bisector divides the opposite side, allowing us to set up a proportion and solve for missing lengths.</span></p>
+<h4><span style="color: #34495e;"><br><br><br><br><br></span><span style="color: #e67e23;">Example - Angle Bisector Proportionality</span></h4>
+<p><span style="color: #34495e;"><span style="color: #34495e;">Give</span><span style="color: #34495e;">n <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQyxfC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCtyfrudwAAAA%3D%3D" alt="stack J M with bar on top" loading="lazy"> bisects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadD5CVCWZ5wVneEJY%2ByAI7ACT5h6dnAAAA" alt="angle L J K" loading="lazy"> in <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadF5CVCWZ5w1k%2BEJY%2ByAI7AHaTuoBnAAAA" alt="triangle J K L" loading="lazy">, find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdjoA0kQyxfC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBqblgzdwAAAA%3D%3D" alt="stack L M with bar on top" loading="lazy">.</span></span></p>
+<p><span style="color: #34495e;"><img id="514938" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L05IMGBisectorPropLessonEx.png" alt="MAT10M04L05IMGBisectorPropLessonEx.png" width="388" height="346" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/514938" data-api-returntype="File" loading="lazy"></span></p>
+<p><span style="color: #34495e;">In this example, to find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdjoA0kQyxfC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QBqblgzdwAAAA%3D%3D" alt="stack L M with bar on top" loading="lazy">, we will use the proportional relationship created by the two segments created by the angle bisector.</span></p>
+<p><span style="color: #34495e;">The proportional relationship created is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaedvoA0kQyxfC0odKwRT44FCgDzMp384WyMnHNNoLrtMbu9EIBT5YjdYH%2Bc4OALDC8YPkAAAA" alt="fraction numerator K M over denominator L M end fraction equals fraction numerator J K over denominator J L end fraction" loading="lazy">.</span></p>
+<p><span style="color: #34495e;">Now we substitute the values into the proportion and we can use x for the missing value.</span></p>
+<p><span style="color: #34495e;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaedvoA0kQyxfC0odKwRT44FCgDzMp384WyMnHNNoLrtMbu9EIBT64jFZTrnA0sIaaD%2BYaGVoaoQgg5KG68uzMgAJ5YIMrYAbjcmyenSVUcZ6doRGECVOtDwpdOwC8kM2QZAEAAA%3D%3D" alt="fraction numerator K M over denominator L M end fraction equals fraction numerator J K over denominator J L end fraction space rightwards arrow space 6 over x equals 9 over 12" loading="lazy"></span></p>
+<p><span style="color: #34495e;">Now, we will cross-multiply to solve the proportion.</span></p>
+<p><span style="color: #34495e;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87MRh9I2uRm2lUAWZl2QAIql29nC%2BTkIyu2hCrOszM0gjCRVKspVzgaWEO1gLlGhpZGKAIIeYRZYAknc5gE3B1I9iNciaYY4Q7y7cduoTmZ5mI3zQIWWMDwtwMAr5jUUq4BAAA%3D" alt="6 over x equals 9 over 12 space rightwards arrow space 9 times x equals 6 times 12 space rightwards arrow space 9 x equals 72 space rightwards arrow space x equals 8" loading="lazy">.</span></p>
+<p><span style="color: #34495e;">So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY%2BNvpAEsTyhbLy7WyBrHwgK8%2FOAsjKswMSQB12AJIdV8NgAAAA" alt="L M equals 8" loading="lazy">.</span></p>
+<h4><br><br><br><br><span style="color: #843fa1;"><strong>Using Proportional Relationships in Similar Triangles to Find Missing Side Lengths</strong></span></h4>
+<p>In addition to using parallel lines in triangles, we can also use proportional relationships in <strong>similar triangles</strong> to find unknown side lengths. When two triangles are similar, their corresponding sides are proportional. This allows us to set up and solve proportions using the known side lengths of one triangle to find missing side lengths in the other.</p>
+<p>If <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadC5CVCWa5wlluUFa%2BXR1UHRaNEXDlkXBWFISlD3KZHQB0edMboAAAAA%3D%3D" alt="triangle D E F tilde triangle X Y Z" loading="lazy">, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaudjoA0kQyxXC0odKwRREwBVEoijQh5mUb2cL5ORjGu0K1%2BmG3ehIuIIoEo12IWR0BAGj9UEBZwcAOv1%2B%2BD8BAAA%3D" alt="fraction numerator D E over denominator X Y end fraction equals fraction numerator E F over denominator Y Z end fraction equals fraction numerator D F over denominator X Z end fraction" loading="lazy">. We can use any of the two ratios from the proportional statement to create a proportion where we can use cross multiplication to solve for a missing side length.</p>
+<h4><span style="color: #e67e23;">Example 1</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadO5CVCWa5wVkeUFa%2BXR1UHV6NnnCWF4SlD3KZHQAPgMLroAAAAA%3D%3D" alt="triangle G F H tilde triangle G I J" loading="lazy">, find the exact measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQyxPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCO7Sg3dwAAAA%3D%3D" alt="stack G I with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QA0q%2BMOdwAAAA%3D%3D" alt="stack F H with bar on top" loading="lazy">.</p>
+<p><img id="514916" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L05IMGLessonEx1.png" alt="MAT10M04L05IMGLessonEx1.png" width="580" height="454" loading="lazy"></p>
+<p>To find the side lengths, we can create two different proportions.</p>
+<p>First, we can identify the ratio that shows the similarity between the two triangles using two corresponding side lengths we are given.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaudvoA0kQywPC0odKYSrwQlGgDzMp384WyMlHGJ1nZ2gCFMkDM41NIUyYcn2Qi%2B0AkL8Vl7gAAAA%3D" alt="fraction numerator G H over denominator G J end fraction equals 14 over 35" loading="lazy"></p>
+<p>We will use this ratio in each of the proportions to solve the missing side lengths. Let's find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQyxPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCO7Sg3dwAAAA%3D%3D" alt="stack G I with bar on top" loading="lazy"> first.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaudvoA0kQywPC0odKYSrwQlGgDzMp384WyMnHZ7QbIaM9sRqtD%2FKdHQBhOBwF5AAAAA%3D%3D" alt="fraction numerator G H over denominator G J end fraction equals fraction numerator G F over denominator G I end fraction" loading="lazy">, this is the proportion we will use. Now, we can substitute the known values in and use x for the unknown.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaudvoA0kQywPC0odKYSrwQlGgDzMp384WyMnHZ7QbIaM9cRmtplzhaGANNR%2FMNTK0NEIRQMhDdeXZGZoARfLATGNTCBO3c4HKjaDKM%2B0qYA6BSOqDwtcOAJWGO0NmAQAA" alt="fraction numerator G H over denominator G J end fraction equals fraction numerator G F over denominator G I end fraction space rightwards arrow space 14 over 35 equals 12 over x" loading="lazy"></p>
+<p>Now, we can cross-multiply to solve for x which will represent the exact length of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQyxPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCO7Sg3dwAAAA%3D%3D" alt="stack G I with bar on top" loading="lazy">.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87QxEYfSIGYxqYQpj5MNt%2FOFsjJR1FuBFWeaVcBZGWiqFZTrnA0sIZqAXONDC2NUAQQ8khWg2WczGEycKORHIBkM5pqhLspcAF2K02MDMgzGbtxxgaw8AVGgx0AAyUUdbUBAAA%3D" alt="14 over 35 equals 12 over x space rightwards arrow space 14 times x equals 12 times 35 space rightwards arrow space 14 x equals 420 space rightwards arrow space x equals 30" loading="lazy"></p>
+<p>So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsTyhLLy7WyBrHwgK8%2FO2ADIzLMDEkAtdgAeuczfYQAAAA%3D%3D" alt="G I equals 30" loading="lazy">.</p>
+<p>Now, we will create the proportion to solve for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QA0q%2BMOdwAAAA%3D%3D" alt="stack F H with bar on top" loading="lazy">.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaudvoA0kQywPC0odKYSrwQlGgDzMp384WyMnHNNqNkNGehI1WU65wNLCGmg%2FmGhlaGqEIIOShuvLsDE2AInlgprEphInbuZl2FVB35NmZGqCq1geFrx0AxfVslmYBAAA%3D" alt="fraction numerator G H over denominator G J end fraction equals fraction numerator F H over denominator I J end fraction space rightwards arrow space 14 over 35 equals x over 50" loading="lazy"></p>
+<p>Now, we will cross-multiply and solve for x to find the length of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudnoA0kQywPC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QA0q%2BMOdwAAAA%3D%3D" alt="stack F H with bar on top" loading="lazy">. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87QxEYfSIGYxqYQpj5MNt%2FOFsjJRyjPtKsACmSCVZsaYKhWU65wNLCGagFzjQwtjVAEEPII%2ByAyTuYwGYQtCAcgORRNNcIlFLgAu5XmBmSajN04I3iIAaPBDgDnoB8BtQEAAA%3D%3D" alt="14 over 35 equals x over 50 space rightwards arrow space 35 times x equals 14 times 50 space rightwards arrow space 35 x equals 700 space rightwards arrow space x equals 20" loading="lazy">.</p>
+<p>We have found that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsTyhLLy7WyBrHwgK8%2FO2ADIzLMDEkAtdgAeuczfYQAAAA%3D%3D" alt="G I equals 30" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZuNvpAEsTygLLy7WyBrHwgK8%2FOyADIzLMDEkAtdgA8MWlMYQAAAA%3D%3D" alt="F H equals 20" loading="lazy">.</p>
+<h4><span style="color: #e67e23;"><br>Example 2</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadM5CVCWa5wFmuUFa%2BXR1UHV6NTnCWI4SlD3KZHQAy8QHioAAAAA%3D%3D" alt="triangle C D E tilde triangle C B A" loading="lazy">, find the exact measures of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCgbWpvdwAAAA%3D%3D" alt="stack D C with bar on top" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCkGqExdwAAAA%3D%3D" alt="stack A C with bar on top" loading="lazy">.</p>
+<p><img id="514917" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L05IMGLessonEx3.png" alt="MAT10M04L05IMGLessonEx3.png" width="427" height="353" loading="lazy"></p>
+<p>We will begin by setting up the proportion for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudjoA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCgbWpvdwAAAA%3D%3D" alt="stack D C with bar on top" loading="lazy">.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaudjoA0kQyxXC0odKwRQ4wRU4oijQh5mUb2cL5OTjM9qZkNHOuIxWU65wNLCGmg%2FmGhlaGqEIIOShuvLsTIACeWCWBYSF27GZdhVQV%2BTZmaEq1gcFrh0AcEfkBWMBAAA%3D" alt="fraction numerator D E over denominator B A end fraction equals fraction numerator D C over denominator B C end fraction space rightwards arrow space 4 over 8 equals x over 6" loading="lazy"></p>
+<p>Now, we can cross-multiply and solve for x.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87ERh9IglgWEJY%2BTC7fzhbIyUcozrSrAApkghWbYShWU65wNLCG6gBzjQwtjVAEEPJw2yASTuYwCYQdCOsRjkRTDHcG%2BdZjt8%2FIhDxzsZtmDAsrYOjbAQCunkhyrAEAAA%3D%3D" alt="4 over 8 equals x over 6 space rightwards arrow space 8 times x equals 4 times 6 space rightwards arrow space 8 x equals 24 space rightwards arrow space x equals 3" loading="lazy"></p>
+<p>Next, we will set up the proportion to find <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxnC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QCkGqExdwAAAA%3D%3D" alt="stack A C with bar on top" loading="lazy">.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaudjoA0kQyxXC0odKwRQ4wRU4oijQh5mUb2cL5ORjGu0K1%2BmM3WhHHAqQjFZTrnA0sIaaD%2BYaGVoaoQgg5KG68uxMgAJ5YJYFhIXbsQjFmXaVMFdA5PRBgWsHAIVEpUdjAQAA" alt="fraction numerator D E over denominator B A end fraction equals fraction numerator E C over denominator A C end fraction space rightwards arrow space 4 over 8 equals 4 over y" loading="lazy"></p>
+<p>Now, we can cross-multiply and solve for y.</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUAqz87ERh9IglgWEJY%2BTC7fzhbIycemONOuEsjKRFGsplzhaGAN1QHmGhlaGqEIIOQRRoElnMxhEnCTkazHqRjuZvKtx26fsRF55mI3DR6wwNC3AwB%2BolOkrAEAAA%3D%3D" alt="4 over 8 equals 4 over y space rightwards arrow space 4 times y equals 4 times 8 space rightwards arrow space 4 y equals 32 space rightwards arrow space y equals 8" loading="lazy">.</p>
+<p><br>We find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYuNvpAEsRyhrLy7WyBrHwgK8%2FOGMjKswMSQB12ANn8WKtgAAAA" alt="D C equals 3" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRyhrLy7WyBrHwgK8%2FOAsjKswMSQB12ACxovMxgAAAA" alt="A C equals 8" loading="lazy">.</p>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>In this lesson, we built upon our previous understanding of similar triangles and parallel lines in triangles to explore how proportional relationships can help us find missing lengths in triangles. We reviewed the Triangle Proportionality Theorem, which states that a line parallel to one side of a triangle creates proportional segments on the other two sides. We also practiced using proportional relationships in similar triangles to find unknown side lengths. Finally, we learned about the Angle Bisector Theorem, which allows us to set up proportions when an angle bisector divides the opposite side of a triangle. By mastering these concepts, you will be well-equipped to solve problems involving triangles and proportional relationships.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What is triangle proportionality, and how can it be used to solve geometric problems?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How can proportionality be applied when solving problems with similar triangles?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How does the Angle Bisector Theorem help solve problems related to proportionality in triangles?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How do parallel lines create proportionality relationships in triangles?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">5. How do proportionality statements assist in solving geometric relationships?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.05 &middot; Triangle Proportionality</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

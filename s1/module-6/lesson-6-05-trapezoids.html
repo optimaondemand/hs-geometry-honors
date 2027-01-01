@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 6.05 Trapezoids</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 6</div>
+        <div style="font-size: 13px; color: #666;">Quadrilaterals</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">6.05</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Quadrilaterals</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">6.05</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Trapezoids</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Angle</strong>: The figure formed by two rays or line segments that share a common endpoint, called the vertex.</p>
+<p><strong>Base</strong>: One of the two parallel sides of a trapezoid.</p>
+<p><strong>Base Angles</strong>: The pair of angles adjacent to a base in a trapezoid.</p>
+<p><strong>Height (Altitude)</strong>: The perpendicular distance between the two bases of a trapezoid.</p>
+<p><strong>Isosceles Trapezoid</strong>: A trapezoid in which the non-parallel sides (legs) are congruent, and the base angles are congruent.</p>
+<p><strong>Legs</strong>: The non-parallel sides of a trapezoid.</p>
+<p><strong>Midsegment</strong>: A line segment that connects the midpoints of the legs of a trapezoid.</p>
+<p><strong>Midsegment Theorem</strong>: The theorem states that the midsegment of a trapezoid is parallel to the bases, and its length is the average of the lengths of the two bases.</p>
+<p><strong>Quadrilateral</strong>: A polygon with exactly four sides, four vertices, and four angles.</p>
+<p><strong>Trapezoid</strong>: A quadrilateral with exactly one pair of parallel sides.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore the properties of trapezoids and isosceles trapezoids. These unique quadrilaterals have defining characteristics that make them stand out from other shapes. We will learn how to solve problems involving base lengths, diagonals, and angle measures using their properties. Additionally, we will examine the <strong>Midsegment Theorem for Trapezoids</strong> and apply it to solve problems involving midsegments. By the end of this lesson, you will be able to confidently use the properties of trapezoids to tackle a variety of geometric challenges.</p>
+<h4><span style="color: #843fa1;"><strong><br>Properties of Trapezoids and Isosceles Trapezoids</strong></span></h4>
+<h4><strong>Trapezoid Properties</strong></h4>
+<ol>
+<li>A trapezoid has one pair of parallel sides called bases.</li>
+<li>The height (altitude) is the perpendicular distance between the two bases.</li>
+<li>The angles adjacent to the same leg are supplementary.</li>
+</ol>
+<p><img id="554050" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05IMGTrapezoid.png" alt="MAT10M06L05IMGTrapezoid.png" width="663" height="199" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/554050" data-api-returntype="File" loading="lazy"></p>
+<h4><strong>Isosceles Trapezoid Properties</strong></h4>
+<table style="border-collapse: collapse; width: 78.9766%; height: 234px;" border="1">
+<tbody>
+<tr>
+<td style="width: 16.6567%;">
+<ul>
+<li>The non-parallel sides (legs) are congruent.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eU5w81yJMU8f5AE7AGlibebHAAAA" alt="stack A D with bar on top approximately equal to stack B E with bar on top" loading="lazy"></li>
+</ul>
+</td>
+<td style="width: 16.6567%;">
+<ul>
+<li>The base angles are congruent.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CViZAyMYVJYVHrClGrD7LYDgCsmEhQfwAAAA%3D%3D" alt="angle D approximately equal to angle E" loading="lazy"></li>
+</ul>
+</td>
+<td style="width: 16.6567%;">
+<ul>
+<li>The diagonals are congruent.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQyxXC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eU5w81yIMU8f5AE7ABGbVhbHAAAA" alt="stack A E with bar on top approximately equal to stack B D with bar on top" loading="lazy"></li>
+</ul>
+</td>
+</tr>
+<tr>
+<td style="width: 16.6567%;"><img id="554047" style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05IMGIsosTrapezoid1.png" alt="MAT10M06L05IMGIsosTrapezoid1.png" width="439" height="119" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/554047" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 16.6567%;"><img id="554048" style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05IMGIsosTrapezoid2.png" alt="MAT10M06L05IMGIsosTrapezoid2.png" width="438" height="120" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/554048" data-api-returntype="File" loading="lazy"></td>
+<td style="width: 16.6567%;"><img id="554049" style="display: block; margin-left: auto; margin-right: auto;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05IMGIsosTrapezoid3.png" alt="MAT10M06L05IMGIsosTrapezoid3.png" width="439" height="118" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/554049" data-api-returntype="File" loading="lazy"></td>
+</tr>
+</tbody>
+</table>
+<h4><br><br><span style="color: #e67e23;">Example 1</span></h4>
+<p>Trapezoid ABED is shown with angle measures labeled. Find the value of x and the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVaQckgIrsALzhlp9TAAAA" alt="angle D" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy">.</p>
+<p><img id="554053" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05IMGTrapezoidEx1.png" alt="MAT10M06L05IMGTrapezoidEx1.png" width="716" height="201" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/554053" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;"><strong>Solution:</strong></span></h4>
+<ul>
+<li>The trapezoid shown is an isosceles trapezoid since AD=BE.</li>
+<li>In an isosceles trapezoid, the base angles are congruent. Therefore <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygUvZwsXwKHeFSOmDXGEHAB55oHqMAAAA" alt="m angle D equals m angle E" loading="lazy">.</li>
+<li>We will use the algebraic expressions representing the angle measures to create an equation and solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAL1TwY7CIBD9lQYTL0ap7prYtZB48bR%2BBFaiZIEx7UT6%2BdK6tcnKoibuciAzvHnw5mXIjcBDUhttK0YOiMcPSp1zE%2Fc2gXJPp1m2oBtf0m6bT8JzY%2Fk8p37PjeK1j5SPgI98BC0662Dg7Ho4TQOccc%2Fp4OooCploZeW2lOKLEStdkxH6gxHSMBzUq3T5XfKPaUxVtKFfzAr19rxXo1vGS7sO3B9VJG2hoZKJBRSowDKyBUQwl5l6f8gI2t1y39n5X%2FQcS%2Fsno8pU0ny5kyiVsNh4oHdjhUKrgrRIARpKRgbrdeoX6UfglhcmXO17lJBdZNMG42dGtgIlEQQAAA%3D%3D" alt="5 x plus 25 equals 10 x minus 20
+minus 5 x space space space space space space space space minus 5 x
+25 equals 5 x minus 20
+plus 20 space space space space space plus 20
+bottom enclose 45 equals 5 x end enclose
+5 space space space space space space space 5
+bold italic x bold equals bold 9" loading="lazy"></li>
+<li>Now, that we know the value of x, we can substitute the value in to find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVaQckgIrsALzhlp9TAAAA" alt="angle D" loading="lazy">.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygUvZQsXy7EyBrDwgKy01Lzk1BSxkCRHSR4jl22nDNRjBdCCbYoIQJKDS3AAuCHSfE8x1%2BiCv2gEAbVfP9vEAAAA%3D" alt="m angle D equals 5 open parentheses 9 close parentheses plus 25 equals 45 plus 25 equals 70 degree" loading="lazy"></li>
+<li>To find the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy">, the adjacent non-base angles are supplementary. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEtpw8XwKHeBS9lCxfLsDC0MgOw8mAYnmHJ9kFPtAK5Xj%2ByxAAAA" alt="m angle A plus m angle D equals 180 degree" loading="lazy">.</li>
+<li>We can substitute in the measure of&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadC5CVaQckgIrsALzhlp9TAAAA" alt="angle D" loading="lazy"> and solve for the measure of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy">.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEtpQ8Xy7MwNgMw8mHonuOp8O1u4GkMLHIqKCxKTUxVyMvNSk4pSE7NtlfJSy0E8JX3inYLdGl1sDkRSaojdRfqgELMDAAOQdq84AQAA" alt="m angle A plus 70 degree equals 180 degree
+m angle A equals 180 minus 70 equals 110 degree" loading="lazy"></li>
+</ul>
+<p>We find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsvLsLIGsPDsgAVRnBwC867DNVgAAAA%3D%3D" alt="x equals 9" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZygUvZQsXy7MwNgMw8mHonmGp9kNV2AMxUyayBAAAA" alt="m angle D equals 70 degree" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEvZQsXy7AwNDYDsPJgGJ5hyfZDddgCE5F8FggAAAA%3D%3D" alt="m angle A equals 110 degree" loading="lazy">.</p>
+<h4><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>In trapezoid ABED, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRyhbLy7WyBrHwgK8%2FOCMjKA8tWwGW14bKmEFl9kL12ANcxCFR%2BAAAA" alt="A E equals 2 x plus 5" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZONvpAEsRygbLy7WyBrHwgK8%2FOBMjKA8tWwGV14bLmEFl9kL12ADJOEQN%2BAAAA" alt="B D equals 4 x minus 7" loading="lazy">. Find the value of x and the length of the diagonals.</p>
+<p><img id="554052" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05IMGTrapezoidEx2.png" alt="MAT10M06L05IMGTrapezoidEx2.png" width="726" height="202" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/554052" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;"><strong>Solution:</strong></span></h4>
+<ul>
+<li>We see that trapezoid ABED is an isosceles triangle since AD=BE.</li>
+<li>In an isosceles trapezoid, the diagonals are congruent.</li>
+<li>We can create an equation since AE=BD using the algebraic expressions representing their lengths.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1T227CMAz9lSpIe0EQYFdYE4lp42l8ROiiEZHaqI2Wfv6SLGsnNeo6jT5Edo%2FP8bHb5KUwx6wpNdSMHI05byi11s7t9Ryrd7pcrx%2Fo3pWEY%2F9KeF4qvs2pO330EiPkzEUY3j216HOM6rMoZKYVyEMlxYkRkNZnhDoQ%2BMqVQSA0rdw0ygG%2FjWjXAvhNgjFr0fuIDrb9SUgZuJo028VjLPlfOtTol9Wkhk%2B5%2FfPw0x7hoiP35Qf9SCg01jIDNMIoBEYOaAyWJEgsV2O2QL9Vxv9wFx15KO1aDjpTmb%2BNH6JSAozfgX6bKSO0KkhACtRYMTLZ7RbuId337%2FPShHZ9Ywl3X7apx%2Fgn82PKNCwEAAA%3D" alt="A E equals B D
+2 x plus 5 equals 4 x minus 7
+minus 2 x space space space space space minus 2 x
+5 equals 2 x minus 7
+plus 7 space space space space space plus 7
+bottom enclose 12 equals 2 x end enclose
+2 space space space space space space space 2
+bold italic x bold equals bold 6" loading="lazy"></li>
+<li>Now that we know the value of x, we can substitute this value in to one of the expressions to find the length of the diagonals.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRyhbLy7WyBrHwgK8%2FOCMjKA7LSUvOSU1PAQmYQIX2EWL6dNlyDKVQDsiGGRnBBAgrNYWYDHWgHAIRHkhPPAAAA" alt="A E equals 2 open parentheses 6 close parentheses plus 5 equals 12 plus 5 equals 17" loading="lazy"></li>
+</ul>
+<p>We find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYVNvpA0iY3384WyMoHsvLszICsPDsgAVRnBwCJPsDqVgAAAA%3D%3D" alt="x equals 6" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRyhbLy7WyBrHywmBNc1gVDNs%2FO0BzIzAMLqilXOBpYw%2FWVwvXlwVmZcFYJnFUMYemDXG4HADALlfzAAAAA" alt="A E equals B D equals 17 space u n i t s" loading="lazy">.</p>
+<h4><span style="color: #843fa1;"><strong><br><br>Midsegment Theorem for Trapezoids</strong></span></h4>
+<p>The midsegment of a trapezoid connects the midpoints of the legs and has two key properties:</p>
+<ol>
+<li>It is parallel to the bases.</li>
+<li>Its length is the average of the lengths of the bases: <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa%2BNvpAEsTKhLNS4KxiOCsVzkqHs3KxyObBWSVQVr6dLZCVD2SlFSUmA6mi%2FHKwAie40kQMC4tLk1AMzrMzBLLy7IAERCrfThtqKqkGGaEYpA91DpI4xJn6oNC0AwCdSiOPVAEAAA%3D%3D" alt="M i d s e g m e n t equals fraction numerator B a s e subscript 1 plus B a s e subscript 2 over denominator 2 end fraction" loading="lazy">.</li>
+</ol>
+<p><img id="554046" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05Midsegment.png" alt="MAT10M06L05Midsegment.png" width="654" height="184" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/554046" data-api-returntype="File" loading="lazy"></p>
+<h4><br><br><span style="color: #e67e23;">Example 1</span></h4>
+<p>Find the length of the midsegment <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdroA0kQKwjC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QB9i%2BRcdwAAAA%3D%3D" alt="stack Q R with bar on top" loading="lazy">.</p>
+<p><img id="554063" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05IMGMidsegmentEx1.png" alt="MAT10M06L05IMGMidsegmentEx1.png" width="544" height="145" loading="lazy"></p>
+<h4><strong><span style="color: #e03e2d;">Solution:</span></strong></h4>
+<ul>
+<li>To find the length of the midsegment, we will use the midsegment formula;&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa%2BNvpAEsTKhLNS4KxiOCsVzkqHs3KxyObBWSVQVr6dLZCVD2SlFSUmA6mi%2FHKwAie40kQMC4tLk1AMzrMzBLLy7IAERCrfThtqKqkGGaEYpA91DpI4xJn6oNC0AwCdSiOPVAEAAA%3D%3D" alt="M i d s e g m e n t equals fraction numerator B a s e subscript 1 plus B a s e subscript 2 over denominator 2 end fraction" loading="lazy">.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaBNvpAEsQKgrLy7WyBrHwgK60oMRlIFeWXA8k8O0MjoHgeWIU2VEWenZEBRFAfrswIJgDVjmFenp0xzCR8qoEWmsEkgQ62AwC%2FV6Ov3wAAAA%3D%3D" alt="Q R equals fraction numerator 12 plus 20 over denominator 2 end fraction equals 32 over 2 equals 16" loading="lazy"></li>
+</ul>
+<p>We find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaBNvpAEsQKgrLy7WyBrHwgK8%2FO0AzIzLMDEkAtdgDJ2vQaYQAAAA%3D%3D" alt="Q R equals 16" loading="lazy">.</p>
+<h4><br><br><span style="color: #e67e23;">Example 2</span></h4>
+<p>In trapezoid STVU, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbahdvoA0kQKwrC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QChkUrUdwAAAA%3D%3D" alt="stack W Z with bar on top" loading="lazy"> is the midsegment. Find the value of x.</p>
+<p><img id="554062" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M06L05IMGMidsegmentEx2.png" alt="MAT10M06L05IMGMidsegmentEx2.png" width="523" height="197" loading="lazy"></p>
+<h4><span style="color: #e03e2d;"><strong>Solution:</strong></span></h4>
+<ul>
+<li>Since WZ is the midsegment, we can use the midsegment formula to create an equation to solve for x.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaGRjb6QMomN9%2FOFsjKB7LSihKTgVRRfjmIk5qXnJoC5%2BbZGUPVZ9pVAFmZYJ3aUJ15dlDT9CHK9RHaEYowTDTFYqIu3EQTHCbqw%2FXD7YQ4XB8UDHYAjXHjjg0BAAA%3D" alt="12 equals fraction numerator open parentheses 3 x plus 2 close parentheses plus open parentheses 5 x minus 4 close parentheses over denominator 2 end fraction" loading="lazy"></li>
+<li>Now we will use that equation to solve for x. We can begin by multiplying both sides by 2.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAL1T227DIAz9lYhKe5kaet3SLUHaHvq0fgSlrEUluCJo5PNH0oRoSpaySVseCMY%2Bxz4Gpzk1p6jMpSoydDLm8oSxtTa2yxj0Ec83mwTvXEi97N4QSXNFFil2a5oDuZuUr4%2FPzoTaMe88WXP4rilzPw22Mrhi%2FOBNRZZNvCCl24kaee%2FpGjZ8DccdvAvqMa4HGKeecfUNI%2FZ4n7MpvKexlVhcKOORFIrvNafnDCluKwvha9iq14pAuV%2FOguT8qpZklDlI5XDxrl8vs7Zf%2F2j2axkt3t28hIJHCgw1AlSG9mAM5M0TfwhpGW5Zbt9B8uf96XKMliKiauQ%2FqBZUmUq0PEyFoVIwVHsYSNAZmmy3M%2Feh7nX0ccMA369QQDsVwRnin2ZYrNupdk7yCbu%2BXyr0BAAA" alt="2 times 12 equals fraction numerator open parentheses 3 x plus 2 close parentheses plus open parentheses 5 x minus 4 close parentheses over denominator 2 end fraction times 2
+24 equals 3 x plus 2 plus 5 x minus 4
+24 equals 8 x minus 2
+plus 2 space space space space space space space space plus 2
+bottom enclose 26 equals 8 x end enclose
+8 space space space space space space 8
+bold italic x bold equals bold 3 bold. bold 25" loading="lazy"></li>
+</ul>
+<h4><strong><br><br>Conclusion</strong></h4>
+<p>In this lesson, we learned the properties of trapezoids and isosceles trapezoids, focusing on base lengths, angle measures, and diagonals. We also explored the Midsegment Theorem and applied it to solve problems involving midsegments. By understanding these properties and relationships, you are now equipped to handle a wide range of problems involving these special quadrilaterals. This foundation will prepare you for more advanced concepts, such as proofs involving trapezoids, in future lessons.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What are the defining characteristics of a trapezoid and an isosceles trapezoid?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How does the Midsegment Theorem apply to trapezoids?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How can we use the properties of trapezoids and the Midsegment Theorem to solve problems?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">6.05 &middot; Trapezoids</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.01 Defining and Identifying Points, Lines, Planes, and More</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Introduction to Geometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.01</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Introduction to Geometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.01</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Defining and Identifying Points, Lines, Planes, and More</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Between: </strong>When a point is between two other points on the same line, it means it lies on the line segment connecting the two points. For example, Point B is between Points A and C if A, B, and C are collinear and AB + BC = AC.</p>
+<p><strong>Collinear: </strong>Points that lie on the same straight line. For instance, Points A, B, and C are collinear if a single line can pass through all of them.</p>
+<p><strong>Coplanar: </strong>Points or lines that lie within the same plane. For example, Points X, Y, and Z are coplanar if they can all be contained in a single flat surface.</p>
+<p><strong>Defined Terms: </strong>Terms that have precise definitions and are explained using undefined terms or other defined terms. Examples include line segment, angle, and circle.</p>
+<p><strong>Endpoints: </strong>The points at either end of a line segment or the initial point of a ray. For instance, Segment AB has endpoints A and B.</p>
+<p><strong>Initial Point: </strong>The starting point of a ray. For example, in Ray AB, Point A is the initial point from which the ray extends indefinitely.</p>
+<p><strong>Intersect: </strong>When two or more geometric figures share one or more points. For example, two lines intersect if they share exactly one point.</p>
+<p><strong>Intersection: </strong>The set of points that two or more geometric figures have in common. For example, the intersection of two lines might be a single point.</p>
+<p><strong>Line: </strong>A straight path that extends infinitely in both directions with no thickness. It is often represented with two points (e.g., Line AB).</p>
+<p><strong>Line Segment: </strong>Part of a line that has two endpoints and is finite in length. For instance, Segment CD has endpoints C and D.</p>
+<p><strong>Opposite Rays: </strong>Two rays that share the same initial point and extend in opposite directions, forming a straight line. For example, if Point O is the initial point, Ray OA and Ray OB are opposite rays if they form a straight line through O.</p>
+<p><strong>Plane: </strong>A flat, two-dimensional surface that extends infinitely in all directions. It is usually represented by a four-sided figure and labeled with a capital letter (e.g., Plane P) or by three non-collinear points in the plane (e.g., Plane ABC).</p>
+<p><strong>Point: </strong>A location in space with no size or dimension, represented by a dot and usually labeled with a capital letter (e.g., Point A).</p>
+<p><strong>Ray: </strong>A part of a line that starts at an initial point and extends infinitely in one direction. It is represented by its initial point and another point on the ray (e.g., Ray AB).</p>
+<p><strong>Undefined Terms: </strong>Basic terms that are not formally defined but have a general understanding and are used to define other terms. In geometry, the undefined terms are point, line, and plane.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p><span>In today's lesson, we will explore the foundational concepts of geometry, focusing on the definitions and properties of points, lines, and planes. Understanding these basic elements is crucial for building more complex geometric knowledge. By the end of this lesson, you will be able to accurately define and distinguish between various geometric terms and use precise language to describe geometric figures and their relationships.</span></p>
+<p><span><br>We will look at some basic terms for geometry, what it means, and an image with proper notation.</span></p>
+<p><span><strong>Undefined Terms: </strong>Basic terms that are not formally defined but have a general understanding and are used to define other terms. In geometry, the undefined terms are point, line, and plane.</span></p>
+<p><span><strong>Defined Terms: </strong>Terms that have precise definitions and are explained using undefined terms or other defined terms. Examples include line segment, angle, and circle.</span></p>
+<h4><br><span style="color: #e67e23;"><strong>Geometric Terms</strong></span></h4>
+<p><strong>Point</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>A point represents a location in space and has no size or dimension.</li>
+<li>It is usually labeled with a capital letter.</li>
+<li>point A or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRoaW1jb6QI5NbqadI5CVaQckgIrsAGW9fORTAAAA" alt="bullet A" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><img id="334020" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGPoint.png" alt="MAT10M01L01IMGPoint.png" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334020" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Line</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>A line extends infinitely in both directions and has no thickness.</li>
+<li>It is represented by a straight path with arrows on both ends and is often labeled with two points on the line<span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">.</span></li>
+<li>line AB or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtALlcO9N5AAAA" alt="stack A B with left right arrow on top" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><img id="334022" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGLine.png" alt="MAT10M01L01IMGLine.png" width="492" height="236" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334022" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Collinear Points</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>Points that lie on the same line are called collinear.</li>
+<li>For example, if Points A, B, and C are on Line L, then they are collinear.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Between</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>When a point is between two other points on the same line, it means it lies on the line segment connecting the two points.</li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 1</span></h4>
+<p>In the image, points A, B, and C are collinear. They lie on <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVcYGVqaWAOF8kHiEJ36ICvtALlcO9N5AAAA" alt="stack A B with left right arrow on top" loading="lazy">.</p>
+<p>Point C is between A and B</p>
+<p><img id="334024" style="color: var(--ic-brand-font-color-dark); font-size: 1rem;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGColinear.png" alt="MAT10M01L01IMGColinear.png" width="482" height="210" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334024" data-api-returntype="File" loading="lazy"></p>
+<p><strong><br>Plane</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>A plane is a flat, two-dimensional surface that extends infinitely in all directions.</li>
+<li>It is usually represented by a four-sided figure and can be labeled with a capital letter or by three non-collinear points in the plane.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Coplanar Points</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>Points that lie in the same plane are called coplanar.</li>
+<li>For instance, if Points A, B, C, and D are in Plane P, then they are coplanar.</li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 2</span></h4>
+<p>The image shows plane EFG. Points E, F, and G are coplanar.</p>
+<p><img id="334025" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGPlane.png" alt="MAT10M01L01IMGPlane.png" width="572" height="272" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334025" data-api-returntype="File" loading="lazy"></p>
+<p><strong><br>Initial Point</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>The starting point of a ray. For example, in Ray AB, Point A is the initial point from which the ray extends indefinitely.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Ray</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>A ray starts at a point (called the initial point) and extends infinitely in one direction.</li>
+<li>It is represented by its initial point and another point on the ray.</li>
+<li>ray JI or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQyxPC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAPpijy95AAAA" alt="stack J I with rightwards arrow on top" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><img id="334034" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGRay.png" alt="MAT10M01L01IMGRay.png" width="305" height="135" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334034" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Opposite Rays</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>Opposite rays share the same initial point and extend in opposite directions, forming a line.</li>
+<li>For example, if Point O is the initial point, Ray OA and Ray OB are opposite rays if they form a straight line through O.</li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 3</span></h4>
+<p>In the image, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQywPC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtALZKGYx5AAAA" alt="stack J H with rightwards arrow on top" loading="lazy"> is opposite <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQyxPC0odK5dupKVcYGVoaWQOF8kHiEJ36ICvtAPpijy95AAAA" alt="stack J I with rightwards arrow on top" loading="lazy">. The rays share the initial point J.<a target="_blank"></a></p>
+<p><img id="334035" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGOppositeRays.png" alt="MAT10M01L01IMGOppositeRays.png" width="505" height="209" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334035" data-api-returntype="File" loading="lazy"></p>
+<p>&nbsp;</p>
+<p><strong>Endpoints</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>The points at either end of a line segment or the initial point of a ray. For instance, Segment AB has endpoints A and B.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Line Segment</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>A line segment is part of a line that has two endpoints.</li>
+<li>It is denoted by its endpoints.</li>
+<li>line segment MN or <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdroA0kQyw%2FC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAmxbSEdwAAAA%3D%3D" alt="stack M N with bar on top" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<p><img id="334037" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGLineSegment.png" alt="MAT10M01L01IMGLineSegment.png" width="389" height="128" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334037" data-api-returntype="File" loading="lazy"></p>
+<p><strong>Intersect</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>When two or more geometric figures share one or more points. For example, two lines intersect if they share exactly one point.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Intersection</strong></p>
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li>The set of points that two or more geometric figures have in common. For example, the intersection of two lines might be a single point.</li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #b96ad9;">Example 4</span></h4>
+<p>In the image, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdroA0kQyw%2FC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QAmxbSEdwAAAA%3D%3D" alt="stack M N with bar on top" loading="lazy"> intersects <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdvoA0kQKwDC0odK5dupKVc4ulkDBfJBohB9%2BiAL7QDSUgnPdwAAAA%3D%3D" alt="stack O P with bar on top" loading="lazy"> at point Q.</p>
+<p><img id="334039" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L01IMGIntersection.png" alt="MAT10M01L01IMGIntersection.png" width="366" height="359" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/334039" data-api-returntype="File" loading="lazy"></p>
+<h4><br>Conclusion</h4>
+<p>Understanding and correctly using geometric terminology is essential for describing and analyzing shapes and their relationships in geometry. By mastering these basic concepts, you will be prepared to tackle more complex geometric problems. Remember to use precise language when defining and describing points, lines, planes, line segments, rays, and their properties. This foundational knowledge will support your continued study of geometry and help you communicate your understanding effectively.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol style="list-style-type: decimal;">
+<li>What characteristics distinguish points, lines, and planes from one another?</li>
+<li>How do you determine if points are collinear or if points are coplanar?</li>
+<li>Why is it important to distinguish between a line segment and a ray?</li>
+<li>What are the implications of defining a line segment by its endpoints?</li>
+<li>How can identifying and understanding geometric terms help us solve real-world problems?</li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.01 &middot; Defining and Identifying Points, Lines, Planes, and More</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 4.04 Proving SSS and SAS Similarity</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 4</div>
+        <div style="font-size: 13px; color: #666;">Similarity and Proportional Relationships</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">4.04</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Similarity and Proportional Relationships</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">4.04</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Proving SSS and SAS Similarity</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Corresponding Angles:</strong> Angles in matching positions in two different figures that are similar or congruent. In similar triangles, corresponding angles are congruent.</p>
+<p><strong>Corresponding Sides:</strong> Sides that occupy the same relative positions in similar or congruent triangles. In similar triangles, corresponding sides are proportional.</p>
+<p><strong>Proportionality:</strong> A mathematical relationship where two ratios or fractions are equal. In geometry, proportionality often refers to the relationship between corresponding sides of similar figures, particularly triangles, where the ratio of the lengths of corresponding sides is the same.</p>
+<p><strong>Proportionality Statement:</strong> A mathematical equation showing that two ratios are equal. In the context of similar triangles, the lengths of corresponding sides are proportional.</p>
+<p><strong>SSS Similarity Theorem (Side-Side-Side):</strong> A theorem stating that if the corresponding sides of two triangles are proportional, then the triangles are similar.</p>
+<p><strong>SAS Similarity Theorem (Side-Angle-Side):</strong> A theorem stating that if two sides of one triangle are proportional to two sides of another triangle, and the included angle is congruent, then the triangles are similar.</p>
+<p><strong>Similarity:</strong> A geometric concept where two figures have the same shape but may differ in size. Two triangles are similar if their corresponding angles are congruent and the ratios of their corresponding side lengths are proportional.</p>
+<p><strong>Similarity Statement:</strong> A statement that asserts two triangles are similar, written as ∆ABC ~ ∆DEF, where the corresponding vertices are listed in order.</p>
+<p><strong>Similar Triangles:</strong> Triangles that have the same shape but not necessarily the same size. Their corresponding angles are congruent, and their corresponding sides are proportional.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today’s lesson, we will explore two additional methods for determining whether two triangles are similar: the <strong>Side-Side-Side (SSS) Similarity Theorem</strong> and the <strong>Side-Angle-Side (SAS) Similarity Theorem</strong>. These theorems build on our previous understanding of similar triangles and offer more ways to prove similarity beyond using angle measures. By the end of this lesson, you will understand what it means for two triangles to be similar using the SSS and SAS Similarity Theorems, and you will be able to identify when to apply each theorem.</p>
+<h4><span style="color: #843fa1;"><strong><br>What Is the SSS Similarity Theorem?</strong></span></h4>
+<p>The <strong>Side-Side-Side (SSS) Similarity Theorem</strong> states that <strong>if the corresponding sides of two triangles are proportional, then the triangles are similar</strong>.</p>
+<ul>
+<li>In other words, if all three sides of one triangle have the same ratio as the corresponding sides of another triangle, the two triangles are similar.</li>
+<li>The triangles may be different in size, but their shapes will be the same because the corresponding sides scale proportionally.</li>
+</ul>
+<p>To use the SSS Similarity Theorem, you must know the lengths of all three sides of each triangle. If the ratios of corresponding sides are the same for all three pairs, then the triangles are similar. This allows us to prove that two triangles are similar without needing to know anything about their angles.</p>
+<h4><span style="color: #843fa1;"><strong>Example of SSS Similarity</strong></span></h4>
+<p>Imagine you have two triangles, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord">△</span><span class="mord mathnormal">A</span><span class="mord mathnormal">BC</span></span></span></span> and <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord">△</span><span class="mord mathnormal">D</span><span class="mord mathnormal">EF</span></span></span></span>, and you know the side lengths of each triangle. If the ratios of the corresponding sides are equal, you can conclude that the triangles are similar using the SSS Similarity Theorem. Once you’ve determined the triangles are similar, you can write a similarity statement. This tells you that all the corresponding sides are proportional, and the triangles are similar in shape.</p>
+<p><br>Let's look at how to do that in a proof.</p>
+<h4><span style="color: #e67e23;">Example</span></h4>
+<p><img id="512055" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L04IMGSSSLessonExample1.png" alt="MAT10M04L04IMGSSSLessonExample1.png" width="493" height="334" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/512055" data-api-returntype="File" loading="lazy"></p>
+<p>Given</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRygrLy7WyBrHwgK8%2FOAsjKA4vpQMXy7dSUKxwNrKFchLZMO2csBhgaEDYhEW5CHpyVAjcLTbEzXIkjFussIbbpg0LCDgBLNXmUEAEAAA%3D%3D" alt="A B equals 8 comma space B C equals 10 comma space a n d space C A equals 9" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYuNvpAEsRyhbLy7WyBrHwgK8%2FOBMjKA4vpQMXy7dSUKxwNrKFchLZMOzcsBpgSNiARbkAenJUCNwpNsRtciQte5%2Bqhu0AfFDh2AM16mVUjAQAA" alt="D E equals 4 comma space E F equals 5 comma space a n d space F D equals 4.5" loading="lazy"></li>
+</ul>
+<p><br>Prove</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUFa%2BXR1UHRaNLnDlrnCWG4SlD3KZHQDnMp0woAAAAA%3D%3D" alt="triangle A B C tilde triangle D E F" loading="lazy"></p>
+<p><br><br><br><br><br><br>In order to prove <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUFa%2BXR1UHRaNLnDlrnCWG4SlD3KZHQDnMp0woAAAAA%3D%3D" alt="triangle A B C tilde triangle D E F" loading="lazy">, we need to check the proportions of the sides. Since we are given the similarity statement we want to prove, then we can assume the proportionalities we need.</p>
+<p>We need to check the proportions <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdroA0kQywnC0odKwRS4wBW4oijQh5qkD3KCHQC17bY3iQAAAA%3D%3D" alt="fraction numerator A B over denominator D E end fraction" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdnoA0kQyxnC0odKwRS4whW4oSjQh5qkD3KCHQA2PxZwiQAAAA%3D%3D" alt="fraction numerator B C over denominator E F end fraction" loading="lazy">, and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdvoA0kQyxHC0odKwRS4wRW4oCjQh5qkD3KCHQD9gTYfiQAAAA%3D%3D" alt="fraction numerator C A over denominator F D end fraction" loading="lazy">. In order for the triangles to be similar, all 3 proportions must equal the same ratio to show that the three pairs of corresponding sides are scaled proportionally.</p>
+<h4>Two-Column Proof</h4>
+<table style="border-collapse: collapse; width: 46.1743%; height: 168px;" border="1">
+<tbody>
+<tr>
+<td style="width: 49.9664%;"><strong>Statements</strong></td>
+<td style="width: 49.9664%;"><strong>Reasons</strong></td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaONvpAEsRygrLy7WyBrHwgK8%2FOAsjKA4vpQMXy7dSUKxwNrKFchLZMO2csBhgaEDYhEW5CHpyVAjcLTbEzXIkjFussIbbpg0LCDgBLNXmUEAEAAA%3D%3D" alt="A B equals 8 comma space B C equals 10 comma space a n d space C A equals 9" loading="lazy"></td>
+<td style="width: 49.9664%;">Given</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYuNvpAEsRyhbLy7WyBrHwgK8%2FOBMjKA4vpQMXy7dSUKxwNrKFchLZMOzcsBpgSNiARbkAenJUCNwpNsRtciQte5%2Bqhu0AfFDh2AM16mVUjAQAA" alt="D E equals 4 comma space E F equals 5 comma space a n d space F D equals 4.5" loading="lazy"></td>
+<td style="width: 49.9664%;">Given</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdroA0kQywnC0odKwRS4wBW4oijQh5mUb2cL5OQjjM6zswAK5IFZJhAWFsV5dkYwOaDb7ADr1BfmygAAAA%3D%3D" alt="fraction numerator A B over denominator D E end fraction equals 8 over 4 equals 2" loading="lazy"></td>
+<td style="width: 49.9664%;">Ratio of Corresponding Sides</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">4. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdnoA0kQyxnC0odKwRS4whW4oSjQh5mUb2cL5OQjjM6zMzQAiuSBmaYQFhbVeXZGMDmg4%2BwANK11v8sAAAA%3D" alt="fraction numerator B C over denominator E F end fraction equals 10 over 5 equals 2" loading="lazy"></td>
+<td style="width: 49.9664%;">Ratio of Corresponding Sides</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">5. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdvoA0kQyxHC0odKwRS4wRW4oCjQh5mUb2cL5OQjjM6zswQK5MHNyLMzgfLz7fSgSvPsTCFiuE3LszOCKQE63g4AR3fNgesAAAA%3D" alt="fraction numerator C A over denominator F D end fraction equals fraction numerator 9 over denominator 4.5 end fraction equals 2" loading="lazy"></td>
+<td style="width: 49.9664%;">Ratio of Corresponding Sides</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">6. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaOdroA0kQywnC0odKwRS4wBW4oijQh5mUb2cL5ORjGu0E1%2BmM3WhXuAI3Eo12hut0xG60G1yBC1aj9UEBZwcAN6tyzz8BAAA%3D" alt="fraction numerator A B over denominator D E end fraction equals fraction numerator B C over denominator E F end fraction equals fraction numerator C A over denominator F D end fraction" loading="lazy"></td>
+<td style="width: 49.9664%;">Definition of Equality</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">7. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadI5CVCWY5wVnOUFa%2BXR1UHRaNLnDlrnCWG4SlD3KZHQDnMp0woAAAAA%3D%3D" alt="triangle A B C tilde triangle D E F" loading="lazy"></td>
+<td style="width: 49.9664%;">SSS Similarity Theorem</td>
+</tr>
+</tbody>
+</table>
+<h4><strong><br><span style="color: #843fa1;"><br><br>What Is the SAS Similarity Theorem?</span></strong></h4>
+<p>The <strong>Side-Angle-Side (SAS) Similarity Theorem</strong> states that <strong>if two sides of one triangle are proportional to two sides of another triangle, and the included angle (the angle between the two sides) is congruent, then the triangles are similar</strong>.</p>
+<ul>
+<li>In this case, you need to know the lengths of two sides and the measure of the included angle in each triangle.</li>
+<li>This theorem works because if two pairs of corresponding sides are proportional and the angle between them is equal, the third pair of sides will also be proportional, which ensures that the triangles are similar.</li>
+</ul>
+<p>The SAS Similarity Theorem allows you to prove similarity without needing to check all three pairs of sides.</p>
+<h4><span style="color: #843fa1;"><strong>Example of SAS Similarity</strong></span></h4>
+<p>Let’s consider two triangles, <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">△</mi><mi>P</mi><mi>Q</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">\triangle PQR</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord">△</span><span class="mord mathnormal">PQR</span></span></span></span> and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">△</mi><mi>X</mi><mi>Y</mi><mi>Z</mi></mrow><annotation encoding="application/x-tex">\triangle XYZ</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord">△</span><span class="mord mathnormal">X</span><span class="mord mathnormal">Y</span><span class="mord mathnormal">Z</span></span></span></span>, where you know two sides of each triangle and the included angle between those sides. If the ratio of the two pairs of sides is the same, and the included angles are congruent, then the triangles are similar by the SAS Similarity Theorem. You can then write a similarity statement. This means that although the triangles may differ in size, their shapes are the same because their corresponding sides and included angles match up proportionally.</p>
+<p><br>Let's look at how to do this in a proof.</p>
+<h4><span style="color: #e67e23;">Example</span></h4>
+<p><img id="512076" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M04L04IMGLessonSASExample1.png" alt="MAT10M04L04IMGLessonSASExample1.png" width="346" height="332" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/512076" data-api-returntype="File" loading="lazy"></p>
+<p>Given</p>
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZeNvpAEsTygLLy7WyBrHwgK8%2FOBMjKA4upKVc4GlhDJTLtEuHa8uCsFLgBaIq98dphBrFDH%2BR6OwAxQmuKxAAAAA%3D%3D" alt="J H equals 4 space a n d space K H equals 6" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsTygrLy7WyBrHwgK8%2FOAsjKA4upKVc4GlhDJTLtEuHa8uCsFLgBaIo94Uq8sdhhaASxRB%2FkfDsA6lYkncUAAAA%3D" alt="G J equals 8 space a n d space I K equals 12" loading="lazy"></li>
+</ul>
+<p><br>Prove</p>
+<p><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadF5CVCWZ5wFneUFa%2BXR1UHRaN7lg0ekJY%2BiCX2QEAg5o4I6AAAAA%3D" alt="triangle J H K tilde triangle G H I" loading="lazy"></p>
+<p><br><br><br><br><br><br><br><video controls preload="metadata" style="width:100%;max-width:640px;height:auto;" title="MAT10M04L05VIDSimilarityProofEx1" src="https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1/MAT10M04L05VIDSimilarityProofEx1.mp4">Your browser cannot play this video.</video><br>In order to prove <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadF5CVCWZ5wFneUFa%2BXR1UHRaN7lg0ekJY%2BiCX2QEAg5o4I6AAAAA%3D" alt="triangle J H K tilde triangle G H I" loading="lazy">, we need to identify the ratios we need to find of corresponding sides that we will need to show are equal. We can assume that J corresponds to G, H to H, and K to I from the similarity statement we are trying to prove. So, we need to check the ratios <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaednoA0kQywPC0odKwRS441CgDzVJH%2BQEOwArfsEBiQAAAA%3D%3D" alt="fraction numerator J H over denominator G H end fraction" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaedvoA0kQywPC0odKwRR44lCgDzVJH%2BQEOwCbWkn3iQAAAA%3D%3D" alt="fraction numerator K H over denominator I H end fraction" loading="lazy"> to see if they using the same scale. We also will need the included angle to be congruent. The included angle between sides JH and KH is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadF5CVCWZ5wFneEJY%2ByAI7AOdIPvxnAAAA" alt="angle J H K" loading="lazy">. The included angle between sides GH and IH in the larger triangle is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadO5CVCWZ5wFmeEJY%2ByAI7AEqvvx1nAAAA" alt="angle G H I" loading="lazy">. So, we need to show <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaednoA0kQywPC0odKwRS441CgDzMp384WyMnHNNqbkNGeBIzWB%2FnODgCsBx855AAAAA%3D%3D" alt="fraction numerator J H over denominator G H end fraction equals fraction numerator K H over denominator I H end fraction" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadF5CVCWZ5wFneUBZUuYkpTDkW%2Fe5Y9HtCWPogB9oBAKFrA6KnAAAA" alt="angle J H K approximately equal to angle G H I" loading="lazy"> in order to prove the two triangles similar.</p>
+<p>We begin by stating first that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadF5CVCWZ5wFneUBZUuYkpTDkW%2Fe5Y9HtCWPogB9oBAKFrA6KnAAAA" alt="angle J H K approximately equal to angle G H I" loading="lazy"> by the Reflexive Property.</p>
+<p>Next, we can check the ratios. We will check <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaednoA0kQywPC0odKwRS441CgDzVJH%2BQEOwArfsEBiQAAAA%3D%3D" alt="fraction numerator J H over denominator G H end fraction" loading="lazy"> first. Notice that we do not know the length of GH, but we can find the length of it since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsTygLLy7WyBrHw0WS%2B4rDZc1gtdrz7IBXYAmw74ZogAAAA%3D" alt="G H equals G J plus J H" loading="lazy"> by segment addition postulate. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsTygLLy7WyBrHw0WS%2B4rDZc1guP3jw7QyMgM88OSACtswMAFrSh550AAAA%3D" alt="G H equals G J plus J H equals 12" loading="lazy"> and therefore <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaednoA0kQywPC0odKwRS441CgDzMp384WyMlHGJ1nZwIUyAOzDI0gTHyqDeGqjVEV64N8ZwcAWfSRTOQAAAA%3D" alt="fraction numerator J H over denominator G H end fraction equals 4 over 12 equals 1 third" loading="lazy">.</p>
+<p>Now, we will check <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaedvoA0kQywPC0odKwRR44lCgDzVJH%2BQEOwCbWkn3iQAAAA%3D%3D" alt="fraction numerator K H over denominator I H end fraction" loading="lazy">. Again, we do not know the length of IH, but we do know that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaeNvpAEsTygLLy7WyBrHw0WW%2B4rDZc1htdrz7IBXYADWbjAYgAAAA%3D" alt="I H equals I K plus K H" loading="lazy"> by segment addition postulate. So, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaeNvpAEsTygLLy7WyBrHw0WW%2B4rDZc1huP3jw7QyMgMw9FS56dGVwMSaEFRFAf5H47AA549jjGAAAA" alt="I H equals I K plus K H equals 12 plus 6 equals 18" loading="lazy">. Therefore, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaedvoA0kQywPC0odKwRR44lCgDzMp384WyMlHGJ1nZwYUyAOzDC0gTHyqDeGqjVEV64N8ZwcAoiOmg%2BQAAAA%3D" alt="fraction numerator K H over denominator I H end fraction equals 6 over 18 equals 1 third" loading="lazy">.</p>
+<p>Now, that we have all the pieces we need, let's create the two-column proof.</p>
+<table style="border-collapse: collapse; width: 46.309%; height: 230px;" border="1">
+<tbody>
+<tr>
+<td style="width: 49.9664%;"><strong>Statements</strong></td>
+<td style="width: 49.9664%;"><strong>Reasons</strong></td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">1. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadF5CVCWZ5wFneUBZUuYkpTDkW%2Fe5Y9HtCWPogB9oBAKFrA6KnAAAA" alt="angle J H K approximately equal to angle G H I" loading="lazy"></td>
+<td style="width: 49.9664%;">Reflexive Property</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">2. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZeNvpAEsTygLLy7WyBrHwgK8%2FOBMjKA4upKVc4GlhDJTLtEuHa8uCsFLgBaIq98dphBrFDH%2BR6OwAxQmuKxAAAAA%3D%3D" alt="J H equals 4 space a n d space K H equals 6" loading="lazy"></td>
+<td style="width: 49.9664%;">Given</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">3. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsTygrLy7WyBrHwgK8%2FOAsjKA4upKVc4GlhDJTLtEuHa8uCsFLgBaIo94Uq8sdhhaASxRB%2FkfDsA6lYkncUAAAA%3D" alt="G J equals 8 space a n d space I K equals 12" loading="lazy"></td>
+<td style="width: 49.9664%;">Given</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">4. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbuNvpAEsTygLLy7WyBrHw0WS%2B4rDZc1guP3jw7QyMgM88OSACtswMAFrSh550AAAA%3D" alt="G H equals G J plus J H equals 12" loading="lazy"></td>
+<td style="width: 49.9664%;">Segment Addition Postulate</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">5. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaeNvpAEsTygLLy7WyBrHw0WW%2B4rDZc1huP3jw7QyMgMw9FS56dGVwMSaEFRFAf5H47AA549jjGAAAA" alt="I H equals I K plus K H equals 12 plus 6 equals 18" loading="lazy"></td>
+<td style="width: 49.9664%;">Segment Addition Postulate</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">6. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaednoA0kQywPC0odKwRS441CgDzMp384WyMlHGJ1nZwIUyAOzDI0gTHyqDeGqjVEV64N8ZwcAWfSRTOQAAAA%3D" alt="fraction numerator J H over denominator G H end fraction equals 4 over 12 equals 1 third" loading="lazy"></td>
+<td style="width: 49.9664%;">Ratio of Corresponding Sides</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">7. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaedvoA0kQywPC0odKwRR44lCgDzMp384WyMlHGJ1nZwYUyAOzDC0gTHyqDeGqjVEV64N8ZwcAoiOmg%2BQAAAA%3D" alt="fraction numerator K H over denominator I H end fraction equals 6 over 18 equals 1 third" loading="lazy"></td>
+<td style="width: 49.9664%;">Ratio of Corresponding Sides</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">8. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5aUWJyUCqKL8cSGbaednoA0kQywPC0odKwRS441CgDzMp384WyMnHNNqbkNGeBIzWB%2FnODgCsBx855AAAAA%3D%3D" alt="fraction numerator J H over denominator G H end fraction equals fraction numerator K H over denominator I H end fraction" loading="lazy"></td>
+<td style="width: 49.9664%;">Definition of Equality</td>
+</tr>
+<tr>
+<td style="width: 49.9664%;">9. <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadF5CVCWZ5wFneUFa%2BXR1UHRaN7lg0ekJY%2BiCX2QEAg5o4I6AAAAA%3D" alt="triangle J H K tilde triangle G H I" loading="lazy"></td>
+<td style="width: 49.9664%;">SAS Similarity Theorem</td>
+</tr>
+</tbody>
+</table>
+<h4><strong><br>Conclusion</strong></h4>
+<p>In this lesson, we built upon the concept of similar triangles by learning about the Side-Side-Side (SSS) Similarity Theorem and the Side-Angle-Side (SAS) Similarity Theorem. These theorems allow us to determine whether two triangles are similar by comparing their side lengths and, in the case of the SAS theorem, their included angles. With the SSS theorem, all three pairs of corresponding sides must be proportional, while the SAS theorem requires two pairs of sides to be proportional and the included angle to be congruent. By mastering these theorems, you will have more tools for identifying similar triangles and understanding their properties.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What does it mean for two triangles to be similar?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How can the SSS similarity theorem be used to prove that two triangles are similar?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How can the SAS similarity theorem be used to prove that two triangles are similar?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. How are similarity statements written when proving triangles similar using SSS or SAS similarity theorems?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">4.04 &middot; Proving SSS and SAS Similarity</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

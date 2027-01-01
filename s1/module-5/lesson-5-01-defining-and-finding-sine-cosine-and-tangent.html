@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 5.01 Defining and Finding Sine, Cosine, and Tangent</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q2 &middot; Module 5</div>
+        <div style="font-size: 13px; color: #666;">Trigonometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">5.01</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Trigonometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">5.01</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Defining and Finding Sine, Cosine, and Tangent</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Adjacent Side</strong>: The side of a right triangle that forms one of the acute angles and is not the hypotenuse.</p>
+<p><strong>Angle</strong>: A figure formed by two rays that share a common endpoint, measured in degrees.</p>
+<p><strong>Complementary Angles</strong>: Two angles whose measures add up to <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaWBjb6QMomN99OTbnCycAayM23AxJANXYAgJmUllIAAAA%3D" alt="90 degree" loading="lazy">.</p>
+<p><strong>Cosine (cos)</strong>: A trigonometric ratio defined as the length of the adjacent side divided by the hypotenuse in a right triangle.</p>
+<p><strong>Hypotenuse</strong>: The longest side of a right triangle, located opposite the right angle.</p>
+<p><strong>Leg</strong>: Either of the two sides in a right triangle that form the right angle.</p>
+<p><strong>Opposite Side</strong>: The side of a right triangle directly across from the angle of interest.</p>
+<p><strong>Ratio</strong>: A comparison of two quantities, often expressed as a fraction.</p>
+<p><strong>Right Triangle</strong>: A triangle that has one angle measuring <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXaWBjb6QMomN99OTbnCycAayM23AxJANXYAgJmUllIAAAA%3D" alt="90 degree" loading="lazy">.</p>
+<p><strong>Sine (sin)</strong>: A trigonometric ratio defined as the length of the opposite side divided by the hypotenuse in a right triangle.</p>
+<p><strong>Tangent (tan)</strong>: A trigonometric ratio defined as the length of the opposite side divided by the adjacent side in a right triangle.</p>
+<p><strong>Trigonometric Ratio</strong>: A ratio of the lengths of two sides of a right triangle, commonly sine, cosine, or tangent.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore the foundational concepts of trigonometric ratios in right triangles. You will learn how to identify the sides of a right triangle in relation to an angle and use these to define the trigonometric ratios: sine, cosine, and tangent. By the end of the lesson, you'll also discover a fascinating relationship between the sine and cosine of the acute angles in a right triangle. While we won't solve triangles just yet, this lesson will prepare you with the tools needed to approach those problems in the future.</p>
+<h4><br><span style="color: #843fa1;"><strong>Parts of a Right Triangle and Trigonometric Ratios</strong></span></h4>
+<p>To understand trigonometric ratios, let's begin by breaking down a right triangle into its parts. A <strong>right triangle</strong> has three sides:</p>
+<ul>
+<li><strong>Hypotenuse</strong>: The longest side of the triangle, opposite the right angle.</li>
+<li><strong>Opposite Side</strong>: The side directly opposite the angle of interest.</li>
+<li><strong>Adjacent Side</strong>: The side that touches the angle of interest but is not the hypotenuse.</li>
+</ul>
+<p>Below is a labeled diagram of a right triangle:</p>
+<p><img id="537201" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L01MGRightTriangle.png" alt="MAT10M05L01MGRightTriangle.png" width="449" height="444" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/537201" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #843fa1;"><strong><br><br>Defining Trigonometric Ratios</strong></span></h4>
+<p>Trigonometric ratios compare the lengths of two sides of a right triangle relative to an acute angle. These ratios are defined as follows, where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">:</p>
+<ol>
+<li>
+<p><strong>Sine (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mop">sin</span></span></span></span>)</strong>: The ratio of the length of the opposite side to the hypotenuse.<br><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUsqKZcYexkYQ2R0EfI5NvZArn5IMVFiclAqii%2FHKwhH2pGpl0BFhZCthjOyoSzSuCsVJiFEGNhhmfAFVTiNRzDICDOg7NKsTgC1UJ9qK%2F0QeFoBwCqPbtcTgEAAA%3D%3D" alt="sin open parentheses theta close parentheses equals fraction numerator o p p o s i t e over denominator h y p o t e n u s e end fraction" loading="lazy"><br><br></p>
+</li>
+<li>
+<p><strong>Cosine (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mop">cos</span></span></span></span>)</strong>: The ratio of the length of the adjacent side to the hypotenuse.<br><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWQQQ6DIBBFr9LYpEsnjRttkUXX9RAEabEpYIAGe%2Fsi4piYdMO84f%2F5EyCKeXmY1Fu7tpDejxeAEEIZqtLYJ5ybpoYuWtLR3QtK1EC5cQRiJeohNBd9ujwdp%2BpWXxcBNsXQNrZmNlvGY7EmpAGWMwbaI72QNpUjCSSN5NeFS%2BwaLtHwRRqRzH78T%2FgHye19eSHkV8H8j%2FQHS%2BDjR04BAAA%3D" alt="cos open parentheses theta close parentheses equals fraction numerator a d j a c e n t over denominator h y p o t e n u s e end fraction" loading="lazy"><br><br></p>
+</li>
+<li><strong>Tangent (<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mop">tan</span></span></span></span>)</strong>: The ratio of the length of the opposite side to the adjacent side.<br><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAG2QQQ6DIBBFr9LYpEsnjRu1yKLregiCWGkKGCTB4xcRh8R0AfPg%2F%2FkTIIq56bKqr166YnJubgG896WvSmPfcG%2BaGvpgiVv%2FKihRkjqmCYRK1Cg0F0O8vF3X6lk%2FdgGyYmgXjmYzW8ZDscbHBpMyJJ3%2FUFYXJInkkMQxcI89whkaBqQPUlb5OSgsfR6TwiG9ALY%2Foz%2BPc3y4OgEAAA%3D%3D" alt="tan open parentheses theta close parentheses equals fraction numerator o p p o s i t e over denominator a d j a c e n t end fraction" loading="lazy"></li>
+</ol>
+<h4><span style="color: #843fa1;"><strong><br><br>Identifying Sides and Calculating Ratios</strong></span></h4>
+<p>Given any right triangle, follow these steps to determine the sides and calculate trigonometric ratios for a specific angle:</p>
+<ol>
+<li>Identify the <strong>angle of interest</strong>.</li>
+<li>Label the <strong>opposite</strong>, <strong>adjacent</strong>, and <strong>hypotenuse</strong> sides relative to the chosen angle.</li>
+<li>Use the definitions of sine, cosine, and tangent to find the ratios.</li>
+</ol>
+<h4><span style="color: #e67e23;"><br>Example Triangle:</span></h4>
+<p>Find the sine, cosine, and tangent ratios for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVaQckgIrsAGE%2Bcz9TAAAA" alt="angle B" loading="lazy">.</p>
+<p><img id="537289" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L01IMGExample1.png" alt="MAT10M05L01IMGExample1.png" width="357" height="263" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/537289" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>Hypotenuse = 10 units</li>
+<li>Adjacent side = 8 units</li>
+<li>Opposite side = 6 units</li>
+<li>Trig ratios for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVaQckgIrsAGE%2Bcz9TAAAA" alt="angle B" loading="lazy">
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAH2QwQrCMAyGX0V20sviEMRJl4Nn9xBD1BVsM9qO6tsbu7YiGx6afPz9%2BdtEqM71q6d6aNsUvXPDEcB7X%2FpdSeYOVV0foGVLKO25QKEkWqkFcBeKcM1EQT1lbRM1wibSzXQXboZ8sFK0ShwW6HtrM8lMLtN1IoixKbzPhtff8FkQH51pXPjE74OQppqNqXHPgg5UbSdMbvgsHN%2FeM7gZdwEAAA%3D%3D" alt="sin left parenthesis B right parenthesis equals fraction numerator o p p o s i t e over denominator h y p o t e n u s e end fraction equals 6 over 10" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWQzw7CIAyHX8XspJfVxctmWA%2Be3UMQ%2FMOM0IVh0LcXGavJjBf65cdHmyKM9Hr1NHc7toX2ftgDhBDKsCvJXaFqmhq6qKSjOxYoTI%2BKRgGxCkO4jkQpPXC2yRlhm%2BnipIrFUUiqzGqPJ6Yb0%2FdWMZ2ZLJOfCHLbublm4cU0MNHy%2BZ%2FmD6Zx6eWBMG%2F1s6bFOgY2UbWdcLbh8%2BH4BsveoFR3AQAA" alt="cos left parenthesis B right parenthesis equals fraction numerator a d j a c e n t over denominator h y p o t e n u s e end fraction equals 8 over 10" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAG2Q3QrCMAyFX0V2pTcLIsgmXS68dg9R5s8qthlboT6%2BsWszmF4k%2BTg5nJIqq32%2FeduXm5qi9344AYQQynAoaXzAvq4raNkSW3spUFmDXjsFPJUl3DJRVM%2Bi7ZJG2CS6j7rjMVKIVkpWg8MfWraTkBHyQreZIMXmcC2Gq9BTaNl26yAut34mhUO%2B4Ockh0cWXKRqpmyG79%2FiB3UZY2piAQAA" alt="tan left parenthesis B right parenthesis equals fraction numerator o p p o s i t e over denominator a d j a c e n t end fraction equals 6 over 8" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<h4><br><span style="color: #e67e23;">Example 1</span></h4>
+<p>Find the exact measures of sine, cosine, and tangent for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">.</p>
+<p><img id="537441" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L01IMGExample3.png" alt="MAT10M05L01IMGExample3.png" width="313" height="391" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/537441" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>Begin by identifying the hypotenuse, adjacent, and opposite side for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">.</li>
+<li>They hypotenuse is always the side opposite the right angle or the longest side.</li>
+<li>Hypotenuse = 41</li>
+<li>The Opposite side is across from <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">.</li>
+<li>Opposite Side = 40</li>
+<li>The adjacent side is next to <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">.</li>
+<li>Adjacent Side = 9</li>
+<li>Now, we fill in the values for the three trig ratios.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAH2QQQ7CIBBFr2Jq4rJjUxetUhau7SGaikIi0AAN9fZSEBrTxgXMY%2BbzhwHxztDdxF9CNxk1ZjgDWGtzW%2BZSPaGo6wpaJ%2FFbe8sw4gxrJhC4iPiDiJ7cffKwn8prdQkFWCoSN%2B4oZ7HqeheUtP6C%2FHowPGzQUtWJWCKTiMSGwTaa0yR4%2FzVfGbklEo0bj%2FhtCHGq1ZgCn44uIwIWAaMc5m%2FHH3HMbZ99AQAA" alt="sin open parentheses theta close parentheses equals fraction numerator o p p o s i t e over denominator h y p o t e n u s e end fraction equals 40 over 41" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAHWQwQ6CMAyGX8Vg4pGG4AF07MBZHmIZKBi3ETYzfHvHxkqC8bJ%2Bbf%2F%2BTUcEM%2F1hFi%2Bpq6Q3ZrwAWGtTm6dqekBWlgU0TuKf5pZQIgbKlSbgIhH3TvKu9cXTcc7r4hoasHUUrVyqFvHEuAuTsn6ArR4DbZGeSFuXI3VIEsnEhcE2mvco%2BCCNSGo%2F%2Fsf8jaT3unUhxKt%2BzpS0dAXp6ZwFjGpYfp1%2BAZON7AZ8AQAA" alt="cos open parentheses theta close parentheses equals fraction numerator a d j a c e n t over denominator h y p o t e n u s e end fraction equals 9 over 41" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAG2QQQ7CIBBFr2Jq4rJjUxetUhau7SEIRYsRaCgJPb4UCiTVBcyD%2F%2FmTAQlixsMiPnLuitGY6QpgrS1tXSr9gqptG%2BidxW%2F9o8BIcGyIROAqEk8mKRv85em41PfmFgTIisKdO6rVrAl1RSvrH6gtg%2BPpD2V1TsQTmUQsNgyxMZwkw5DonSirdB%2Fklty32cIhTvAzksSXs7uRHttA0Q3rD%2BMv4hrbFmgBAAA%3D" alt="tan open parentheses theta close parentheses equals fraction numerator o p p o s i t e over denominator a d j a c e n t end fraction equals 40 over 9" loading="lazy"></li>
+</ul>
+<h4><br><span style="color: #e67e23;"><br><br>Example 2</span></h4>
+<p>Find the approximate measures of sine, cosine, and tangent for <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZqyhXGThbWNvpANpAAytgBAASf%2Fv9IAAAA" alt="theta" loading="lazy">, round to the nearest hundredth.</p>
+<p><img id="537442" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L01IMGExample2.png" alt="MAT10M05L01IMGExample2.png" width="309" height="376" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/537442" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>We will begin by identifying the opposite, adjacent and hypotenuse. In this one, we will also be calculating and rounding off the ratios to approximate the sine, cosine, and tangent.</li>
+<li>Notice where the angle of interest is in this one.</li>
+<li>The side opposite is EF.</li>
+<li>Opposite = 5</li>
+<li>The side adjacent is DE.</li>
+<li>Adjacent = 12</li>
+<li>The hypotenuse is DF.</li>
+<li>Hypotenuse = 13</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEVO0Q6CMAz8FYOJj6swSYaOPvAMH0EQhcStBpaMz7cU0Zfe9e56qXVtGA6Le%2Fm5TIYQ3leAGKOKWtH0hLQoDDQckdHUCVo34jx6C4zWPXrf9XcRT8dFV%2Ba2GfB3CEteaQ1PbcfgMWfBC0v1RmE3ae3JsosUkWTO3zSh%2Bmna5Psh%2F4Uf62swbsYAAAA%3D" alt="sin open parentheses theta close parentheses equals 5 over 13 almost equal to 0.385" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAEVOQQ6CMBD8isHEY1daD1TLHjzDI0hFMbFdAk3K81laxcvO7MzsZI3rwnBY3MfPdTGEMF4BYowiKkHTC0qtK2g5kkbbFGjcGy3NBhiNe%2Fbe9o8kno6Lule3bMDfIax5pS08dZbBYylZ8ZmqTOHn0lYk5SU1Ucqcv2lCsWta7of8GK7XsLmQxwAAAA%3D%3D" alt="cos open parentheses theta close parentheses equals 12 over 13 almost equal to 0.923" loading="lazy"><br><br></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXYliXk2%2BkDaJjctNS85NQUsqKZcYexkYQ2R0EfI5NvZArn5IMVFiclAKs%2FOFCiQB2YZGkGY%2BjBJhOo8OwOosnw7PbiYiaE5TAfQQXYAZs%2Bw8L8AAAA%3D" alt="tan open parentheses theta close parentheses equals 5 over 12 equals 0.417" loading="lazy"></li>
+</ul>
+<h4><span style="color: #843fa1;"><br><br>Exploring the Relationship <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUsmAgR0keI5dvZArn5YNnk%2FGJMLUnoWvRBrrEDALziigeUAAAA" alt="sin open parentheses a close parentheses equals cos open parentheses b close parentheses" loading="lazy"></span></h4>
+<p>In any right triangle, the two acute angles, <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">a</span></span></span></span> and <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mord mathnormal">b</span></span></span></span>, are complementary (<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3304byMoHiyXBxWyhYnl2lgZAZh5YUE25wsnAGiKjD7LTDgADtFykegAAAA%3D%3D" alt="a plus b equals 90 degree" loading="lazy">).</p>
+<p>This creates a unique relationship between sine and cosine <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUsmAgR0keI5dvZArn5YNnk%2FGJMLUnoWvRBrrEDALziigeUAAAA" alt="sin open parentheses a close parentheses equals cos open parentheses b close parentheses" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQUsmAgR0keI5dvZArn5YNnizDxMLUnoWvRBrrEDADDXybKUAAAA" alt="cos open parentheses a close parentheses equals sin open parentheses b close parentheses" loading="lazy">.</p>
+<h4><span style="color: #e67e23;">Example:</span></h4>
+<p><img id="537449" style="float: left;" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M05L01IMGCosSinRelationship.png" alt="MAT10M05L01IMGCosSinRelationship.png" width="635" height="351" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/537449" data-api-returntype="File" loading="lazy"></p>
+<h4><span style="color: #e03e2d;">Solution</span></h4>
+<ul>
+<li>In this example, let's look at the sine and cosine of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadI5CVaQckgIrsAK9SuYJTAAAA" alt="angle A" loading="lazy">&nbsp;and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadE5CVaQckgIrsAGE%2Bcz9TAAAA" alt="angle B" loading="lazy">.</li>
+<li>According to the property, we expect that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUs6AgR0keI5dvZArn5YNnk%2FGJMLU7oWvRBrrEDABWn8oCUAAAA" alt="sin open parentheses A close parentheses equals cos open parentheses B close parentheses" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQUs6AgR0keI5dvZArn5YNnizDxMLU7oWvRBrrEDAJmSsTWUAAAA" alt="cos open parentheses A close parentheses equals sin open parentheses B close parentheses" loading="lazy">.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUs6AgR0keI5dvZArn5IGVFiclAKs%2FO0BQokgdhmkOY%2BlBZfZBL7ACYiIDZkAAAAA%3D%3D" alt="sin open parentheses A close parentheses equals 15 over 17" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQUs6AQR0keI5dvZArn5IGVFiclAKs%2FO0BQokgdhmkOY%2BlBZfZBL7ABhgujrkAAAAA%3D%3D" alt="cos open parentheses B close parentheses equals 15 over 17" loading="lazy"></li>
+<li>We see using their ratios that they are equal.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQUs6AgR0keI5dvZArn5IGVFiclAKs%2FOAiiQB2YZmkOY%2BlBJfZBD7ADQNZX3jwAAAA%3D%3D" alt="cos open parentheses A close parentheses equals 8 over 17" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUs6AQR0keI5dvZArn5IGVFiclAKs%2FOAiiQB2YZmkOY%2BlBJfZBD7AD8L%2FNHjwAAAA%3D%3D" alt="sin open parentheses B close parentheses equals 8 over 17" loading="lazy"></li>
+<li>These are also equal.</li>
+<li>This allows us to find one if we at least know the ratio of the other.</li>
+</ul>
+<h4><br><br><br><br><br><br><span style="color: #e67e23;">Example 3</span></h4>
+<p>In <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqadK5CVCWa5wVkuEJY%2ByAI7AHo7F61nAAAA" alt="triangle E F D" loading="lazy"> where <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5NbqadG5CVaQckgIrsAPdUyv9TAAAA" alt="angle F" loading="lazy"> is the right angle and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQUs6AoR0keI5dvZArn5IGVFiclAKs%2FOHCiQB2YZmUKY%2BlBJfZBD7ABeQl%2BTjwAAAA%3D%3D" alt="cos open parentheses E close parentheses equals 7 over 25" loading="lazy">, find the exact value of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUs6AIR0oeL6YOMtgMAjZsD0WEAAAA%3D" alt="sin open parentheses D close parentheses" loading="lazy">.</p>
+<h4><span style="color: #e03e2d;">Solution:</span></h4>
+<p style="text-align: left;">Using the sine and cosine relationship, we can find the sine of D which will be equal to the cosine of E.</p>
+<p style="text-align: left;">Since we are given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbJ%2BcU2%2BkDaJjctNS85NQUs6AoR0keI5dvZArn5IGVFiclAKs%2FOHCiQB2YZmUKY%2BlBJfZBD7ABeQl%2BTjwAAAA%3D%3D" alt="cos open parentheses E close parentheses equals 7 over 25" loading="lazy">, then we know <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUs6AIR0keI5dvZArn5IGVFiclAKs%2FOHCiQB2YZmUKY%2BlBJfZBD7ADLpkJSjwAAAA%3D%3D" alt="sin open parentheses D close parentheses equals 7 over 25" loading="lazy">.</p>
+<h4><span style="color: #843fa1;"><strong><br><br>Calculating Trigonometric Ratios for a Given Angle Measure</strong></span></h4>
+<h4><strong>Use a Scientific Calculator</strong></h4>
+<ol>
+<li>
+<p><strong>Set the Calculator to the Correct Mode</strong><br>Ensure your calculator is in <strong>degree mode</strong> (not radians) if the angle is given in degrees. Look for a "DEG" or "RAD" indicator and switch to "DEG" if needed.</p>
+</li>
+<li>
+<p><strong>Input the Angle and Use the Functions</strong></p>
+<ul>
+<li>For <strong>sine</strong>, press the s<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mop">in</span></span></span></span> button, then enter the angle.</li>
+<li>For <strong>cosine</strong>, press the c<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mop">os</span></span></span></span> button, then enter the angle.</li>
+<li>For <strong>tangent</strong>, press the <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mop">tan</span></span></span></span> button, then enter the angle.</li>
+</ul>
+</li>
+<li>
+<p><strong>Read the Approximation</strong><br>The calculator will display the approximate value of the ratio. Be careful to write down all digits if required for accuracy!</p>
+</li>
+</ol>
+<h4><span style="color: #e67e23;"><br>Example 4</span></h4>
+<p>Calculate the approximate value of sine, cosine, and tangent for the angle measure <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXamRjb6QMomN99OTbnCycAayM23AxJANXYAycRNbFIAAAA%3D" alt="52 degree" loading="lazy">. Round to the nearest hundredth.</p>
+<h4><span style="color: #e03e2d;">Solution:</span></h4>
+<p>Use the calculator to find <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQXIKMovB5J5dqZGQJk8IDPfTk25wsnAGsjNtwMSYAX6CA35djoQKYhKR5hKoLHJ%2BcW0ND4RanimXR6clQJlYSguSaTYq%2FqgILYDAPcBtKdpAQAA" alt="sin open parentheses 52 degree close parentheses comma space cos open parentheses 52 degree close parentheses comma space a n d space tan open parentheses 52 degree close parentheses" loading="lazy">.</p>
+<ul>
+<li>sin(52) = 0.79</li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-7.png" alt="image.png" width="434" height="84" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538738" data-api-returntype="File" loading="lazy"></li>
+<li>cos(52) = 0.62</li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-34d573fc-59ff-4476-a6d9-650f034762f3.png" alt="image.png" width="439" height="80" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538739" data-api-returntype="File" loading="lazy"></li>
+<li>tan(52) = 1.28</li>
+<li><img src="https://optimaondemand.github.io/hs-geometry-honors/media/image-d7d34f9c-083d-4b4b-96fb-44415a041aca.png" alt="image.png" width="437" height="81" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/538740" data-api-returntype="File" loading="lazy"></li>
+</ul>
+<h4><br><br>Conclusion</h4>
+<p>Trigonometric ratios provide a powerful way to describe the relationships between angles and sides in right triangles. By identifying the opposite, adjacent, and hypotenuse sides, we can calculate sine, cosine, and tangent for any acute angle. Additionally, the complementary nature of a triangle's acute angles reveals the elegant relationship <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="mop">sin</span><span class="mopen">(</span><span class="mord mathnormal">a</span><span class="mclose">)</span><span class="mrel">=</span></span><span class="base"><span class="mop">cos</span><span class="mopen">(</span><span class="mord mathnormal">b</span><span class="mclose">)</span></span></span></span>. Mastering these concepts will prepare you for solving right triangles and applying trigonometry to real-world problems in future lessons.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <p>1. What are sine, cosine, and tangent, and how are they defined in a right triangle?</p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">2. How can we identify the opposite, adjacent, and hypotenuse sides relative to a given angle?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">3. How do we calculate the sine, cosine, and tangent ratios for a given right triangle?</span></p>
+<p><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">4. Why is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXbFmXk2%2BkDaJjctNS85NQUsmAgR0keI5dvZArn5YNnk%2FGJMLUnoWvRBrrEDALziigeUAAAA" alt="sin open parentheses a close parentheses equals cos open parentheses b close parentheses" loading="lazy"> </span><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">true for the acute angles of a right triangle?</span></p>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 2 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">5.01 &middot; Defining and Finding Sine, Cosine, and Tangent</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>

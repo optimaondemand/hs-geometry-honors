@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson 1.08 Parallel Lines and a Transversal</title>
+<style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
+<script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body>
+<div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
+    <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 10px;">
+        <div style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width: 50px; height: 40px; object-fit: contain;" /></div>
+        <div>
+            <div style="font-size: 28px; color: #ffffff; line-height: 1.2;">Optima Academy Online</div>
+            <div style="font-size: 12px; color: #55c8e8;">An Education Experience Company</div>
+        </div>
+    </div>
+    <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">GEOMETRY</div>
+</div>
+
+<div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Quarter / Module</div>
+        <div style="font-size: 18px; color: #0e1c42;">Q1 &middot; Module 1</div>
+        <div style="font-size: 13px; color: #666;">Introduction to Geometry</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Lesson</div>
+        <div style="font-size: 18px; color: #0e1c42;">1.08</div>
+    </div>
+    <div style="flex: 1; min-width: 150px; padding: 12px 16px;">
+        <div style="font-size: 11px; color: #6b7a99; margin-bottom: 4px;">Module Theme</div>
+        <div style="font-size: 16px; color: #0e1c42;">Introduction to Geometry</div>
+    </div>
+</div>
+
+<div style="padding: 24px 34px;">
+
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+
+<div style="background: #EEF1F8; border-left: 5px solid #0E1C42; border-radius: 7px; padding: 18px 22px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #0e1c42; margin-bottom: 8px;">1.08</div>
+    <div style="font-size: 22px; color: #0e1c42; margin-bottom: 6px;">Parallel Lines and a Transversal</div>
+    <div style="font-size: 15px; color: #666;">Lesson</div>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128218; VOCABULARY</div>
+    <p><strong>Alternate Exterior Angles</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Angles that lie outside two parallel lines and on opposite sides of a transversal. These angles are congruent when the lines are parallel.</span></p>
+<p><strong>Alternate Interior Angles</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Angles that lie between two parallel lines and on opposite sides of a transversal. These angles are congruent when the lines are parallel.</span></p>
+<p><strong>Consecutive Interior Angles</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Also known as same-side interior angles, these angles lie between two parallel lines and on the same side of a transversal. These angles are supplementary when the lines are parallel.</span></p>
+<p><strong>Corresponding Angles</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Angles that occupy the same relative position at each intersection where a transversal crosses two lines. These angles are congruent when the lines are parallel.</span></p>
+<p><strong>Intersect</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> When two lines or geometric figures cross each other at one or more points.</span></p>
+<p><strong>Intersection</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> The point or set of points where two or more geometric figures intersect.</span></p>
+<p><strong>Line</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A straight path that extends infinitely in both directions with no thickness. It is defined by two points.</span></p>
+<p><strong>Parallel Lines <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkam1jb6QA6QAErZAQD6bi57SQAAAA%3D%3D" alt="parallel to" loading="lazy"></strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> Two lines that are always the same distance apart and never intersect.</span></p>
+<p><strong>Point</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A location in space with no size or dimension, represented by a dot and usually labeled with a capital letter.</span></p>
+<p><strong>Transversal</strong><strong style="color: var(--ic-brand-font-color-dark); font-size: 1rem;">:</strong><span style="color: var(--ic-brand-font-color-dark); font-size: 1rem;"> A line that intersects two or more lines at distinct points.</span></p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#128161; EXPLORING THE MATH</div>
+    <p>In today's lesson, we will explore the fascinating world of parallel lines cut by a transversal. This geometric concept involves understanding the relationships between the angles formed when a transversal intersects two parallel lines. By the end of this lesson, you will be able to identify and describe various angles, use angle relationships to find unknown measures and apply these concepts to solve real-world problems.</p>
+<h4><span style="color: #e67e23;"><strong><br>Key Concepts and Definitions</strong></span></h4>
+<ol>
+<li>
+<p><strong>Parallel Lines</strong></p>
+<ul>
+<li><strong>Definition:</strong> Two lines that are always the same distance apart and never intersect.</li>
+<li><strong>Notation:</strong> If line <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY5NvpAEkgAxewAeBEmcUIAAAA%3D" alt="l" loading="lazy"> is parallel to line <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpAEkgAxewA%2FciwrEIAAAA%3D" alt="m" loading="lazy">, it is denoted as <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY5NvpA0iY3305NucLIyMjUGiiQD5bKhUjpg4y1AwD7j7M9XQAAAA%3D%3D" alt="l parallel to m" loading="lazy">.</li>
+</ul>
+</li>
+<li>
+<p><strong>Transversal</strong></p>
+<ul>
+<li><strong>Definition:</strong> A line that intersects two or more lines at distinct points.</li>
+<li><strong>Example:</strong> Line <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXZ5NvpAEkgAxewAM6R6EUIAAAA%3D" alt="n" loading="lazy"> intersecting lines&nbsp;<img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY5NvpAEkgAxewAeBEmcUIAAAA%3D" alt="l" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpAEkgAxewA%2FciwrEIAAAA%3D" alt="m" loading="lazy">.</li>
+</ul>
+</li>
+<li>
+<p><strong>Angles Formed by a Transversal</strong></p>
+<ul>
+<li><strong>Corresponding Angles</strong></li>
+<li><strong>Alternate Interior Angles</strong></li>
+<li><strong>Alternate Exterior Angles</strong></li>
+<li><strong>Consecutive (or Same-Side) Interior Angles</strong></li>
+</ul>
+</li>
+</ol>
+<h4><strong><span style="color: #e67e23;"><br>Postulates and Theorems for Angles Formed by a Transversal</span></strong></h4>
+<ol>
+<li>
+<p><strong>Corresponding Angles Postulate</strong></p>
+<ul>
+<li><strong>Postulate:</strong> If two parallel lines are cut by a transversal, then each pair of corresponding angles is congruent.</li>
+<li><strong>Example:</strong> In the image below, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY5NvpA0iY3305NucLIyMjUGiiQD5bKhUjpg4y1AwD7j7M9XQAAAA%3D%3D" alt="l parallel to m" loading="lazy"> and line <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> is a transversal then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dEZCVh5AyMYVJYVFrBlerg6zI0QCPHmMSzDcnw3xDEsw3JWR%2Bpl0ikJUJZuXBWSlQFmHHmJDgGAuIWn1QLNoBAD%2BHtYDMAQAA" alt="angle 2 approximately equal to angle 6 comma space angle 3 approximately equal to angle 7 comma space angle 1 approximately equal to angle 5 comma space a n d space angle 4 approximately equal to angle 8" loading="lazy"></li>
+</ul>
+</li>
+<li>
+<p><strong>Alternate Interior Angles Theorem</strong></p>
+<ul>
+<li><strong>Theorem:</strong> If two parallel lines are cut by a transversal, then each pair of alternate interior angles is congruent.</li>
+<li><strong>Example:</strong>&nbsp;In the image below, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY5NvpA0iY3305NucLIyMjUGiiQD5bKhUjpg4y1AwD7j7M9XQAAAA%3D%3D" alt="l parallel to m" loading="lazy"> and line <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> is a transversal then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dMZCVh5AyMYVJYVFriqzWES6RaZcIZGWCWXlwVgqUhaYYi7EmJDjBDKJWH%2BR3OwDhj1dOAgEAAA%3D%3D" alt="angle 3 approximately equal to angle 5 space a n d space angle 4 approximately equal to angle 6" loading="lazy">.</li>
+</ul>
+</li>
+<li>
+<p><strong>Alternate Exterior Angles Theorem</strong></p>
+<ul>
+<li><strong>Theorem:</strong> If two parallel lines are cut by a transversal, then each pair of alternate exterior angles is congruent.</li>
+<li><strong>Example:</strong>&nbsp;In the image below, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY5NvpA0iY3305NucLIyMjUGiiQD5bKhUjpg4y1AwD7j7M9XQAAAA%3D%3D" alt="l parallel to m" loading="lazy"> and line <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> is a transversal then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dIZCVh5AyMYVJYVFrjqzWES6RaZcIZGWCWXlwVgqUhaYYi7FGJDjBAqJWH%2BR3OwAeWYv7AgEAAA%3D%3D" alt="angle 1 approximately equal to angle 7 space a n d space angle 2 approximately equal to angle 8" loading="lazy">.</li>
+</ul>
+</li>
+<li>
+<p><strong>Consecutive Interior Angles Theorem</strong></p>
+<ul>
+<li><strong>Theorem:</strong> If two parallel lines are cut by a transversal, then each pair of consecutive interior angles is supplementary.</li>
+<li><strong>Example:</strong>&nbsp;In the image below, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY5NvpA0iY3305NucLIyMjUGiiQD5bKhUjpg4y1AwD7j7M9XQAAAA%3D%3D" alt="l parallel to m" loading="lazy"> and line <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> is a transversal then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMGsvLAUtpQMbzKzeDKbeFihhYGcFGgBieYcn2QU%2B0AibZCNLEAAAA%3D" alt="m angle 3 plus m angle 6 equals 180 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMBsvLAUtpQMbzKTeHKbeFihhYGcFGgBieYcn2QU%2B0A7ecZ8LEAAAA%3D" alt="m angle 4 plus m angle 5 equals 180 degree" loading="lazy">.</li>
+</ul>
+</li>
+</ol>
+<p><img id="381708" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L08IMGParallelLinesEx.png" alt="MAT10M01L08IMGParallelLinesEx.png" width="434" height="359" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/381708" data-api-returntype="File" loading="lazy"></p>
+<p>** Note the arrow symbol on the lines&nbsp;<em>l</em> and&nbsp;<em>m</em> close to the letters labeling the lines. The symbols indicate that the lines are parallel.</p>
+<p>If you are not explicitly told the lines are parallel in a given statement, these symbols are another way to determine if the lines are parallel. If you are not told and there are no symbols, never assume lines are parallel.</p>
+<p><br>Now, let's look at another image and some examples of naming a particular angle type for a given angle.</p>
+<h4><span style="color: #b96ad9;">Example 1</span></h4>
+<p><span style="color: #000000;">Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXY5NvpA0iY3305NucLIyMjUGiiQD5bKhUjpg4y1AwD7j7M9XQAAAA%3D%3D" alt="l parallel to m" loading="lazy"> and line <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpAEkgAxewABnEKNkIAAAA%3D" alt="a" loading="lazy"> is a transversal.</span></p>
+<p><img id="381709" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L08IMGParallelLinesEx1.png" alt="MAT10M01L08IMGParallelLinesEx1.png" width="439" height="261" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/381709" data-api-returntype="File" loading="lazy"></p>
+<p><span style="color: #000000;">Which angle is an alternate interior angle with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dEZCVZwckgIrsADYg53pTAAAA" alt="angle 2" loading="lazy">?</span></p>
+<ul>
+<li><span style="color: #000000;">Alternate is the opposite side and interior is inside or between the parallel lines. The angle opposite inside of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dEZCVZwckgIrsADYg53pTAAAA" alt="angle 2" loading="lazy"> is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dGZCVZwckgIrsAKBKXrpTAAAA" alt="angle 6" loading="lazy">.</span></li>
+</ul>
+<p><span style="color: #000000;">Which angle is a corresponding angle to <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dMZCVZwckgIrsALP5cadTAAAA" alt="angle 3" loading="lazy">?</span></p>
+<ul>
+<li><span style="color: #000000;">Corresponding is an angle in the same spot. Since <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dMZCVZwckgIrsALP5cadTAAAA" alt="angle 3" loading="lazy"> is below the line and on the left, then <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dIZCVZwckgIrsAPhMLcdTAAAA" alt="angle 1" loading="lazy"> is its corresponding angle.</span></li>
+</ul>
+<p><span style="color: #000000;">Which angle is a consecutive angle to <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dOZCVZwckgIrsACWTyGdTAAAA" alt="angle 7" loading="lazy">?</span></p>
+<ul>
+<li><span style="color: #000000;">Consecutive angles lie on the same side of the transversal inside the parallel lines. So, the consecutive angle to <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dOZCVZwckgIrsACWTyGdTAAAA" alt="angle 7" loading="lazy"> is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dGZCVZwckgIrsAKBKXrpTAAAA" alt="angle 6" loading="lazy">.</span></li>
+</ul>
+<p><span style="color: #000000;">Which angle is an alternate exterior angle with <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dBZCVZwckgIrsABBGuEBTAAAA" alt="angle 8" loading="lazy">?</span></p>
+<ul>
+<li><span style="color: #000000;">Alternate is the opposite side of the transversal and exterior is outside the parallel lines. The angle opposite outside of <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dBZCVZwckgIrsABBGuEBTAAAA" alt="angle 8" loading="lazy"> is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGRkYG1jb6QI5Nbp6dCZCVZwckgIrsAOv%2FAtpTAAAA" alt="angle 4" loading="lazy">.</span></li>
+</ul>
+<h4><span style="color: #b96ad9;"><br>Example 2</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXaJNvpA0iY3305NucLIyMjUGiiQD5ZKgkjpg4y1AwCpCnUfXQAAAA%3D%3D" alt="a parallel to b" loading="lazy"> cut by the transversal&nbsp;<em>h</em> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMBsvLAUrZwMUNjY7goUIMTTLk%2ByG47AFQMNZCCAAAA" alt="m angle 4 equals 133 degree" loading="lazy">.</p>
+<p>Find the measures of the other 7 angles.</p>
+<p><img id="381707" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L08IMGParallelLinesEx2.png" alt="MAT10M01L08IMGParallelLinesEx2.png" width="403" height="337" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/381707" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>To find the measures of the other 7 angles, we can use properties of 2 intersecting lines and angle relationships in parallel lines cut by a transversal.</li>
+<li>We can begin with angles 1, 2, and 3 using vertical angles and linear pairs since lines <em>a</em> and&nbsp;<em>h</em> are intersecting lines.</li>
+<li>Angle 2 is vertical from angle 4. Therefore, their measures are equal.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMCsvLAUrZwMUNjY7goUIMTTLk%2ByG47APBUcT6CAAAA" alt="m angle 2 equals 133 degree" loading="lazy"></li>
+</ul>
+</li>
+<li>Next, we can find the measure of angle 1. It is a linear pair with angle 2. The sum of two angles that form a linear pair is 180 degrees. So, to find the measure of angle 1, we subtract the measure of angle 2 from 180.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMEsvLAUrYIMQsDuKguQtTYGItaE3O4INBsJ5jJ%2BiBn2gEAkwyJ%2Bq0AAAA%3D" alt="m angle 1 equals 180 minus 133 equals 47 degree" loading="lazy"></li>
+</ul>
+</li>
+<li>Last, we can find the measure of angle 3 since it is vertical from angle 1.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMGsvLAUrZwMRNzuCBQvRNMtT7IajsApRFUrYEAAAA%3D" alt="m angle 3 equals 47 degree" loading="lazy"></li>
+</ul>
+</li>
+<li>Now, we can move onto angles 5, 6, 7, and 8 using angle relationships between parallel lines cut by a transversal.</li>
+<li>Angle 5 is an alternate interior angle with angle 3. Therefore, they have equal measures.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMFsvLAUrZwMRNzuCBQvRNMtT7IajsATf9mOIEAAAA%3D" alt="m angle 5 equals 47 degree" loading="lazy"></li>
+</ul>
+</li>
+<li>Angle 6 is an alternate interior with angle 1. So, they also have equal measures.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMDsvLAUrZwMUNjY7goUIMTTLk%2ByG47APc5JkOCAAAA" alt="m angle 6 equals 133 degree" loading="lazy"></li>
+</ul>
+</li>
+<li>Next, angle 7 is corresponding with angle 3. It is also an alternate exterior with angle 1. So, they all have equal measures.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMHsvLAUrZwMROEIFC9E0y1PshqOwAqp6f9gQAAAA%3D%3D" alt="m angle 7 equals 47 degree" loading="lazy"></li>
+</ul>
+</li>
+<li>Finally, angle 8 is corresponding to angle 4 and alternate exterior with angle 2. Thus, they all have equal measures.
+<ul>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIs7MAsvLAUrZwMUNjY7goUIMTTLk%2ByG47AF27zBeCAAAA" alt="m angle 8 equals 133 degree" loading="lazy"></li>
+</ul>
+</li>
+</ul>
+<h4><span style="color: #b96ad9;"><br>Example 3</span></h4>
+<p>Given <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywnC0odK5dupKVcYGVqaWAOF8kHiUJ0QCSMjU6gEuonOcBNdiTNRH%2BQJOwAqrIjBywAAAA%3D%3D" alt="stack A B with left right arrow on top parallel to stack C E with left right arrow on top" loading="lazy"> and cut by a transversal <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdvoA0kQywnKyrdTU65wNLAGcvPtgAREJVjUyNDSBC4OMUgf5AI7ADsxtciIAAAA" alt="stack C B space with left right arrow on top" loading="lazy">, <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhEpl2jnBWc5w5bZQdXl2RpZAZh7MDCeYCfog59gBAEeOpCeVAAAA" alt="m angle A B C equals 29 degree" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2jnDWa5w5bZQdWmpecmpKUBGUX45kMyzMwVK5IEVV8AVa0MV59lZGkKk9SHq9RH6wS5wgtmvD%2FKMHQCcZd050wAAAA%3D%3D" alt="m angle F C E equals open parentheses 5 x plus 91 close parentheses degree" loading="lazy">.</p>
+<p>Find the value x, then find <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2jnDWa4Qlj7IKjsAHoHib3EAAAA%3D" alt="m angle F C E" loading="lazy"> and <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2jnDWe4Qlj7IKjsAVTS%2BD3EAAAA%3D" alt="m angle F C G" loading="lazy">. Be sure to include the appropriate units in the final answers.</p>
+<p>&nbsp;</p>
+<p><img id="382776" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L08IMGParallelLinesEx3.png" alt="MAT10M01L08IMGParallelLinesEx3.png" width="448" height="241" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/382776" data-api-returntype="File" loading="lazy"></p>
+<ul>
+<li>To begin, we can use alternate interior angles to identify that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5ZyhUpl2jnDWU5w5bZQdXl2RpZAZh7MDCeYCfog59gBANdZRyOVAAAA" alt="m angle E C B equals 29 degree" loading="lazy">.</li>
+<li>This allows us to state that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2jnDWe5w5bZQdXl2RpZAZh7MDCeYCfog59gBAI5CkliVAAAA" alt="m angle F C G equals 29 degree" loading="lazy"> since it is a vertical angle with angle ECB.</li>
+<li>Next, we can set up an equation with angles GCF and FCE since they are a linear pair.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2jnDWe5w5dpwdSQa4QpXbgtVl2dnaGEAZOfBDHGCGwHmOuLlGhlaGhGnPM%2FOyBKXNTDvpKXmJaemABlF%2BeVgLaZQHZl2FRh%2Bz7OzNIRI60PU6yP0Y9hA2Lf6oAi0AwAQ5GcExwEAAA%3D%3D" alt="m angle F C G plus m angle F C E equals 180 degree space space rightwards arrow space space 29 degree plus open parentheses 5 x plus 91 close parentheses degree equals 180 degree" loading="lazy"></li>
+<li>Now, we can solve the equation we wrote to find the value of x. Once we have the value of x, we can substitute it back into the expression to find the measure of angle FCE.</li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAK1S0QqCMBT9FVnQS%2BScUWjpoPf8CJWRI7crOpif35KpECZavWz3nu2cnXtYJFJVOK0oZROjQqnqjLHW2tUHF%2Bo7JmEY4MRc6ZbkhmgkJPXDCJstEkB3poIOPFqM09ZU%2FO00JAMlHkASeBZtqjRnTskly2qWPmIkmX51CC%2FQJr73vTjQ7aa9ehfL%2B63dT3paz5l1zGReQsMcCSpVHGSMMlAKBPoY1RjKyb6Ae5Xl2f81qBXt6GDW6PS8xO%2FnNd%2BXPgGg5L%2FO7QIAAA%3D%3D" alt="29 plus 5 x plus 91 equals 180
+5 x plus 120 equals 180
+space space space space space minus 120 space space minus 120
+bottom enclose 5 x equals 60 end enclose
+5 space space space space space space space space 5
+x equals 12" loading="lazy"></li>
+<li><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAAGWQwQrCMBBEf0UqeBG6JlKwNt2Doif7EaLVFkwiNZB8vmsak4qXYdl5mVki5Nl0Mycf6lVnnTHPLYC1NrfrXA93YGW5gYYQL80pQyF7lAJIhdS4mDvO%2BaqihfbWMVg97uN0iHgduFurLu2VhkFbUoUFGcrDLsLLACss2WjDyEN67y%2FYxf7UkCIjq5Dxb84k4L%2FmJ4YVaTvtgs%2FH4RvwCtwLPwEAAA%3D%3D" alt="m angle F C E equals open parentheses 5 x plus 91 close parentheses degree equals 5 open parentheses 12 close parentheses plus 91 equals 151 degree" loading="lazy"></li>
+</ul>
+<p>So, we find that <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQD5Zyg0pl2jnDWa5w5bZQdXl2hqaGQHYezBAnuBFgriOSiYlwc%2FLgrBRkByArJtFl7lhcZmRJC4dVYAsDI4hN%2BqA4sAMAZRdI6ooBAAA%3D" alt="m angle F C E equals 151 degree space a n d space m angle F C G equals 29 degree space a n d space x equals 12" loading="lazy">.</p>
+<h4><span style="color: #b96ad9;"><br>Example 4 - Real-World</span></h4>
+<p><span style="color: #000000;">A railroad track runs parallel to a highway. A road crosses both the highway and the railroad track at an angle, forming a transversal. If one of the angles formed between the road and the highway is <img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5eXZmpjb6QMomN99OTbnCycAayM23AxJANXYA9lxMzVIAAAA%3D" alt="65 degree" loading="lazy">,&nbsp;find all the angles formed between the road, the highway, and the railroad track.</span></p>
+<ul>
+<li><span style="color: #000000;">To solve this problem, we can begin by drawing an image to represent the situation. We can label the railroad tracks, highway, and road. Then we can assign a number to all the other angles formed to help us state the measures of them. We will use relationships between 2 intersecting lines and between parallel lines to find all the measures. In the image, the 65 could have gone where it is or in the vertical position.</span></li>
+<li><img id="382890" src="https://optimaondemand.github.io/hs-geometry-honors/media/MAT10M01L08IMGParallelLinesEx4.png" alt="MAT10M01L08IMGParallelLinesEx4.png" width="424" height="288" data-api-endpoint="https://optimadomi.instructure.com/api/v1/courses/968/files/382890" data-api-returntype="File" loading="lazy"></li>
+<li><span style="color: #000000;">We can start with angles 1, 2, and 3.</span>
+<ul>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMEsvLAUrYIMQsDuKguXNTMFJtSQ4Qo0GwnmMn6IGfaAQAcNLZVrQAAAA%3D%3D" alt="m angle 1 equals 180 minus 65 equals 115 degree" loading="lazy"> - Linear pair</span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMCsvLAUrZwMTNTuCBQvRNMtT7IajsAxHZo54EAAAA%3D" alt="m angle 2 equals 65 degree" loading="lazy"> - vertical angles</span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMGsvLAUrZQMbzKDTGUA8UMTeGiQA1OMOX6IKfaAQBHhx9RsQAAAA%3D%3D" alt="m angle 3 equals m angle 1 equals 115 degree" loading="lazy"> - vertical angles</span></li>
+</ul>
+</li>
+<li><span style="color: #000000;">Now, we can move onto angles 4-7 using relationships of parallel lines cut by a transversal.</span>
+<ul>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMBsvLAUrZQMbzKjTGU59kZGprCRYEanGDK9UFOtQMA0s91EbEAAAA%3D" alt="m angle 4 equals m angle 3 equals 115 degree" loading="lazy"> - alternate interior angles</span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMFsvLAUrZQMbzKjTCU59mZIcwAqneCqdYHudQOANTW42OwAAAA" alt="m angle 5 equals m angle 2 equals 65 degree" loading="lazy"> - corresponding angles</span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMHsvLAUrZQMbzKjTCU59mZmcIFgeqdYKr1QS61AwARy58GsAAAAA%3D%3D" alt="m angle 7 equals m angle 2 equals 65 degree" loading="lazy"> - alternate exterior angles</span></li>
+<li><span style="color: #000000;"><img style="width: auto; height: auto;" src="https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5mXa5NvpA0iY3305NucLIyMjAGiiQDxTIszMDsvLAUrZQMbzKjTGU59kZGprCRYEanGDK9UFOtQMA8IUe%2BrEAAAA%3D" alt="m angle 6 equals m angle 3 equals 115 degree" loading="lazy"> - corresponding angles</span></li>
+</ul>
+</li>
+</ul>
+<h4><br>Conclusion</h4>
+<p>Understanding the relationships between angles formed when parallel lines are cut by a transversal is fundamental in geometry. By mastering these concepts, you can solve complex geometric problems and apply these principles to real-world scenarios. Practice identifying, calculating, and using these angle relationships to deepen your understanding and enhance your problem-solving skills.</p>
+</div>
+
+<div style="background: #FFFFFF; border-top: 3px solid #C7922C; border: 1px solid #D0D9E8; border-radius: 8px; padding: 20px 24px; margin-bottom: 20px;">
+    <div style="font-size: 11px; color: #c7922c; margin-bottom: 14px;">&#10067; ESSENTIAL QUESTIONS</div>
+    <ol>
+<li>How do the properties of parallel lines affect the angles formed when these lines are cut by a transversal?</li>
+<li>Why is it important to understand the relationships between different types of angles formed by a transversal?</li>
+<li>How can understanding these angle relationships help in solving practical problems in fields such as construction and design?</li>
+<li>What methods can be used to prove that lines are parallel based on the angles formed by a transversal?</li>
+</ol>
+</div>
+
+</div>
+
+<div style="background: #0E1C42; border-top: 3px solid #55C8E8; padding: 18px 34px; text-align: center;">
+    <div style="font-size: 18px; color: #ffffff; margin-bottom: 6px;"><span style="color: #55c8e8;">Optima Academy Online</span> &middot; GEOMETRY &middot; Quarter 1 &middot; Student Lesson Page</div>
+    <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">1.08 &middot; Parallel Lines and a Transversal</div>
+    <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</body>
+</html>
