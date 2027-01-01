@@ -1,0 +1,3143 @@
+{
+ "module": "Geometry Honors",
+ "note": "Semester 1 Sparkle lessons (1.01 to 6.08). Per lesson: a title sign, the finished figure of each worked example, each teaching figure, and example questions that need no figure.",
+ "look": {
+  "accent": "#1E5AA0",
+  "paper": "#F7F9F5",
+  "ink": "#0E1C42",
+  "muted": "#55606E"
+ },
+ "lessons": [
+  {
+   "page": "1-01-defining-and-identifying-points-lines-planes-and-more.html",
+   "heading": "Lesson 1.01",
+   "title": "Defining and Identifying Points, Lines, Planes, and More",
+   "folder": "1.01 - Defining and Identifying Points, Lines,",
+   "activities": [
+    {
+     "name": "Points and Lines",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining and Identifying Points, Lines, Planes, and More"
+      },
+      {
+       "type": "picture",
+       "label": "Points and Lines: Draw, Say, Write",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Points and Lines: Draw, Say, Write",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Planes",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Planes: Draw, Say, Write",
+       "img": "fig4"
+      },
+      {
+       "type": "moment",
+       "text": "A tent stands on flat ground. Its corners are W, X, Y and Z, and T is the top of its center pole. Are W, X, Y and Z coplanar? Are W, X, Y and T?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Rays and Segments",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Line, Ray, Segment: Read the Mark",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Line, Ray, Segment: Read the Mark",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Line, Ray, Segment: Read the Mark",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Rays and Opposite Rays",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "What Two Endpoints Tell You",
+       "img": "fig9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-02-line-segments.html",
+   "heading": "Lesson 1.02",
+   "title": "Line Segments",
+   "folder": "1.02 - Line Segments",
+   "activities": [
+    {
+     "name": "Segments",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Line Segments"
+      },
+      {
+       "type": "picture",
+       "label": "Two Points, One Line",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Lines, Segments and Lengths",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Lines, Segments and Lengths",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Length",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Ruler Postulate",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "The Copy",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Two Tools, Four Steps",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Two Tools, Four Steps",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Two Tools, Four Steps",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "Two Tools, Four Steps",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Why the Copy Is Exact",
+       "img": "fig10"
+      },
+      {
+       "type": "picture",
+       "label": "Example 8",
+       "img": "fig11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-03-relationships-of-lines-and-line-segments.html",
+   "heading": "Lesson 1.03",
+   "title": "Relationships of Lines and Line Segments",
+   "folder": "1.03 - Relationships of Lines and Line Segments",
+   "activities": [
+    {
+     "name": "Betweenness",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Relationships of Lines and Line Segments"
+      },
+      {
+       "type": "picture",
+       "label": "On the Same Line, and In Between",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "On the Same Line, and In Between",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Example 1",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Length on a Number Line",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Segments, Lengths and Tick Marks",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Midpoints",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Midpoint Theorem",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig8"
+      }
+     ]
+    },
+    {
+     "name": "Segment Addition",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Segment Addition Postulate",
+       "img": "fig9"
+      },
+      {
+       "type": "moment",
+       "text": "E is between D and F, with DE = 5 units and EF = 9 units. Find DF.",
+       "short": "Example 5",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Z is between X and Y. XY = 15 units and XZ = 9.7 units. Find ZY.",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-04-lines-and-bisectors.html",
+   "heading": "Lesson 1.04",
+   "title": "Lines and Bisectors",
+   "folder": "1.04 - Lines and Bisectors",
+   "activities": [
+    {
+     "name": "Bisectors",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Lines and Bisectors"
+      },
+      {
+       "type": "picture",
+       "label": "Lines, Segments and Bisectors",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Lines, Segments and Bisectors",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Lines, Segments and Bisectors",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Lines, Segments and Bisectors",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Lines, Segments and Bisectors",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "The Construction",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Three Steps with Two Tools",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Three Steps with Two Tools",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Three Steps with Two Tools",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig9"
+      }
+     ]
+    },
+    {
+     "name": "Equal Distances",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Why the Construction Works",
+       "img": "fig10"
+      },
+      {
+       "type": "picture",
+       "label": "The Perpendicular Bisector Theorem",
+       "img": "fig11"
+      },
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-05-angles.html",
+   "heading": "Lesson 1.05",
+   "title": "Angles",
+   "folder": "1.05 - Angles",
+   "activities": [
+    {
+     "name": "Naming Angles",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Angles"
+      },
+      {
+       "type": "picture",
+       "label": "The Parts of an Angle",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "The Parts of an Angle",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Measuring",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Line Up, Then Read",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Line Up, Then Read",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Four Types of Angles",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Four Types of Angles",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Four Types of Angles",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Four Types of Angles",
+       "img": "fig8"
+      }
+     ]
+    },
+    {
+     "name": "Copying",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Copy an Angle in Six Steps",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Copy an Angle in Six Steps",
+       "img": "fig10"
+      },
+      {
+       "type": "picture",
+       "label": "Copy an Angle in Six Steps",
+       "img": "fig11"
+      },
+      {
+       "type": "picture",
+       "label": "Copy an Angle in Six Steps",
+       "img": "fig12"
+      },
+      {
+       "type": "picture",
+       "label": "Copy an Angle in Six Steps",
+       "img": "fig13"
+      },
+      {
+       "type": "picture",
+       "label": "Copy an Angle in Six Steps",
+       "img": "fig14"
+      },
+      {
+       "type": "picture",
+       "label": "Why the Copy Is Exact",
+       "img": "fig15"
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig16"
+      },
+      {
+       "type": "moment",
+       "text": "∠GCT is a copy of ∠EDF. m∠EDF = (4x + 7)° and m∠GCT = (6x − 15)°. Find the measure of each angle and classify it.",
+       "short": "Example 6",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-06-angle-relationships.html",
+   "heading": "Lesson 1.06",
+   "title": "Angle Relationships",
+   "folder": "1.06 - Angle Relationships",
+   "activities": [
+    {
+     "name": "90° and 180°",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Angle Relationships"
+      },
+      {
+       "type": "picture",
+       "label": "Complementary Angles",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Complementary Angles",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Supplementary Angles",
+       "img": "fig3"
+      },
+      {
+       "type": "moment",
+       "text": "∠A and ∠B are supplementary, and m∠B = 65°. What is m∠A?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "∠P and ∠Q are complementary, and m∠P = 27°. What is m∠Q?",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The measure of an angle is 20° more than the measure of its complement. Find both measures.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Side by Side",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Adjacent Angles",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Adjacent Angles",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Adjacent Angles",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "The Angle Addition Postulate",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Linear Pairs",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "Linear Pairs",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Linear Pairs",
+       "img": "fig10"
+      },
+      {
+       "type": "picture",
+       "label": "Linear Pairs",
+       "img": "fig11"
+      },
+      {
+       "type": "picture",
+       "label": "Linear Pairs",
+       "img": "fig12"
+      },
+      {
+       "type": "picture",
+       "label": "Try It: Side by Side",
+       "img": "fig13"
+      }
+     ]
+    },
+    {
+     "name": "Vertical Angles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Vertical Angles",
+       "img": "fig14"
+      },
+      {
+       "type": "picture",
+       "label": "Vertical Angles",
+       "img": "fig15"
+      },
+      {
+       "type": "moment",
+       "text": "Prove that vertical angles are congruent.",
+       "short": "Example 6",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-07-angles-and-bisectors.html",
+   "heading": "Lesson 1.07",
+   "title": "Angles and Bisectors",
+   "folder": "1.07 - Angles and Bisectors",
+   "activities": [
+    {
+     "name": "Bisectors",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Angles and Bisectors"
+      },
+      {
+       "type": "picture",
+       "label": "Any Ray Inside, or the Bisector?",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Any Ray Inside, or the Bisector?",
+       "img": "fig2"
+      },
+      {
+       "type": "moment",
+       "text": "AD bisects ∠BAC, and m∠DAC = 43°. Find m∠BAD and m∠BAC.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "EH bisects ∠FEG. m∠FEH = (4x − 20)° and m∠HEG = (2x + 18)°. Find the measures of ∠FEH, ∠HEG and ∠FEG.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Find the Angles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Four Facts That Find Angles",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "The Construction",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Four Steps with Two Tools",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Four Steps with Two Tools",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Four Steps with Two Tools",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Four Steps with Two Tools",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Example 6",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "Why the Construction Works",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Equally Far from Both Sides",
+       "img": "fig10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "1-08-parallel-lines-and-a-transversal.html",
+   "heading": "Lesson 1.08",
+   "title": "Parallel Lines and a Transversal",
+   "folder": "1.08 - Parallel Lines and a Transversal",
+   "activities": [
+    {
+     "name": "Angle Pairs",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Parallel Lines and a Transversal"
+      },
+      {
+       "type": "picture",
+       "label": "Two Lines and a Transversal",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Four Kinds of Angle Pairs",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Four Kinds of Angle Pairs",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Four Kinds of Angle Pairs",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Four Kinds of Angle Pairs",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Parallel Lines",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "One Postulate, Three Theorems",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Same Name, Different Lines",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Same Name, Different Lines",
+       "img": "fig8"
+      }
+     ]
+    },
+    {
+     "name": "Find Angles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 6",
+       "img": "fig9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-01-statements-not-and-truth-tables.html",
+   "heading": "Lesson 2.01",
+   "title": "Statements, Not, and Truth Tables",
+   "folder": "2.01 - Statements, Not, and Truth Tables",
+   "activities": [
+    {
+     "name": "Statements",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Statements, Not, and Truth Tables"
+      }
+     ]
+    },
+    {
+     "name": "Negation",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Let p be “The shape is a circle.” Write ~p in words in four ways.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Deny the Claim, and Nothing More",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Deny the Claim, and Nothing More",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Deny the Claim, and Nothing More",
+       "img": "fig3"
+      },
+      {
+       "type": "moment",
+       "text": "Let p be “The measure of angle A is greater than 90°.” Write ~p without the word “not.”",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Negate “All” and “Some”",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Negate “All” and “Some”",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Negate “All” and “Some”",
+       "img": "fig6"
+      },
+      {
+       "type": "moment",
+       "text": "Let p be “All quadrilaterals are rectangles.” Write ~p, and give the truth value of each statement.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-02-conditional-statements-and-their-truth-tables.html",
+   "heading": "Lesson 2.02",
+   "title": "Conditional Statements and Their Truth Tables",
+   "folder": "2.02 - Conditional Statements and Their Truth T",
+   "activities": [
+    {
+     "name": "If and Then",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Conditional Statements and Their Truth Tables"
+      },
+      {
+       "type": "moment",
+       "text": "Rewrite as a conditional statement: “All squares have four sides.”",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Rewrite as a conditional statement: “All supplementary angle pairs have measures with a sum of 180°.”",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Identify the hypothesis and the conclusion: “If a triangle is equilateral, then it has three sides of equal length.”",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Identify the hypothesis and the conclusion: “If an angle is acute, then it measures less than 90°.”",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A library sign says, “A borrower pays a late fee if a book comes back after its due date.” Identify p and q, and rewrite the rule in if-then form.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Truth Table",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Why a False Hypothesis Gives “True”",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Detachment",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "A Rule from Geometry",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "A Rule from Geometry",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "A Rule from Geometry",
+       "img": "fig4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-03-validity-of-arguments-and-counterexamples.html",
+   "heading": "Lesson 2.03",
+   "title": "Validity of Arguments and Counterexamples",
+   "folder": "2.03 - Validity of Arguments and Counterexample",
+   "activities": [
+    {
+     "name": "Arguments",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Validity of Arguments and Counterexamples"
+      },
+      {
+       "type": "moment",
+       "text": "If point B is between A and C, then AB + BC = AC. Point B is between A and C, with AB = 9.5 and BC = 14. Use the Law of Detachment to find AC.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Valid or Not?",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Valid Does Not Mean True",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Valid Does Not Mean True",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Valid Does Not Mean True",
+       "img": "fig4"
+      }
+     ]
+    },
+    {
+     "name": "Counterexamples",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 8",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-04-converse-inverse-contrapositive-and-if-and-only-if.html",
+   "heading": "Lesson 2.04",
+   "title": "Converse, Inverse, Contrapositive, and If and Only If",
+   "folder": "2.04 - Converse, Inverse, Contrapositive, and I",
+   "activities": [
+    {
+     "name": "Four Statements",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Converse, Inverse, Contrapositive, and If and Only If"
+      },
+      {
+       "type": "moment",
+       "text": "Show the converse, inverse and contrapositive in symbols and in words: “If a line is perpendicular to a segment, then it intersects the segment at a 90° angle.”",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Truth Tables",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Make truth tables for the converse, inverse and contrapositive of p → q.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "If and Only If",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Can this be written as a biconditional? “If an angle is a right angle, then it measures 90°.”",
+       "short": "Example 6",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Example 7",
+       "img": "fig1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-05-writing-converse-inverse-contrapositive-statements-and-counterexamples.html",
+   "heading": "Lesson 2.05",
+   "title": "Writing Converse, Inverse, Contrapositive Statements and Counterexamples",
+   "folder": "2.05 - Writing Converse, Inverse, Contrapositiv",
+   "activities": [
+    {
+     "name": "Write Them",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Writing Converse, Inverse, Contrapositive Statements"
+      },
+      {
+       "type": "picture",
+       "label": "Find p and q First",
+       "img": "fig1"
+      },
+      {
+       "type": "moment",
+       "text": "Write the converse of “If two angles are vertical, then they are congruent.”",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Write the inverse of “If two angles are vertical, then they are congruent.”",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Write the contrapositive of “If two angles are vertical, then they are congruent.”",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Counterexamples",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "“If a whole number is a multiple of 10, then it is a multiple of 5.” Write the converse. Is it true?",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "If and Only If",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Write the converse, inverse and contrapositive. Then write a biconditional if possible. “If an angle is a right angle, then it measures 90 degrees.”",
+       "short": "Example 6",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Can this be written as a biconditional? “If a whole number is divisible by 6, then it is divisible by 3.”",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-06-proofs-about-lines-line-segments-and-perpendicular-bisectors.html",
+   "heading": "Lesson 2.06",
+   "title": "Proofs about Lines, Line Segments, and Perpendicular Bisectors",
+   "folder": "2.06 - Proofs about Lines, Line Segments, and P",
+   "activities": [
+    {
+     "name": "Proof Basics",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proofs about Lines, Line Segments, and Perpendicular Bisectors"
+      }
+     ]
+    },
+    {
+     "name": "Writing a Proof",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Write the same proof as a flow proof: given that C is between A and B, AC = 5 units and CB = 7 units, prove that AB = 12 units.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-07-proofs-about-angles-and-angle-bisectors.html",
+   "heading": "Lesson 2.07",
+   "title": "Proofs about Angles and Angle Bisectors",
+   "folder": "2.07 - Proofs about Angles and Angle Bisectors",
+   "activities": [
+    {
+     "name": "Proof Forms",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proofs about Angles and Angle Bisectors"
+      }
+     ]
+    },
+    {
+     "name": "Bisectors",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Prove the Vertical Angles Theorem.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Parallel Lines",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "What Parallel Lines Give You",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Try It: Congruent or Supplementary?",
+       "img": "fig2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "2-08-proving-by-contradiction.html",
+   "heading": "Lesson 2.08",
+   "title": "Proving by Contradiction",
+   "folder": "2.08 - Proving by Contradiction",
+   "activities": [
+    {
+     "name": "The Idea",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proving by Contradiction"
+      },
+      {
+       "type": "moment",
+       "text": "You want to prove this by contradiction: “If two angles are complementary, then at least one of them measures 45° or less.” What do you assume?",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Five Steps",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Prove by contradiction that a segment has only one midpoint.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-01-triangles-and-angle-relationships.html",
+   "heading": "Lesson 3.01",
+   "title": "Triangles and Angle Relationships",
+   "folder": "3.01 - Triangles and Angle Relationships",
+   "activities": [
+    {
+     "name": "Triangle Types",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Triangles and Angle Relationships"
+      },
+      {
+       "type": "picture",
+       "label": "What Is a Triangle?",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "What Is a Triangle?",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Classify by Sides",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Classify by Sides",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Classify by Sides",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Classify by Angles",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Classify by Angles",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Classify by Angles",
+       "img": "fig8"
+      }
+     ]
+    },
+    {
+     "name": "Triangle Sum",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Triangle Sum Theorem",
+       "img": "fig9"
+      },
+      {
+       "type": "moment",
+       "text": "Prove the Triangle Sum Theorem.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A triangular piece of land has two angles measuring 45° and 87°. What is the measure of the third angle?",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "A Corollary for Right Triangles",
+       "img": "fig10"
+      }
+     ]
+    },
+    {
+     "name": "Exterior Angles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "What Is an Exterior Angle?",
+       "img": "fig11"
+      },
+      {
+       "type": "picture",
+       "label": "The Exterior Angle Theorem",
+       "img": "fig12"
+      },
+      {
+       "type": "moment",
+       "text": "Prove the Exterior Angle Theorem.",
+       "short": "Example 6",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "All the Way Around",
+       "img": "fig13"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-02-congruent-triangles.html",
+   "heading": "Lesson 3.02",
+   "title": "Congruent Triangles",
+   "folder": "3.02 - Congruent Triangles",
+   "activities": [
+    {
+     "name": "Matching Parts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Congruent Triangles"
+      },
+      {
+       "type": "picture",
+       "label": "What a Congruence Statement Says",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Third Angle",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Third Angle Theorem",
+       "img": "fig2"
+      },
+      {
+       "type": "moment",
+       "text": "In △ABC and △DEF, ∠A ≅ ∠D and ∠B ≅ ∠E. If m∠C = (5x − 8)° and m∠F = (3x + 14)°, find m∠C.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Use Congruence",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Two triangles are each congruent to △MNP. Prove that they are congruent to each other.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-03-inequalities-in-triangles.html",
+   "heading": "Lesson 3.03",
+   "title": "Inequalities in Triangles",
+   "folder": "3.03 - Inequalities in Triangles",
+   "activities": [
+    {
+     "name": "Three Sides",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Inequalities in Triangles"
+      },
+      {
+       "type": "moment",
+       "text": "Can the side lengths 7, 10 and 15 form a triangle?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig1"
+      },
+      {
+       "type": "moment",
+       "text": "Two sides of a triangle measure 8.3 and 15.7. Which of these could be the third side: 25.8, 17.6, 7.3 or 6?",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Sides & Angles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Longer Side, Larger Angle",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Longer Side, Larger Angle",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "The Hinge",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Hinge Theorem",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "The Hinge Theorem",
+       "img": "fig5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-04-altitudes-angle-bisectors-and-medians-in-triangles.html",
+   "heading": "Lesson 3.04",
+   "title": "Altitudes, Angle Bisectors, and Medians in Triangles",
+   "folder": "3.04 - Altitudes, Angle Bisectors, and Medians",
+   "activities": [
+    {
+     "name": "Three Segments",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Altitudes, Angle Bisectors, and Medians in Triangles"
+      },
+      {
+       "type": "picture",
+       "label": "Altitudes Make Right Angles",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Altitudes Make Right Angles",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Altitudes Make Right Angles",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Altitudes Make Right Angles",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Angle Bisectors Split the Angle",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Medians Go to the Midpoint",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Keep Four Lines Apart",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "When They Land Together",
+       "img": "fig8"
+      }
+     ]
+    },
+    {
+     "name": "The Centroid",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "A Median Cuts the Area in Half",
+       "img": "fig9"
+      },
+      {
+       "type": "moment",
+       "text": "Prove that the three medians of a triangle are concurrent.",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "The Centroid Theorem",
+       "img": "fig10"
+      },
+      {
+       "type": "picture",
+       "label": "The Centroid Theorem",
+       "img": "fig11"
+      }
+     ]
+    },
+    {
+     "name": "Four Centers",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Angle Bisectors Give the Incenter",
+       "img": "fig12"
+      },
+      {
+       "type": "picture",
+       "label": "Angle Bisectors Give the Incenter",
+       "img": "fig13"
+      },
+      {
+       "type": "picture",
+       "label": "Altitudes Give the Orthocenter",
+       "img": "fig14"
+      },
+      {
+       "type": "picture",
+       "label": "Altitudes Give the Orthocenter",
+       "img": "fig15"
+      },
+      {
+       "type": "picture",
+       "label": "Altitudes Give the Orthocenter",
+       "img": "fig16"
+      },
+      {
+       "type": "picture",
+       "label": "Four Sets of Lines, Four Centers",
+       "img": "fig17"
+      },
+      {
+       "type": "picture",
+       "label": "Four Sets of Lines, Four Centers",
+       "img": "fig18"
+      },
+      {
+       "type": "picture",
+       "label": "Four Sets of Lines, Four Centers",
+       "img": "fig19"
+      },
+      {
+       "type": "picture",
+       "label": "Four Sets of Lines, Four Centers",
+       "img": "fig20"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-05-proving-side-side-side-and-side-angle-side-congruency.html",
+   "heading": "Lesson 3.05",
+   "title": "Proving Side-Side-Side and Side-Angle-Side Congruency",
+   "folder": "3.05 - Proving Side-Side-Side and Side-Angle-Si",
+   "activities": [
+    {
+     "name": "Using SSS",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proving Side-Side-Side and Side-Angle-Side Congruency"
+      },
+      {
+       "type": "picture",
+       "label": "Three Pairs of Sides",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Using SAS",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Included Angle",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "The Included Angle",
+       "img": "fig3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-06-proving-angle-side-angle-and-angle-angle-side-congruency.html",
+   "heading": "Lesson 3.06",
+   "title": "Proving Angle-Side-Angle and Angle-Angle-Side Congruency",
+   "folder": "3.06 - Proving Angle-Side-Angle and Angle-Angle",
+   "activities": [
+    {
+     "name": "Using ASA",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proving Angle-Side-Angle and Angle-Angle-Side Congruency"
+      },
+      {
+       "type": "picture",
+       "label": "The Included Side",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Using AAS",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "When the Side Is Not Between",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "When the Side Is Not Between",
+       "img": "fig3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-07-equilateral-and-isosceles-triangles-and-hypotenuse-leg-congruency.html",
+   "heading": "Lesson 3.07",
+   "title": "Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency",
+   "folder": "3.07 - Equilateral and Isosceles Triangles and",
+   "activities": [
+    {
+     "name": "Base Angles",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency"
+      },
+      {
+       "type": "picture",
+       "label": "The Parts of an Isosceles Triangle",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Two Sides Give Two Angles",
+       "img": "fig2"
+      },
+      {
+       "type": "moment",
+       "text": "Prove the Base Angles Theorem.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Two Angles Give Two Sides",
+       "img": "fig3"
+      },
+      {
+       "type": "moment",
+       "text": "In △DEF, ∠E ≅ ∠F and DE = 8. Find DF.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Equilateral Triangles",
+       "img": "fig4"
+      }
+     ]
+    },
+    {
+     "name": "Hypotenuse-Leg",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Sides of a Right Triangle",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "The Hypotenuse-Leg Theorem",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "The Hypotenuse-Leg Theorem",
+       "img": "fig7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "3-08-using-triangle-congruency-in-proofs.html",
+   "heading": "Lesson 3.08",
+   "title": "Using Triangle Congruency in Proofs",
+   "folder": "3.08 - Using Triangle Congruency in Proofs",
+   "activities": [
+    {
+     "name": "Plan a Proof",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Using Triangle Congruency in Proofs"
+      }
+     ]
+    },
+    {
+     "name": "Two Stages",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-01-review-of-ratios-and-proportions.html",
+   "heading": "Lesson 4.01",
+   "title": "Review of Ratios and Proportions",
+   "folder": "4.01 - Review of Ratios and Proportions",
+   "activities": [
+    {
+     "name": "Ratios",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Review of Ratios and Proportions"
+      },
+      {
+       "type": "moment",
+       "text": "A paintbrush is 8 inches long, and a paint roller is 2 feet long. Find the ratio of the brush’s length to the roller’s length.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A rectangle has a length-to-width ratio of 3 : 2. Its perimeter is 40 units. Find the length and the width.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The measures of the three interior angles of a triangle are in the ratio 2 : 3 : 5. Find the measure of each angle.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Scale Factor",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A photograph of a painting has a width-to-height ratio of 3 : 2. The actual painting is 9 feet wide. How high is it?",
+       "short": "Example 8",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "An architect’s model of a building is 5 inches high. The ratio of the model to the actual building is 1 : 100. How high is the actual building?",
+       "short": "Example 9",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-02-geometric-mean-and-midsegments.html",
+   "heading": "Lesson 4.02",
+   "title": "Geometric Mean and Midsegments",
+   "folder": "4.02 - Geometric Mean and Midsegments",
+   "activities": [
+    {
+     "name": "Geometric Mean",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Geometric Mean and Midsegments"
+      },
+      {
+       "type": "moment",
+       "text": "Find the geometric mean of 8 and 18.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "The Altitude of a Right Triangle",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Parallel Lines",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "A Parallel Line Cuts Proportionally",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Why the Ratios Match",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Why the Ratios Match",
+       "img": "fig4"
+      }
+     ]
+    },
+    {
+     "name": "Midsegments",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Midsegment Theorem",
+       "img": "fig5"
+      },
+      {
+       "type": "moment",
+       "text": "Prove the Midsegment Theorem.",
+       "short": "Example 6",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A midsegment of a triangle is 3x − 1 units long. The side parallel to it is 4x + 10 units long. Find both lengths.",
+       "short": "Example 8",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Three Midsegments, Four Triangles",
+       "img": "fig6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-03-proportionality-statements-and-aa-similarity.html",
+   "heading": "Lesson 4.03",
+   "title": "Proportionality Statements and AA Similarity",
+   "folder": "4.03 - Proportionality Statements and AA Simila",
+   "activities": [
+    {
+     "name": "Proportions",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proportionality Statements and AA Similarity"
+      }
+     ]
+    },
+    {
+     "name": "AA Similarity",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "In △GHK, m∠G = 52° and m∠H = 71°. In △STV, m∠S = 57° and m∠T = 52°. Are the triangles similar?",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "AA Proofs",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Hunt for Two Pairs of Angles",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Hunt for Two Pairs of Angles",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Hunt for Two Pairs of Angles",
+       "img": "fig3"
+      },
+      {
+       "type": "moment",
+       "text": "On level ground, a flagpole has a shadow 10 m long. At the same moment, a person 1.8 m tall has a shadow 1.5 m long. How tall is the flagpole?",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-04-proving-sss-and-sas-similarity.html",
+   "heading": "Lesson 4.04",
+   "title": "Proving SSS and SAS Similarity",
+   "folder": "4.04 - Proving SSS and SAS Similarity",
+   "activities": [
+    {
+     "name": "Using SSS",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proving SSS and SAS Similarity"
+      },
+      {
+       "type": "picture",
+       "label": "What a Similarity Statement Says",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Using SAS",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Included Angle",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "The Included Angle",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "One Triangle Inside Another",
+       "img": "fig4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "4-05-triangle-proportionality.html",
+   "heading": "Lesson 4.05",
+   "title": "Triangle Proportionality",
+   "folder": "4.05 - Triangle Proportionality",
+   "activities": [
+    {
+     "name": "Parallel Line",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Triangle Proportionality"
+      },
+      {
+       "type": "picture",
+       "label": "The Triangle Proportionality Theorem",
+       "img": "fig1"
+      },
+      {
+       "type": "moment",
+       "text": "Prove the Triangle Proportionality Theorem.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Pieces or Whole Sides?",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Bisector",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Angle Bisector Theorem",
+       "img": "fig3"
+      },
+      {
+       "type": "moment",
+       "text": "Prove the Angle Bisector Theorem.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-01-defining-and-finding-sine-cosine-and-tangent.html",
+   "heading": "Lesson 5.01",
+   "title": "Defining and Finding Sine, Cosine, and Tangent",
+   "folder": "5.01 - Defining and Finding Sine, Cosine, and T",
+   "activities": [
+    {
+     "name": "Side Names",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Defining and Finding Sine, Cosine, and Tangent"
+      },
+      {
+       "type": "picture",
+       "label": "Change the Angle, Trade the Names",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Change the Angle, Trade the Names",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Try It: Name the Sides",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "The Ratios",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Why Only the Angle Matters",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Why Only the Angle Matters",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Three Ratios, Three Names",
+       "img": "fig6"
+      },
+      {
+       "type": "moment",
+       "text": "A zip line cable is 85 m long. It ends 84 m from its start, measured along the level. Find the sine of the angle θ between the cable and the level line.",
+       "short": "Example 5",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Make the Hypotenuse 1",
+       "img": "fig7"
+      }
+     ]
+    },
+    {
+     "name": "Use the Angle",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Find the approximate values of sin 52°, cos 52° and tan 52°. Round to the nearest hundredth.",
+       "short": "Example 8",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-02-special-right-triangles.html",
+   "heading": "Lesson 5.02",
+   "title": "Special Right Triangles",
+   "folder": "5.02 - Special Right Triangles",
+   "activities": [
+    {
+     "name": "Half a Square",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Special Right Triangles"
+      },
+      {
+       "type": "picture",
+       "label": "What Makes a Right Triangle Special?",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Derive the 45°-45°-90° Ratio",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Derive the 45°-45°-90° Ratio",
+       "img": "fig3"
+      },
+      {
+       "type": "moment",
+       "text": "The bases of a baseball diamond are the corners of a square with 90-foot sides. How far is a throw from home plate to second base?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "30-60-",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Derive the 30°-60°-90° Ratio",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Derive the 30°-60°-90° Ratio",
+       "img": "fig5"
+      },
+      {
+       "type": "moment",
+       "text": "A garden bed is an equilateral triangle with 10-foot sides. Find its height and its area.",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-03-solving-problems-using-trig-ratios.html",
+   "heading": "Lesson 5.03",
+   "title": "Solving Problems Using Trig Ratios",
+   "folder": "5.03 - Solving Problems Using Trig Ratios",
+   "activities": [
+    {
+     "name": "Find a Side",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solving Problems Using Trig Ratios"
+      },
+      {
+       "type": "picture",
+       "label": "Three Ratios, One Angle",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Three Ratios, One Angle",
+       "img": "fig2"
+      },
+      {
+       "type": "moment",
+       "text": "In △QRS, m∠S = 36°, QR = 6 and ∠R is a right angle. Find x and y to the nearest hundredth.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Angles That Need No Calculator",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Angles That Need No Calculator",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Angles That Need No Calculator",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Find an Angle",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "In △TUV, ∠U is a right angle, UV = 7 and TV = 25. Find θ, the measure of ∠V, and then m∠T. Round to the nearest tenth of a degree.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Real World",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Looking Up, Looking Down",
+       "img": "fig6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-04-pythagorean-theorem-and-problems-involving-right-triangles.html",
+   "heading": "Lesson 5.04",
+   "title": "Pythagorean Theorem and Problems Involving Right Triangles",
+   "folder": "5.04 - Pythagorean Theorem and Problems Involvi",
+   "activities": [
+    {
+     "name": "Third Side",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Pythagorean Theorem and Problems Involving Right Triangles"
+      },
+      {
+       "type": "picture",
+       "label": "Why It Is True",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Why It Is True",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Why It Is True",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Solve It All",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "In △DEF, m∠E = 90°, EF = 17 and DF = 145. Find DE, m∠D and m∠F. Round to the nearest hundredth if necessary.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "In △GHI, m∠H = 90°, GH = 23 and HI = 34. Find GI, m∠G and m∠I. Round to the nearest hundredth if necessary.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Is It Right?",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Turn the Theorem Around",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Turn the Theorem Around",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Turn the Theorem Around",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Turn the Theorem Around",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Turn the Theorem Around",
+       "img": "fig8"
+      },
+      {
+       "type": "moment",
+       "text": "Classify the triangle with side lengths 3, 10 and 11 as acute, obtuse or right.",
+       "short": "Example 6",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Classify the triangle with side lengths 6, 7 and 8 as acute, obtuse or right.",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-05-law-of-sines.html",
+   "heading": "Lesson 5.05",
+   "title": "Law of Sines",
+   "folder": "5.05 - Law of Sines",
+   "activities": [
+    {
+     "name": "Why It Works",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Law of Sines"
+      },
+      {
+       "type": "picture",
+       "label": "One Ratio for the Whole Triangle",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Why It Is True in Every Triangle",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Why It Is True in Every Triangle",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Find a Side",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve △DEF, where DF = 7.5, m∠E = 58° and m∠F = 87° (AAS). Round lengths to the nearest hundredth.",
+       "short": "Example 2",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "Solve △GHI, where HI = 32, m∠H = 48° and m∠I = 19° (ASA). Round lengths to the nearest hundredth.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Find an Angle",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "No triangle",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "One right triangle",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Two triangles",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "One triangle",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Example 5",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "Example 6",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Example 7",
+       "img": "fig10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "5-06-law-of-cosines.html",
+   "heading": "Lesson 5.06",
+   "title": "Law of Cosines",
+   "folder": "5.06 - Law of Cosines",
+   "activities": [
+    {
+     "name": "The Law",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Law of Cosines"
+      },
+      {
+       "type": "picture",
+       "label": "When the Law of Sines Cannot Start",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "When the Law of Sines Cannot Start",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "One Law, Three Forms",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Why It Is True",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Why It Is True",
+       "img": "fig5"
+      },
+      {
+       "type": "moment",
+       "text": "Two sides of a triangle, 3 and 4, meet at angle C. Find c when angle C measures 90°, 60° and 120°.",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Find a Side",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve △ABC, given m∠A = 60°, b = 9 and c = 7. Round to the nearest tenth.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Find an Angle",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Solve △DEF, given d = 5, e = 6 and f = 7. Round to the nearest tenth of a degree.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A trail loop has three straight legs of 4 km, 5 km and 8 km. Find the largest angle between two legs, to the nearest tenth of a degree.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "6-01-introduction-to-quadrilaterals.html",
+   "heading": "Lesson 6.01",
+   "title": "Introduction to Quadrilaterals",
+   "folder": "6.01 - Introduction to Quadrilaterals",
+   "activities": [
+    {
+     "name": "Parts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Introduction to Quadrilaterals"
+      },
+      {
+       "type": "picture",
+       "label": "What Is a Quadrilateral?",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "What Is a Quadrilateral?",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "What Is a Quadrilateral?",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "What Is a Quadrilateral?",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Four Examples You Know",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Four Examples You Know",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Four Examples You Know",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Four Examples You Know",
+       "img": "fig8"
+      }
+     ]
+    },
+    {
+     "name": "Classify",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Convex or Concave",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Convex or Concave",
+       "img": "fig10"
+      },
+      {
+       "type": "picture",
+       "label": "Regular or Non-Regular",
+       "img": "fig11"
+      },
+      {
+       "type": "picture",
+       "label": "Regular or Non-Regular",
+       "img": "fig12"
+      },
+      {
+       "type": "picture",
+       "label": "Regular or Non-Regular",
+       "img": "fig13"
+      }
+     ]
+    },
+    {
+     "name": "Angle Sum",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Sum Is Always 360°",
+       "img": "fig14"
+      },
+      {
+       "type": "picture",
+       "label": "The Sum Is Always 360°",
+       "img": "fig15"
+      },
+      {
+       "type": "picture",
+       "label": "The Same Idea for Any Polygon",
+       "img": "fig16"
+      },
+      {
+       "type": "picture",
+       "label": "The Same Idea for Any Polygon",
+       "img": "fig17"
+      },
+      {
+       "type": "picture",
+       "label": "The Same Idea for Any Polygon",
+       "img": "fig18"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "6-02-parallelograms.html",
+   "heading": "Lesson 6.02",
+   "title": "Parallelograms",
+   "folder": "6.02 - Parallelograms",
+   "activities": [
+    {
+     "name": "Sides",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Parallelograms"
+      },
+      {
+       "type": "picture",
+       "label": "What Makes a Parallelogram",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Opposite Sides Are Congruent",
+       "img": "fig2"
+      },
+      {
+       "type": "moment",
+       "text": "In ▱ABDC, AB = 3x + 5 and CD = 17. Find x.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "A Diagonal Is a Transversal",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "A Diagonal Is a Transversal",
+       "img": "fig4"
+      },
+      {
+       "type": "moment",
+       "text": "Prove that the opposite sides of a parallelogram are congruent.",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Angles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Consecutive Angles Are Supplementary",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Opposite Angles Are Congruent",
+       "img": "fig6"
+      },
+      {
+       "type": "moment",
+       "text": "In ▱ABDC, m∠A = (5s)°, m∠B = (2t + 10)° and m∠C = (3t − 15)°. Find s and t.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Try It: Around the Corners",
+       "img": "fig7"
+      }
+     ]
+    },
+    {
+     "name": "Diagonals",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Diagonals Bisect Each Other",
+       "img": "fig8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "6-03-proving-parallelograms.html",
+   "heading": "Lesson 6.03",
+   "title": "Proving Parallelograms",
+   "folder": "6.03 - Proving Parallelograms",
+   "activities": [
+    {
+     "name": "Six Tests",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proving Parallelograms"
+      },
+      {
+       "type": "picture",
+       "label": "Six Ways to Be Sure",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Six Ways to Be Sure",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Six Ways to Be Sure",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Six Ways to Be Sure",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Six Ways to Be Sure",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "Six Ways to Be Sure",
+       "img": "fig6"
+      },
+      {
+       "type": "moment",
+       "text": "In quadrilateral FHIG, GF ∥ IH and FH ∥ GI. Is it a parallelogram?",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The diagonals of FHIG meet at J, with FJ = 5, IJ = 5, HJ = 7 and GJ = 7. Is it a parallelogram?",
+       "short": "Example 2",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Is It Enough?",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Example 3",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "Example 4",
+       "img": "fig8"
+      }
+     ]
+    },
+    {
+     "name": "Proofs",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Prove test 2: if both pairs of opposite sides are congruent, then the quadrilateral is a parallelogram.",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "6-04-rhombuses-rectangles-and-squares.html",
+   "heading": "Lesson 6.04",
+   "title": "Rhombuses, Rectangles, and Squares",
+   "folder": "6.04 - Rhombuses, Rectangles, and Squares",
+   "activities": [
+    {
+     "name": "Rhombuses",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rhombuses, Rectangles, and Squares"
+      },
+      {
+       "type": "picture",
+       "label": "Properties of a Rhombus",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "Properties of a Rhombus",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Properties of a Rhombus",
+       "img": "fig3"
+      },
+      {
+       "type": "moment",
+       "text": "Prove that the diagonals of a rhombus are perpendicular.",
+       "short": "Example 1",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Does It Work Backward?",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Example 2",
+       "img": "fig5"
+      },
+      {
+       "type": "moment",
+       "text": "In rhombus ABCD, BC = 3x + 5 and CD = 4x − 2. Find the value of x and the side length.",
+       "short": "Example 3",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Rectangles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Properties of a Rectangle",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "Properties of a Rectangle",
+       "img": "fig7"
+      },
+      {
+       "type": "moment",
+       "text": "Prove that the diagonals of a rectangle are congruent.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "Prove It, Then Turn It Around",
+       "img": "fig8"
+      },
+      {
+       "type": "moment",
+       "text": "In rectangle EFGH, m∠H = (2x + 10)° and m∠F = (3x − 30)°. Find the value of x.",
+       "short": "Example 5",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "The diagonals of rectangle PQRS meet at T. PT = 2x + 1 and QS = 6x − 8. Find QS.",
+       "short": "Example 6",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "Squares",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Properties of a Square",
+       "img": "fig9"
+      },
+      {
+       "type": "picture",
+       "label": "Properties of a Square",
+       "img": "fig10"
+      },
+      {
+       "type": "picture",
+       "label": "Properties of a Square",
+       "img": "fig11"
+      },
+      {
+       "type": "picture",
+       "label": "Example 9",
+       "img": "fig12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "6-05-trapezoids.html",
+   "heading": "Lesson 6.05",
+   "title": "Trapezoids",
+   "folder": "6.05 - Trapezoids",
+   "activities": [
+    {
+     "name": "Trapezoids",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Trapezoids"
+      },
+      {
+       "type": "picture",
+       "label": "What Makes a Trapezoid",
+       "img": "fig1"
+      }
+     ]
+    },
+    {
+     "name": "Isosceles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Three Matching Pairs",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "Three Matching Pairs",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Three Matching Pairs",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Why the Two Ends Match",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Midsegment",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "The Midsegment Theorem for Trapezoids",
+       "img": "fig6"
+      },
+      {
+       "type": "moment",
+       "text": "Prove the Midsegment Theorem for Trapezoids.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "picture",
+       "label": "When One Base Shrinks to a Point",
+       "img": "fig7"
+      },
+      {
+       "type": "picture",
+       "label": "When One Base Shrinks to a Point",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "When One Base Shrinks to a Point",
+       "img": "fig9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "6-06-proving-trapezoids.html",
+   "heading": "Lesson 6.06",
+   "title": "Proving Trapezoids",
+   "folder": "6.06 - Proving Trapezoids",
+   "activities": [
+    {
+     "name": "Classify",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Proving Trapezoids"
+      },
+      {
+       "type": "picture",
+       "label": "What Makes It Isosceles",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "What Makes It Isosceles",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "What Makes It Isosceles",
+       "img": "fig3"
+      }
+     ]
+    },
+    {
+     "name": "Trapezoids",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Two Facts About Angles",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Two Facts About Angles",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Isosceles",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Proving the Legs Congruent",
+       "img": "fig6"
+      },
+      {
+       "type": "moment",
+       "text": "Prove that the base angles of an isosceles trapezoid are congruent.",
+       "short": "Example 4",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "6-07-classifying-quadrilaterals.html",
+   "heading": "Lesson 6.07",
+   "title": "Classifying Quadrilaterals",
+   "folder": "6.07 - Classifying Quadrilaterals",
+   "activities": [
+    {
+     "name": "Family Tree",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Classifying Quadrilaterals"
+      },
+      {
+       "type": "picture",
+       "label": "A Tree of Names",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "What Each Name Requires",
+       "img": "fig2"
+      },
+      {
+       "type": "picture",
+       "label": "What Each Name Requires",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "What Each Name Requires",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "What Each Name Requires",
+       "img": "fig5"
+      },
+      {
+       "type": "picture",
+       "label": "What Each Name Requires",
+       "img": "fig6"
+      },
+      {
+       "type": "picture",
+       "label": "What Each Name Requires",
+       "img": "fig7"
+      },
+      {
+       "type": "moment",
+       "text": "Complete the sentence with always, sometimes or never: “A rectangle is ___ a rhombus.”",
+       "short": "Example 1",
+       "imgs": []
+      }
+     ]
+    },
+    {
+     "name": "The Clues",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Why the Diagonal Tests Work",
+       "img": "fig8"
+      },
+      {
+       "type": "picture",
+       "label": "Why the Diagonal Tests Work",
+       "img": "fig9"
+      }
+     ]
+    },
+    {
+     "name": "Best Name",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A quadrilateral has four congruent sides and four right angles. Give every name that fits it, and its most specific name.",
+       "short": "Example 3",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "A quadrilateral has exactly one pair of parallel sides, and its non-parallel sides are congruent. Give every name that fits it, and its most specific name.",
+       "short": "Example 4",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "In parallelogram ABCD, m∠A = (7x + 6)°, m∠B = (11x − 6)°, AB = 2x + 5 and BC = 4x − 15. Find its most specific name.",
+       "short": "Example 5",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "6-08-similar-quadrilaterals.html",
+   "heading": "Lesson 6.08",
+   "title": "Similar Quadrilaterals",
+   "folder": "6.08 - Similar Quadrilaterals",
+   "activities": [
+    {
+     "name": "Two Checks",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Similar Quadrilaterals"
+      },
+      {
+       "type": "picture",
+       "label": "No Shortcut for Quadrilaterals",
+       "img": "fig1"
+      },
+      {
+       "type": "picture",
+       "label": "No Shortcut for Quadrilaterals",
+       "img": "fig2"
+      }
+     ]
+    },
+    {
+     "name": "Missing Sides",
+     "cards": [
+      {
+       "type": "picture",
+       "label": "Borrow a Side",
+       "img": "fig3"
+      },
+      {
+       "type": "picture",
+       "label": "Borrow a Side",
+       "img": "fig4"
+      },
+      {
+       "type": "picture",
+       "label": "Borrow a Side",
+       "img": "fig5"
+      }
+     ]
+    },
+    {
+     "name": "Scale Models",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "An architect is making a scale model of a rectangular building. The scale is 1 : 50, model to actual. The model is 10 inches long. How long is the actual building?",
+       "short": "Example 5",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "On a plan, a rectangular room is 5 inches by 3 inches. The long wall of the actual room is 20 feet. How long is the short wall?",
+       "short": "Example 6",
+       "imgs": []
+      },
+      {
+       "type": "moment",
+       "text": "You want to enlarge a photograph that is 8 inches by 10 inches to fill a frame that is 11 inches by 14 inches. Can the whole photograph fill the frame exactly?",
+       "short": "Example 7",
+       "imgs": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3533 @@
+{
+ "version": 1,
+ "module": "Geometry Honors",
+ "made": "2027-01-01",
+ "lessons": [
+  {
+   "page": "1-01-defining-and-identifying-points-lines-planes-and-more.html",
+   "heading": "Lesson 1.01",
+   "title": "Defining and Identifying Points, Lines, Planes, and More",
+   "folder": "1.01 - Defining and Identifying Points, Lines,",
+   "combined": {
+    "path": "1.01 - Defining and Identifying Points, Lines,/Lesson 1.01 - all cards.pdf",
+    "bytes": 97001
+   },
+   "files": [
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Points and Lines/01 - Sign - Defining and Identifying Points, Lines, Planes, and More.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Points and Lines/01 - Sign - Defining and Identifying Points, Lines, Planes, and More.jpg",
+     "activity": "Points and Lines",
+     "label": "Defining and Identifying Points, Lines, Planes, and More",
+     "bytes": 18276
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Points and Lines/02 - Points and Lines Draw, Say, Write.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Points and Lines/02 - Points and Lines Draw, Say, Write.jpg",
+     "activity": "Points and Lines",
+     "label": "Points and Lines: Draw, Say, Write",
+     "bytes": 20880
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Points and Lines/03 - Points and Lines Draw, Say, Write.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Points and Lines/03 - Points and Lines Draw, Say, Write.jpg",
+     "activity": "Points and Lines",
+     "label": "Points and Lines: Draw, Say, Write",
+     "bytes": 25986
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Points and Lines/04 - Example 2.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Points and Lines/04 - Example 2.jpg",
+     "activity": "Points and Lines",
+     "label": "Example 2",
+     "bytes": 23456
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Planes/01 - Planes Draw, Say, Write.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Planes/01 - Planes Draw, Say, Write.jpg",
+     "activity": "Planes",
+     "label": "Planes: Draw, Say, Write",
+     "bytes": 34397
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Planes/02 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Planes/02 - Moment 1 - Example 4.jpg",
+     "activity": "Planes",
+     "label": "A tent stands on flat ground. Its corners are W, X, Y and Z, and T is the top of its center pole. Are W, X, Y and Z coplanar? Are W, X, Y and T?",
+     "bytes": 20977
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Rays and Segments/01 - Line, Ray, Segment Read the Mark.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Rays and Segments/01 - Line, Ray, Segment Read the Mark.jpg",
+     "activity": "Rays and Segments",
+     "label": "Line, Ray, Segment: Read the Mark",
+     "bytes": 23446
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Rays and Segments/02 - Line, Ray, Segment Read the Mark.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Rays and Segments/02 - Line, Ray, Segment Read the Mark.jpg",
+     "activity": "Rays and Segments",
+     "label": "Line, Ray, Segment: Read the Mark",
+     "bytes": 22995
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Rays and Segments/03 - Line, Ray, Segment Read the Mark.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Rays and Segments/03 - Line, Ray, Segment Read the Mark.jpg",
+     "activity": "Rays and Segments",
+     "label": "Line, Ray, Segment: Read the Mark",
+     "bytes": 22484
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Rays and Segments/04 - Rays and Opposite Rays.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Rays and Segments/04 - Rays and Opposite Rays.jpg",
+     "activity": "Rays and Segments",
+     "label": "Rays and Opposite Rays",
+     "bytes": 28283
+    },
+    {
+     "path": "1.01 - Defining and Identifying Points, Lines,/Rays and Segments/05 - What Two Endpoints Tell You.pdf",
+     "thumb": "thumbs/1.01 - Defining and Identifying Points, Lines,/Rays and Segments/05 - What Two Endpoints Tell You.jpg",
+     "activity": "Rays and Segments",
+     "label": "What Two Endpoints Tell You",
+     "bytes": 30309
+    }
+   ]
+  },
+  {
+   "page": "1-02-line-segments.html",
+   "heading": "Lesson 1.02",
+   "title": "Line Segments",
+   "folder": "1.02 - Line Segments",
+   "combined": {
+    "path": "1.02 - Line Segments/Lesson 1.02 - all cards.pdf",
+    "bytes": 193406
+   },
+   "files": [
+    {
+     "path": "1.02 - Line Segments/Segments/01 - Sign - Line Segments.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/Segments/01 - Sign - Line Segments.jpg",
+     "activity": "Segments",
+     "label": "Line Segments",
+     "bytes": 15589
+    },
+    {
+     "path": "1.02 - Line Segments/Segments/02 - Two Points, One Line.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/Segments/02 - Two Points, One Line.jpg",
+     "activity": "Segments",
+     "label": "Two Points, One Line",
+     "bytes": 29531
+    },
+    {
+     "path": "1.02 - Line Segments/Segments/03 - Lines, Segments and Lengths.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/Segments/03 - Lines, Segments and Lengths.jpg",
+     "activity": "Segments",
+     "label": "Lines, Segments and Lengths",
+     "bytes": 25993
+    },
+    {
+     "path": "1.02 - Line Segments/Segments/04 - Lines, Segments and Lengths.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/Segments/04 - Lines, Segments and Lengths.jpg",
+     "activity": "Segments",
+     "label": "Lines, Segments and Lengths",
+     "bytes": 25495
+    },
+    {
+     "path": "1.02 - Line Segments/Length/01 - The Ruler Postulate.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/Length/01 - The Ruler Postulate.jpg",
+     "activity": "Length",
+     "label": "The Ruler Postulate",
+     "bytes": 33492
+    },
+    {
+     "path": "1.02 - Line Segments/Length/02 - Example 5.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/Length/02 - Example 5.jpg",
+     "activity": "Length",
+     "label": "Example 5",
+     "bytes": 29668
+    },
+    {
+     "path": "1.02 - Line Segments/The Copy/01 - Two Tools, Four Steps.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/The Copy/01 - Two Tools, Four Steps.jpg",
+     "activity": "The Copy",
+     "label": "Two Tools, Four Steps",
+     "bytes": 28405
+    },
+    {
+     "path": "1.02 - Line Segments/The Copy/02 - Two Tools, Four Steps.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/The Copy/02 - Two Tools, Four Steps.jpg",
+     "activity": "The Copy",
+     "label": "Two Tools, Four Steps",
+     "bytes": 33490
+    },
+    {
+     "path": "1.02 - Line Segments/The Copy/03 - Two Tools, Four Steps.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/The Copy/03 - Two Tools, Four Steps.jpg",
+     "activity": "The Copy",
+     "label": "Two Tools, Four Steps",
+     "bytes": 34719
+    },
+    {
+     "path": "1.02 - Line Segments/The Copy/04 - Two Tools, Four Steps.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/The Copy/04 - Two Tools, Four Steps.jpg",
+     "activity": "The Copy",
+     "label": "Two Tools, Four Steps",
+     "bytes": 31933
+    },
+    {
+     "path": "1.02 - Line Segments/The Copy/05 - Why the Copy Is Exact.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/The Copy/05 - Why the Copy Is Exact.jpg",
+     "activity": "The Copy",
+     "label": "Why the Copy Is Exact",
+     "bytes": 42595
+    },
+    {
+     "path": "1.02 - Line Segments/The Copy/06 - Example 8.pdf",
+     "thumb": "thumbs/1.02 - Line Segments/The Copy/06 - Example 8.jpg",
+     "activity": "The Copy",
+     "label": "Example 8",
+     "bytes": 37543
+    }
+   ]
+  },
+  {
+   "page": "1-03-relationships-of-lines-and-line-segments.html",
+   "heading": "Lesson 1.03",
+   "title": "Relationships of Lines and Line Segments",
+   "folder": "1.03 - Relationships of Lines and Line Segments",
+   "combined": {
+    "path": "1.03 - Relationships of Lines and Line Segments/Lesson 1.03 - all cards.pdf",
+    "bytes": 110462
+   },
+   "files": [
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Betweenness/01 - Sign - Relationships of Lines and Line Segments.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Betweenness/01 - Sign - Relationships of Lines and Line Segments.jpg",
+     "activity": "Betweenness",
+     "label": "Relationships of Lines and Line Segments",
+     "bytes": 18728
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Betweenness/02 - On the Same Line, and In Between.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Betweenness/02 - On the Same Line, and In Between.jpg",
+     "activity": "Betweenness",
+     "label": "On the Same Line, and In Between",
+     "bytes": 23639
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Betweenness/03 - On the Same Line, and In Between.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Betweenness/03 - On the Same Line, and In Between.jpg",
+     "activity": "Betweenness",
+     "label": "On the Same Line, and In Between",
+     "bytes": 24370
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Betweenness/04 - Example 1.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Betweenness/04 - Example 1.jpg",
+     "activity": "Betweenness",
+     "label": "Example 1",
+     "bytes": 25106
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Betweenness/05 - Length on a Number Line.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Betweenness/05 - Length on a Number Line.jpg",
+     "activity": "Betweenness",
+     "label": "Length on a Number Line",
+     "bytes": 26986
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Betweenness/06 - Segments, Lengths and Tick Marks.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Betweenness/06 - Segments, Lengths and Tick Marks.jpg",
+     "activity": "Betweenness",
+     "label": "Segments, Lengths and Tick Marks",
+     "bytes": 25385
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Midpoints/01 - The Midpoint Theorem.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Midpoints/01 - The Midpoint Theorem.jpg",
+     "activity": "Midpoints",
+     "label": "The Midpoint Theorem",
+     "bytes": 22887
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Midpoints/02 - Example 2.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Midpoints/02 - Example 2.jpg",
+     "activity": "Midpoints",
+     "label": "Example 2",
+     "bytes": 32113
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Midpoints/03 - Example 4.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Midpoints/03 - Example 4.jpg",
+     "activity": "Midpoints",
+     "label": "Example 4",
+     "bytes": 33204
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Segment Addition/01 - The Segment Addition Postulate.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Segment Addition/01 - The Segment Addition Postulate.jpg",
+     "activity": "Segment Addition",
+     "label": "The Segment Addition Postulate",
+     "bytes": 27618
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Segment Addition/02 - Moment 1 - Example 5.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Segment Addition/02 - Moment 1 - Example 5.jpg",
+     "activity": "Segment Addition",
+     "label": "E is between D and F, with DE = 5 units and EF = 9 units. Find DF.",
+     "bytes": 19513
+    },
+    {
+     "path": "1.03 - Relationships of Lines and Line Segments/Segment Addition/03 - Moment 2 - Example 7.pdf",
+     "thumb": "thumbs/1.03 - Relationships of Lines and Line Segments/Segment Addition/03 - Moment 2 - Example 7.jpg",
+     "activity": "Segment Addition",
+     "label": "Z is between X and Y. XY = 15 units and XZ = 9.7 units. Find ZY.",
+     "bytes": 20178
+    }
+   ]
+  },
+  {
+   "page": "1-04-lines-and-bisectors.html",
+   "heading": "Lesson 1.04",
+   "title": "Lines and Bisectors",
+   "folder": "1.04 - Lines and Bisectors",
+   "combined": {
+    "path": "1.04 - Lines and Bisectors/Lesson 1.04 - all cards.pdf",
+    "bytes": 321477
+   },
+   "files": [
+    {
+     "path": "1.04 - Lines and Bisectors/Bisectors/01 - Sign - Lines and Bisectors.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Bisectors/01 - Sign - Lines and Bisectors.jpg",
+     "activity": "Bisectors",
+     "label": "Lines and Bisectors",
+     "bytes": 17046
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/Bisectors/02 - Lines, Segments and Bisectors.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Bisectors/02 - Lines, Segments and Bisectors.jpg",
+     "activity": "Bisectors",
+     "label": "Lines, Segments and Bisectors",
+     "bytes": 27496
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/Bisectors/03 - Lines, Segments and Bisectors.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Bisectors/03 - Lines, Segments and Bisectors.jpg",
+     "activity": "Bisectors",
+     "label": "Lines, Segments and Bisectors",
+     "bytes": 22232
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/Bisectors/04 - Lines, Segments and Bisectors.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Bisectors/04 - Lines, Segments and Bisectors.jpg",
+     "activity": "Bisectors",
+     "label": "Lines, Segments and Bisectors",
+     "bytes": 29202
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/Bisectors/05 - Lines, Segments and Bisectors.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Bisectors/05 - Lines, Segments and Bisectors.jpg",
+     "activity": "Bisectors",
+     "label": "Lines, Segments and Bisectors",
+     "bytes": 40665
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/Bisectors/06 - Lines, Segments and Bisectors.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Bisectors/06 - Lines, Segments and Bisectors.jpg",
+     "activity": "Bisectors",
+     "label": "Lines, Segments and Bisectors",
+     "bytes": 40389
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/The Construction/01 - Three Steps with Two Tools.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/The Construction/01 - Three Steps with Two Tools.jpg",
+     "activity": "The Construction",
+     "label": "Three Steps with Two Tools",
+     "bytes": 41963
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/The Construction/02 - Three Steps with Two Tools.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/The Construction/02 - Three Steps with Two Tools.jpg",
+     "activity": "The Construction",
+     "label": "Three Steps with Two Tools",
+     "bytes": 40649
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/The Construction/03 - Three Steps with Two Tools.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/The Construction/03 - Three Steps with Two Tools.jpg",
+     "activity": "The Construction",
+     "label": "Three Steps with Two Tools",
+     "bytes": 42428
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/The Construction/04 - Example 2.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/The Construction/04 - Example 2.jpg",
+     "activity": "The Construction",
+     "label": "Example 2",
+     "bytes": 59224
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/Equal Distances/01 - Why the Construction Works.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Equal Distances/01 - Why the Construction Works.jpg",
+     "activity": "Equal Distances",
+     "label": "Why the Construction Works",
+     "bytes": 71065
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/Equal Distances/02 - The Perpendicular Bisector Theorem.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Equal Distances/02 - The Perpendicular Bisector Theorem.jpg",
+     "activity": "Equal Distances",
+     "label": "The Perpendicular Bisector Theorem",
+     "bytes": 40224
+    },
+    {
+     "path": "1.04 - Lines and Bisectors/Equal Distances/03 - Example 3.pdf",
+     "thumb": "thumbs/1.04 - Lines and Bisectors/Equal Distances/03 - Example 3.jpg",
+     "activity": "Equal Distances",
+     "label": "Example 3",
+     "bytes": 54034
+    }
+   ]
+  },
+  {
+   "page": "1-05-angles.html",
+   "heading": "Lesson 1.05",
+   "title": "Angles",
+   "folder": "1.05 - Angles",
+   "combined": {
+    "path": "1.05 - Angles/Lesson 1.05 - all cards.pdf",
+    "bytes": 566370
+   },
+   "files": [
+    {
+     "path": "1.05 - Angles/Naming Angles/01 - Sign - Angles.pdf",
+     "thumb": "thumbs/1.05 - Angles/Naming Angles/01 - Sign - Angles.jpg",
+     "activity": "Naming Angles",
+     "label": "Angles",
+     "bytes": 16007
+    },
+    {
+     "path": "1.05 - Angles/Naming Angles/02 - The Parts of an Angle.pdf",
+     "thumb": "thumbs/1.05 - Angles/Naming Angles/02 - The Parts of an Angle.jpg",
+     "activity": "Naming Angles",
+     "label": "The Parts of an Angle",
+     "bytes": 45440
+    },
+    {
+     "path": "1.05 - Angles/Naming Angles/03 - The Parts of an Angle.pdf",
+     "thumb": "thumbs/1.05 - Angles/Naming Angles/03 - The Parts of an Angle.jpg",
+     "activity": "Naming Angles",
+     "label": "The Parts of an Angle",
+     "bytes": 22968
+    },
+    {
+     "path": "1.05 - Angles/Measuring/01 - Line Up, Then Read.pdf",
+     "thumb": "thumbs/1.05 - Angles/Measuring/01 - Line Up, Then Read.jpg",
+     "activity": "Measuring",
+     "label": "Line Up, Then Read",
+     "bytes": 131547
+    },
+    {
+     "path": "1.05 - Angles/Measuring/02 - Line Up, Then Read.pdf",
+     "thumb": "thumbs/1.05 - Angles/Measuring/02 - Line Up, Then Read.jpg",
+     "activity": "Measuring",
+     "label": "Line Up, Then Read",
+     "bytes": 134145
+    },
+    {
+     "path": "1.05 - Angles/Measuring/03 - Four Types of Angles.pdf",
+     "thumb": "thumbs/1.05 - Angles/Measuring/03 - Four Types of Angles.jpg",
+     "activity": "Measuring",
+     "label": "Four Types of Angles",
+     "bytes": 23893
+    },
+    {
+     "path": "1.05 - Angles/Measuring/04 - Four Types of Angles.pdf",
+     "thumb": "thumbs/1.05 - Angles/Measuring/04 - Four Types of Angles.jpg",
+     "activity": "Measuring",
+     "label": "Four Types of Angles",
+     "bytes": 23920
+    },
+    {
+     "path": "1.05 - Angles/Measuring/05 - Four Types of Angles.pdf",
+     "thumb": "thumbs/1.05 - Angles/Measuring/05 - Four Types of Angles.jpg",
+     "activity": "Measuring",
+     "label": "Four Types of Angles",
+     "bytes": 26754
+    },
+    {
+     "path": "1.05 - Angles/Measuring/06 - Four Types of Angles.pdf",
+     "thumb": "thumbs/1.05 - Angles/Measuring/06 - Four Types of Angles.jpg",
+     "activity": "Measuring",
+     "label": "Four Types of Angles",
+     "bytes": 24998
+    },
+    {
+     "path": "1.05 - Angles/Copying/01 - Copy an Angle in Six Steps.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/01 - Copy an Angle in Six Steps.jpg",
+     "activity": "Copying",
+     "label": "Copy an Angle in Six Steps",
+     "bytes": 24652
+    },
+    {
+     "path": "1.05 - Angles/Copying/02 - Copy an Angle in Six Steps.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/02 - Copy an Angle in Six Steps.jpg",
+     "activity": "Copying",
+     "label": "Copy an Angle in Six Steps",
+     "bytes": 43049
+    },
+    {
+     "path": "1.05 - Angles/Copying/03 - Copy an Angle in Six Steps.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/03 - Copy an Angle in Six Steps.jpg",
+     "activity": "Copying",
+     "label": "Copy an Angle in Six Steps",
+     "bytes": 35626
+    },
+    {
+     "path": "1.05 - Angles/Copying/04 - Copy an Angle in Six Steps.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/04 - Copy an Angle in Six Steps.jpg",
+     "activity": "Copying",
+     "label": "Copy an Angle in Six Steps",
+     "bytes": 62077
+    },
+    {
+     "path": "1.05 - Angles/Copying/05 - Copy an Angle in Six Steps.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/05 - Copy an Angle in Six Steps.jpg",
+     "activity": "Copying",
+     "label": "Copy an Angle in Six Steps",
+     "bytes": 39794
+    },
+    {
+     "path": "1.05 - Angles/Copying/06 - Copy an Angle in Six Steps.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/06 - Copy an Angle in Six Steps.jpg",
+     "activity": "Copying",
+     "label": "Copy an Angle in Six Steps",
+     "bytes": 61407
+    },
+    {
+     "path": "1.05 - Angles/Copying/07 - Why the Copy Is Exact.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/07 - Why the Copy Is Exact.jpg",
+     "activity": "Copying",
+     "label": "Why the Copy Is Exact",
+     "bytes": 67567
+    },
+    {
+     "path": "1.05 - Angles/Copying/08 - Example 5.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/08 - Example 5.jpg",
+     "activity": "Copying",
+     "label": "Example 5",
+     "bytes": 47508
+    },
+    {
+     "path": "1.05 - Angles/Copying/09 - Moment 1 - Example 6.pdf",
+     "thumb": "thumbs/1.05 - Angles/Copying/09 - Moment 1 - Example 6.jpg",
+     "activity": "Copying",
+     "label": "∠GCT is a copy of ∠EDF. m∠EDF = (4x + 7)° and m∠GCT = (6x − 15)°. Find the measure of each angle and classify it.",
+     "bytes": 29769
+    }
+   ]
+  },
+  {
+   "page": "1-06-angle-relationships.html",
+   "heading": "Lesson 1.06",
+   "title": "Angle Relationships",
+   "folder": "1.06 - Angle Relationships",
+   "combined": {
+    "path": "1.06 - Angle Relationships/Lesson 1.06 - all cards.pdf",
+    "bytes": 374332
+   },
+   "files": [
+    {
+     "path": "1.06 - Angle Relationships/90 and 180/01 - Sign - Angle Relationships.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/90 and 180/01 - Sign - Angle Relationships.jpg",
+     "activity": "90° and 180°",
+     "label": "Angle Relationships",
+     "bytes": 17602
+    },
+    {
+     "path": "1.06 - Angle Relationships/90 and 180/02 - Complementary Angles.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/90 and 180/02 - Complementary Angles.jpg",
+     "activity": "90° and 180°",
+     "label": "Complementary Angles",
+     "bytes": 50970
+    },
+    {
+     "path": "1.06 - Angle Relationships/90 and 180/03 - Complementary Angles.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/90 and 180/03 - Complementary Angles.jpg",
+     "activity": "90° and 180°",
+     "label": "Complementary Angles",
+     "bytes": 36686
+    },
+    {
+     "path": "1.06 - Angle Relationships/90 and 180/04 - Supplementary Angles.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/90 and 180/04 - Supplementary Angles.jpg",
+     "activity": "90° and 180°",
+     "label": "Supplementary Angles",
+     "bytes": 41874
+    },
+    {
+     "path": "1.06 - Angle Relationships/90 and 180/05 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/90 and 180/05 - Moment 1 - Example 1.jpg",
+     "activity": "90° and 180°",
+     "label": "∠A and ∠B are supplementary, and m∠B = 65°. What is m∠A?",
+     "bytes": 28638
+    },
+    {
+     "path": "1.06 - Angle Relationships/90 and 180/06 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/90 and 180/06 - Moment 2 - Example 2.jpg",
+     "activity": "90° and 180°",
+     "label": "∠P and ∠Q are complementary, and m∠P = 27°. What is m∠Q?",
+     "bytes": 28372
+    },
+    {
+     "path": "1.06 - Angle Relationships/90 and 180/07 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/90 and 180/07 - Moment 3 - Example 3.jpg",
+     "activity": "90° and 180°",
+     "label": "The measure of an angle is 20° more than the measure of its complement. Find both measures.",
+     "bytes": 19805
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/01 - Adjacent Angles.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/01 - Adjacent Angles.jpg",
+     "activity": "Side by Side",
+     "label": "Adjacent Angles",
+     "bytes": 34816
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/02 - Adjacent Angles.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/02 - Adjacent Angles.jpg",
+     "activity": "Side by Side",
+     "label": "Adjacent Angles",
+     "bytes": 37490
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/03 - Adjacent Angles.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/03 - Adjacent Angles.jpg",
+     "activity": "Side by Side",
+     "label": "Adjacent Angles",
+     "bytes": 36292
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/04 - The Angle Addition Postulate.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/04 - The Angle Addition Postulate.jpg",
+     "activity": "Side by Side",
+     "label": "The Angle Addition Postulate",
+     "bytes": 40989
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/05 - Linear Pairs.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/05 - Linear Pairs.jpg",
+     "activity": "Side by Side",
+     "label": "Linear Pairs",
+     "bytes": 32820
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/06 - Linear Pairs.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/06 - Linear Pairs.jpg",
+     "activity": "Side by Side",
+     "label": "Linear Pairs",
+     "bytes": 28081
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/07 - Linear Pairs.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/07 - Linear Pairs.jpg",
+     "activity": "Side by Side",
+     "label": "Linear Pairs",
+     "bytes": 30541
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/08 - Linear Pairs.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/08 - Linear Pairs.jpg",
+     "activity": "Side by Side",
+     "label": "Linear Pairs",
+     "bytes": 32682
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/09 - Linear Pairs.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/09 - Linear Pairs.jpg",
+     "activity": "Side by Side",
+     "label": "Linear Pairs",
+     "bytes": 45819
+    },
+    {
+     "path": "1.06 - Angle Relationships/Side by Side/10 - Try It Side by Side.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Side by Side/10 - Try It Side by Side.jpg",
+     "activity": "Side by Side",
+     "label": "Try It: Side by Side",
+     "bytes": 33399
+    },
+    {
+     "path": "1.06 - Angle Relationships/Vertical Angles/01 - Vertical Angles.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Vertical Angles/01 - Vertical Angles.jpg",
+     "activity": "Vertical Angles",
+     "label": "Vertical Angles",
+     "bytes": 61287
+    },
+    {
+     "path": "1.06 - Angle Relationships/Vertical Angles/02 - Vertical Angles.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Vertical Angles/02 - Vertical Angles.jpg",
+     "activity": "Vertical Angles",
+     "label": "Vertical Angles",
+     "bytes": 44307
+    },
+    {
+     "path": "1.06 - Angle Relationships/Vertical Angles/03 - Moment 1 - Example 6.pdf",
+     "thumb": "thumbs/1.06 - Angle Relationships/Vertical Angles/03 - Moment 1 - Example 6.jpg",
+     "activity": "Vertical Angles",
+     "label": "Prove that vertical angles are congruent.",
+     "bytes": 17985
+    }
+   ]
+  },
+  {
+   "page": "1-07-angles-and-bisectors.html",
+   "heading": "Lesson 1.07",
+   "title": "Angles and Bisectors",
+   "folder": "1.07 - Angles and Bisectors",
+   "combined": {
+    "path": "1.07 - Angles and Bisectors/Lesson 1.07 - all cards.pdf",
+    "bytes": 315582
+   },
+   "files": [
+    {
+     "path": "1.07 - Angles and Bisectors/Bisectors/01 - Sign - Angles and Bisectors.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/Bisectors/01 - Sign - Angles and Bisectors.jpg",
+     "activity": "Bisectors",
+     "label": "Angles and Bisectors",
+     "bytes": 18094
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/Bisectors/02 - Any Ray Inside, or the Bisector.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/Bisectors/02 - Any Ray Inside, or the Bisector.jpg",
+     "activity": "Bisectors",
+     "label": "Any Ray Inside, or the Bisector?",
+     "bytes": 36101
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/Bisectors/03 - Any Ray Inside, or the Bisector.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/Bisectors/03 - Any Ray Inside, or the Bisector.jpg",
+     "activity": "Bisectors",
+     "label": "Any Ray Inside, or the Bisector?",
+     "bytes": 35764
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/Bisectors/04 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/Bisectors/04 - Moment 1 - Example 1.jpg",
+     "activity": "Bisectors",
+     "label": "AD bisects ∠BAC, and m∠DAC = 43°. Find m∠BAD and m∠BAC.",
+     "bytes": 27721
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/Bisectors/05 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/Bisectors/05 - Moment 2 - Example 2.jpg",
+     "activity": "Bisectors",
+     "label": "EH bisects ∠FEG. m∠FEH = (4x − 20)° and m∠HEG = (2x + 18)°. Find the measures of ∠FEH, ∠HEG and ∠FEG.",
+     "bytes": 28545
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/Find the Angles/01 - Four Facts That Find Angles.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/Find the Angles/01 - Four Facts That Find Angles.jpg",
+     "activity": "Find the Angles",
+     "label": "Four Facts That Find Angles",
+     "bytes": 37936
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/The Construction/01 - Four Steps with Two Tools.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/The Construction/01 - Four Steps with Two Tools.jpg",
+     "activity": "The Construction",
+     "label": "Four Steps with Two Tools",
+     "bytes": 43239
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/The Construction/02 - Four Steps with Two Tools.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/The Construction/02 - Four Steps with Two Tools.jpg",
+     "activity": "The Construction",
+     "label": "Four Steps with Two Tools",
+     "bytes": 48116
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/The Construction/03 - Four Steps with Two Tools.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/The Construction/03 - Four Steps with Two Tools.jpg",
+     "activity": "The Construction",
+     "label": "Four Steps with Two Tools",
+     "bytes": 40329
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/The Construction/04 - Four Steps with Two Tools.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/The Construction/04 - Four Steps with Two Tools.jpg",
+     "activity": "The Construction",
+     "label": "Four Steps with Two Tools",
+     "bytes": 45863
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/The Construction/05 - Example 6.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/The Construction/05 - Example 6.jpg",
+     "activity": "The Construction",
+     "label": "Example 6",
+     "bytes": 60357
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/The Construction/06 - Why the Construction Works.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/The Construction/06 - Why the Construction Works.jpg",
+     "activity": "The Construction",
+     "label": "Why the Construction Works",
+     "bytes": 50828
+    },
+    {
+     "path": "1.07 - Angles and Bisectors/The Construction/07 - Equally Far from Both Sides.pdf",
+     "thumb": "thumbs/1.07 - Angles and Bisectors/The Construction/07 - Equally Far from Both Sides.jpg",
+     "activity": "The Construction",
+     "label": "Equally Far from Both Sides",
+     "bytes": 60099
+    }
+   ]
+  },
+  {
+   "page": "1-08-parallel-lines-and-a-transversal.html",
+   "heading": "Lesson 1.08",
+   "title": "Parallel Lines and a Transversal",
+   "folder": "1.08 - Parallel Lines and a Transversal",
+   "combined": {
+    "path": "1.08 - Parallel Lines and a Transversal/Lesson 1.08 - all cards.pdf",
+    "bytes": 287584
+   },
+   "files": [
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Angle Pairs/01 - Sign - Parallel Lines and a Transversal.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Angle Pairs/01 - Sign - Parallel Lines and a Transversal.jpg",
+     "activity": "Angle Pairs",
+     "label": "Parallel Lines and a Transversal",
+     "bytes": 17409
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Angle Pairs/02 - Two Lines and a Transversal.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Angle Pairs/02 - Two Lines and a Transversal.jpg",
+     "activity": "Angle Pairs",
+     "label": "Two Lines and a Transversal",
+     "bytes": 38829
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Angle Pairs/03 - Four Kinds of Angle Pairs.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Angle Pairs/03 - Four Kinds of Angle Pairs.jpg",
+     "activity": "Angle Pairs",
+     "label": "Four Kinds of Angle Pairs",
+     "bytes": 51720
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Angle Pairs/04 - Four Kinds of Angle Pairs.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Angle Pairs/04 - Four Kinds of Angle Pairs.jpg",
+     "activity": "Angle Pairs",
+     "label": "Four Kinds of Angle Pairs",
+     "bytes": 52843
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Angle Pairs/05 - Four Kinds of Angle Pairs.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Angle Pairs/05 - Four Kinds of Angle Pairs.jpg",
+     "activity": "Angle Pairs",
+     "label": "Four Kinds of Angle Pairs",
+     "bytes": 52365
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Angle Pairs/06 - Four Kinds of Angle Pairs.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Angle Pairs/06 - Four Kinds of Angle Pairs.jpg",
+     "activity": "Angle Pairs",
+     "label": "Four Kinds of Angle Pairs",
+     "bytes": 52744
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Parallel Lines/01 - One Postulate, Three Theorems.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Parallel Lines/01 - One Postulate, Three Theorems.jpg",
+     "activity": "Parallel Lines",
+     "label": "One Postulate, Three Theorems",
+     "bytes": 38511
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Parallel Lines/02 - Same Name, Different Lines.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Parallel Lines/02 - Same Name, Different Lines.jpg",
+     "activity": "Parallel Lines",
+     "label": "Same Name, Different Lines",
+     "bytes": 37558
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Parallel Lines/03 - Same Name, Different Lines.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Parallel Lines/03 - Same Name, Different Lines.jpg",
+     "activity": "Parallel Lines",
+     "label": "Same Name, Different Lines",
+     "bytes": 40623
+    },
+    {
+     "path": "1.08 - Parallel Lines and a Transversal/Find Angles/01 - Example 6.pdf",
+     "thumb": "thumbs/1.08 - Parallel Lines and a Transversal/Find Angles/01 - Example 6.jpg",
+     "activity": "Find Angles",
+     "label": "Example 6",
+     "bytes": 58449
+    }
+   ]
+  },
+  {
+   "page": "2-01-statements-not-and-truth-tables.html",
+   "heading": "Lesson 2.01",
+   "title": "Statements, Not, and Truth Tables",
+   "folder": "2.01 - Statements, Not, and Truth Tables",
+   "combined": {
+    "path": "2.01 - Statements, Not, and Truth Tables/Lesson 2.01 - all cards.pdf",
+    "bytes": 82980
+   },
+   "files": [
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Statements/01 - Sign - Statements, Not, and Truth Tables.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Statements/01 - Sign - Statements, Not, and Truth Tables.jpg",
+     "activity": "Statements",
+     "label": "Statements, Not, and Truth Tables",
+     "bytes": 17445
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/01 - Moment 1 - Example 2.jpg",
+     "activity": "Negation",
+     "label": "Let p be “The shape is a circle.” Write ~p in words in four ways.",
+     "bytes": 20454
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/02 - Deny the Claim, and Nothing More.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/02 - Deny the Claim, and Nothing More.jpg",
+     "activity": "Negation",
+     "label": "Deny the Claim, and Nothing More",
+     "bytes": 26230
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/03 - Deny the Claim, and Nothing More.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/03 - Deny the Claim, and Nothing More.jpg",
+     "activity": "Negation",
+     "label": "Deny the Claim, and Nothing More",
+     "bytes": 22488
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/04 - Deny the Claim, and Nothing More.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/04 - Deny the Claim, and Nothing More.jpg",
+     "activity": "Negation",
+     "label": "Deny the Claim, and Nothing More",
+     "bytes": 23861
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/05 - Moment 2 - Example 3.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/05 - Moment 2 - Example 3.jpg",
+     "activity": "Negation",
+     "label": "Let p be “The measure of angle A is greater than 90°.” Write ~p without the word “not.”",
+     "bytes": 21663
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/06 - Negate All and Some.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/06 - Negate All and Some.jpg",
+     "activity": "Negation",
+     "label": "Negate “All” and “Some”",
+     "bytes": 26952
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/07 - Negate All and Some.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/07 - Negate All and Some.jpg",
+     "activity": "Negation",
+     "label": "Negate “All” and “Some”",
+     "bytes": 30271
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/08 - Negate All and Some.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/08 - Negate All and Some.jpg",
+     "activity": "Negation",
+     "label": "Negate “All” and “Some”",
+     "bytes": 30689
+    },
+    {
+     "path": "2.01 - Statements, Not, and Truth Tables/Negation/09 - Moment 3 - Example 4.pdf",
+     "thumb": "thumbs/2.01 - Statements, Not, and Truth Tables/Negation/09 - Moment 3 - Example 4.jpg",
+     "activity": "Negation",
+     "label": "Let p be “All quadrilaterals are rectangles.” Write ~p, and give the truth value of each statement.",
+     "bytes": 21612
+    }
+   ]
+  },
+  {
+   "page": "2-02-conditional-statements-and-their-truth-tables.html",
+   "heading": "Lesson 2.02",
+   "title": "Conditional Statements and Their Truth Tables",
+   "folder": "2.02 - Conditional Statements and Their Truth T",
+   "combined": {
+    "path": "2.02 - Conditional Statements and Their Truth T/Lesson 2.02 - all cards.pdf",
+    "bytes": 119854
+   },
+   "files": [
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/If and Then/01 - Sign - Conditional Statements and Their Truth Tables.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/If and Then/01 - Sign - Conditional Statements and Their Truth Tables.jpg",
+     "activity": "If and Then",
+     "label": "Conditional Statements and Their Truth Tables",
+     "bytes": 18095
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/If and Then/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/If and Then/02 - Moment 1 - Example 1.jpg",
+     "activity": "If and Then",
+     "label": "Rewrite as a conditional statement: “All squares have four sides.”",
+     "bytes": 20481
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/If and Then/03 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/If and Then/03 - Moment 2 - Example 2.jpg",
+     "activity": "If and Then",
+     "label": "Rewrite as a conditional statement: “All supplementary angle pairs have measures with a sum of 180°.”",
+     "bytes": 21694
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/If and Then/04 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/If and Then/04 - Moment 3 - Example 3.jpg",
+     "activity": "If and Then",
+     "label": "Identify the hypothesis and the conclusion: “If a triangle is equilateral, then it has three sides of equal length.”",
+     "bytes": 20475
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/If and Then/05 - Moment 4 - Example 4.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/If and Then/05 - Moment 4 - Example 4.jpg",
+     "activity": "If and Then",
+     "label": "Identify the hypothesis and the conclusion: “If an angle is acute, then it measures less than 90°.”",
+     "bytes": 20475
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/If and Then/06 - Moment 5 - Example 5.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/If and Then/06 - Moment 5 - Example 5.jpg",
+     "activity": "If and Then",
+     "label": "A library sign says, “A borrower pays a late fee if a book comes back after its due date.” Identify p and q, and rewrite the rule in if-then form.",
+     "bytes": 21708
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/Truth Table/01 - Why a False Hypothesis Gives True.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/Truth Table/01 - Why a False Hypothesis Gives True.jpg",
+     "activity": "Truth Table",
+     "label": "Why a False Hypothesis Gives “True”",
+     "bytes": 67008
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/Detachment/01 - A Rule from Geometry.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/Detachment/01 - A Rule from Geometry.jpg",
+     "activity": "Detachment",
+     "label": "A Rule from Geometry",
+     "bytes": 37193
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/Detachment/02 - A Rule from Geometry.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/Detachment/02 - A Rule from Geometry.jpg",
+     "activity": "Detachment",
+     "label": "A Rule from Geometry",
+     "bytes": 23997
+    },
+    {
+     "path": "2.02 - Conditional Statements and Their Truth T/Detachment/03 - A Rule from Geometry.pdf",
+     "thumb": "thumbs/2.02 - Conditional Statements and Their Truth T/Detachment/03 - A Rule from Geometry.jpg",
+     "activity": "Detachment",
+     "label": "A Rule from Geometry",
+     "bytes": 27199
+    }
+   ]
+  },
+  {
+   "page": "2-03-validity-of-arguments-and-counterexamples.html",
+   "heading": "Lesson 2.03",
+   "title": "Validity of Arguments and Counterexamples",
+   "folder": "2.03 - Validity of Arguments and Counterexample",
+   "combined": {
+    "path": "2.03 - Validity of Arguments and Counterexample/Lesson 2.03 - all cards.pdf",
+    "bytes": 120799
+   },
+   "files": [
+    {
+     "path": "2.03 - Validity of Arguments and Counterexample/Arguments/01 - Sign - Validity of Arguments and Counterexamples.pdf",
+     "thumb": "thumbs/2.03 - Validity of Arguments and Counterexample/Arguments/01 - Sign - Validity of Arguments and Counterexamples.jpg",
+     "activity": "Arguments",
+     "label": "Validity of Arguments and Counterexamples",
+     "bytes": 20146
+    },
+    {
+     "path": "2.03 - Validity of Arguments and Counterexample/Arguments/02 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/2.03 - Validity of Arguments and Counterexample/Arguments/02 - Moment 1 - Example 3.jpg",
+     "activity": "Arguments",
+     "label": "If point B is between A and C, then AB + BC = AC. Point B is between A and C, with AB = 9.5 and BC = 14. Use the Law of Detachment to find AC.",
+     "bytes": 22366
+    },
+    {
+     "path": "2.03 - Validity of Arguments and Counterexample/Valid or Not/01 - Example 5.pdf",
+     "thumb": "thumbs/2.03 - Validity of Arguments and Counterexample/Valid or Not/01 - Example 5.jpg",
+     "activity": "Valid or Not?",
+     "label": "Example 5",
+     "bytes": 41436
+    },
+    {
+     "path": "2.03 - Validity of Arguments and Counterexample/Valid or Not/02 - Valid Does Not Mean True.pdf",
+     "thumb": "thumbs/2.03 - Validity of Arguments and Counterexample/Valid or Not/02 - Valid Does Not Mean True.jpg",
+     "activity": "Valid or Not?",
+     "label": "Valid Does Not Mean True",
+     "bytes": 31644
+    },
+    {
+     "path": "2.03 - Validity of Arguments and Counterexample/Valid or Not/03 - Valid Does Not Mean True.pdf",
+     "thumb": "thumbs/2.03 - Validity of Arguments and Counterexample/Valid or Not/03 - Valid Does Not Mean True.jpg",
+     "activity": "Valid or Not?",
+     "label": "Valid Does Not Mean True",
+     "bytes": 39688
+    },
+    {
+     "path": "2.03 - Validity of Arguments and Counterexample/Valid or Not/04 - Valid Does Not Mean True.pdf",
+     "thumb": "thumbs/2.03 - Validity of Arguments and Counterexample/Valid or Not/04 - Valid Does Not Mean True.jpg",
+     "activity": "Valid or Not?",
+     "label": "Valid Does Not Mean True",
+     "bytes": 24726
+    },
+    {
+     "path": "2.03 - Validity of Arguments and Counterexample/Counterexamples/01 - Example 8.pdf",
+     "thumb": "thumbs/2.03 - Validity of Arguments and Counterexample/Counterexamples/01 - Example 8.jpg",
+     "activity": "Counterexamples",
+     "label": "Example 8",
+     "bytes": 46604
+    }
+   ]
+  },
+  {
+   "page": "2-04-converse-inverse-contrapositive-and-if-and-only-if.html",
+   "heading": "Lesson 2.04",
+   "title": "Converse, Inverse, Contrapositive, and If and Only If",
+   "folder": "2.04 - Converse, Inverse, Contrapositive, and I",
+   "combined": {
+    "path": "2.04 - Converse, Inverse, Contrapositive, and I/Lesson 2.04 - all cards.pdf",
+    "bytes": 61360
+   },
+   "files": [
+    {
+     "path": "2.04 - Converse, Inverse, Contrapositive, and I/Four Statements/01 - Sign - Converse, Inverse, Contrapositive, and If and Only If.pdf",
+     "thumb": "thumbs/2.04 - Converse, Inverse, Contrapositive, and I/Four Statements/01 - Sign - Converse, Inverse, Contrapositive, and If and Only If.jpg",
+     "activity": "Four Statements",
+     "label": "Converse, Inverse, Contrapositive, and If and Only If",
+     "bytes": 19497
+    },
+    {
+     "path": "2.04 - Converse, Inverse, Contrapositive, and I/Four Statements/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.04 - Converse, Inverse, Contrapositive, and I/Four Statements/02 - Moment 1 - Example 1.jpg",
+     "activity": "Four Statements",
+     "label": "Show the converse, inverse and contrapositive in symbols and in words: “If a line is perpendicular to a segment, then it intersects the segment at a 90° angle.”",
+     "bytes": 21891
+    },
+    {
+     "path": "2.04 - Converse, Inverse, Contrapositive, and I/Truth Tables/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/2.04 - Converse, Inverse, Contrapositive, and I/Truth Tables/01 - Moment 1 - Example 3.jpg",
+     "activity": "Truth Tables",
+     "label": "Make truth tables for the converse, inverse and contrapositive of p → q.",
+     "bytes": 30103
+    },
+    {
+     "path": "2.04 - Converse, Inverse, Contrapositive, and I/If and Only If/01 - Moment 1 - Example 6.pdf",
+     "thumb": "thumbs/2.04 - Converse, Inverse, Contrapositive, and I/If and Only If/01 - Moment 1 - Example 6.jpg",
+     "activity": "If and Only If",
+     "label": "Can this be written as a biconditional? “If an angle is a right angle, then it measures 90°.”",
+     "bytes": 21255
+    },
+    {
+     "path": "2.04 - Converse, Inverse, Contrapositive, and I/If and Only If/02 - Example 7.pdf",
+     "thumb": "thumbs/2.04 - Converse, Inverse, Contrapositive, and I/If and Only If/02 - Example 7.jpg",
+     "activity": "If and Only If",
+     "label": "Example 7",
+     "bytes": 39724
+    }
+   ]
+  },
+  {
+   "page": "2-05-writing-converse-inverse-contrapositive-statements-and-counterexamples.html",
+   "heading": "Lesson 2.05",
+   "title": "Writing Converse, Inverse, Contrapositive Statements and Counterexamples",
+   "folder": "2.05 - Writing Converse, Inverse, Contrapositiv",
+   "combined": {
+    "path": "2.05 - Writing Converse, Inverse, Contrapositiv/Lesson 2.05 - all cards.pdf",
+    "bytes": 63524
+   },
+   "files": [
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/01 - Sign - Writing Converse, Inverse, Contrapositive Statements.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/01 - Sign - Writing Converse, Inverse, Contrapositive Statements.jpg",
+     "activity": "Write Them",
+     "label": "Writing Converse, Inverse, Contrapositive Statements",
+     "bytes": 18254
+    },
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/02 - Find p and q First.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/02 - Find p and q First.jpg",
+     "activity": "Write Them",
+     "label": "Find p and q First",
+     "bytes": 34582
+    },
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/03 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/03 - Moment 1 - Example 1.jpg",
+     "activity": "Write Them",
+     "label": "Write the converse of “If two angles are vertical, then they are congruent.”",
+     "bytes": 20690
+    },
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/04 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/04 - Moment 2 - Example 2.jpg",
+     "activity": "Write Them",
+     "label": "Write the inverse of “If two angles are vertical, then they are congruent.”",
+     "bytes": 20504
+    },
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/05 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/Write Them/05 - Moment 3 - Example 3.jpg",
+     "activity": "Write Them",
+     "label": "Write the contrapositive of “If two angles are vertical, then they are congruent.”",
+     "bytes": 20913
+    },
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/Counterexamples/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/Counterexamples/01 - Moment 1 - Example 4.jpg",
+     "activity": "Counterexamples",
+     "label": "“If a whole number is a multiple of 10, then it is a multiple of 5.” Write the converse. Is it true?",
+     "bytes": 20854
+    },
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/Counterexamples/02 - Example 5.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/Counterexamples/02 - Example 5.jpg",
+     "activity": "Counterexamples",
+     "label": "Example 5",
+     "bytes": 33614
+    },
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/If and Only If/01 - Moment 1 - Example 6.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/If and Only If/01 - Moment 1 - Example 6.jpg",
+     "activity": "If and Only If",
+     "label": "Write the converse, inverse and contrapositive. Then write a biconditional if possible. “If an angle is a right angle, then it measures 90 degrees.”",
+     "bytes": 21722
+    },
+    {
+     "path": "2.05 - Writing Converse, Inverse, Contrapositiv/If and Only If/02 - Moment 2 - Example 7.pdf",
+     "thumb": "thumbs/2.05 - Writing Converse, Inverse, Contrapositiv/If and Only If/02 - Moment 2 - Example 7.jpg",
+     "activity": "If and Only If",
+     "label": "Can this be written as a biconditional? “If a whole number is divisible by 6, then it is divisible by 3.”",
+     "bytes": 21181
+    }
+   ]
+  },
+  {
+   "page": "2-06-proofs-about-lines-line-segments-and-perpendicular-bisectors.html",
+   "heading": "Lesson 2.06",
+   "title": "Proofs about Lines, Line Segments, and Perpendicular Bisectors",
+   "folder": "2.06 - Proofs about Lines, Line Segments, and P",
+   "combined": {
+    "path": "2.06 - Proofs about Lines, Line Segments, and P/Lesson 2.06 - all cards.pdf",
+    "bytes": 24545
+   },
+   "files": [
+    {
+     "path": "2.06 - Proofs about Lines, Line Segments, and P/Proof Basics/01 - Sign - Proofs about Lines, Line Segments, and Perpendicular Bisectors.pdf",
+     "thumb": "thumbs/2.06 - Proofs about Lines, Line Segments, and P/Proof Basics/01 - Sign - Proofs about Lines, Line Segments, and Perpendicular Bisectors.jpg",
+     "activity": "Proof Basics",
+     "label": "Proofs about Lines, Line Segments, and Perpendicular Bisectors",
+     "bytes": 19763
+    },
+    {
+     "path": "2.06 - Proofs about Lines, Line Segments, and P/Writing a Proof/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/2.06 - Proofs about Lines, Line Segments, and P/Writing a Proof/01 - Moment 1 - Example 3.jpg",
+     "activity": "Writing a Proof",
+     "label": "Write the same proof as a flow proof: given that C is between A and B, AC = 5 units and CB = 7 units, prove that AB = 12 units.",
+     "bytes": 22321
+    }
+   ]
+  },
+  {
+   "page": "2-07-proofs-about-angles-and-angle-bisectors.html",
+   "heading": "Lesson 2.07",
+   "title": "Proofs about Angles and Angle Bisectors",
+   "folder": "2.07 - Proofs about Angles and Angle Bisectors",
+   "combined": {
+    "path": "2.07 - Proofs about Angles and Angle Bisectors/Lesson 2.07 - all cards.pdf",
+    "bytes": 76430
+   },
+   "files": [
+    {
+     "path": "2.07 - Proofs about Angles and Angle Bisectors/Proof Forms/01 - Sign - Proofs about Angles and Angle Bisectors.pdf",
+     "thumb": "thumbs/2.07 - Proofs about Angles and Angle Bisectors/Proof Forms/01 - Sign - Proofs about Angles and Angle Bisectors.jpg",
+     "activity": "Proof Forms",
+     "label": "Proofs about Angles and Angle Bisectors",
+     "bytes": 18944
+    },
+    {
+     "path": "2.07 - Proofs about Angles and Angle Bisectors/Bisectors/01 - Moment 1 - Example 5.pdf",
+     "thumb": "thumbs/2.07 - Proofs about Angles and Angle Bisectors/Bisectors/01 - Moment 1 - Example 5.jpg",
+     "activity": "Bisectors",
+     "label": "Prove the Vertical Angles Theorem.",
+     "bytes": 18462
+    },
+    {
+     "path": "2.07 - Proofs about Angles and Angle Bisectors/Parallel Lines/01 - What Parallel Lines Give You.pdf",
+     "thumb": "thumbs/2.07 - Proofs about Angles and Angle Bisectors/Parallel Lines/01 - What Parallel Lines Give You.jpg",
+     "activity": "Parallel Lines",
+     "label": "What Parallel Lines Give You",
+     "bytes": 40897
+    },
+    {
+     "path": "2.07 - Proofs about Angles and Angle Bisectors/Parallel Lines/02 - Try It Congruent or Supplementary.pdf",
+     "thumb": "thumbs/2.07 - Proofs about Angles and Angle Bisectors/Parallel Lines/02 - Try It Congruent or Supplementary.jpg",
+     "activity": "Parallel Lines",
+     "label": "Try It: Congruent or Supplementary?",
+     "bytes": 47191
+    }
+   ]
+  },
+  {
+   "page": "2-08-proving-by-contradiction.html",
+   "heading": "Lesson 2.08",
+   "title": "Proving by Contradiction",
+   "folder": "2.08 - Proving by Contradiction",
+   "combined": {
+    "path": "2.08 - Proving by Contradiction/Lesson 2.08 - all cards.pdf",
+    "bytes": 25801
+   },
+   "files": [
+    {
+     "path": "2.08 - Proving by Contradiction/The Idea/01 - Sign - Proving by Contradiction.pdf",
+     "thumb": "thumbs/2.08 - Proving by Contradiction/The Idea/01 - Sign - Proving by Contradiction.jpg",
+     "activity": "The Idea",
+     "label": "Proving by Contradiction",
+     "bytes": 17919
+    },
+    {
+     "path": "2.08 - Proving by Contradiction/The Idea/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/2.08 - Proving by Contradiction/The Idea/02 - Moment 1 - Example 1.jpg",
+     "activity": "The Idea",
+     "label": "You want to prove this by contradiction: “If two angles are complementary, then at least one of them measures 45° or less.” What do you assume?",
+     "bytes": 23125
+    },
+    {
+     "path": "2.08 - Proving by Contradiction/Five Steps/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/2.08 - Proving by Contradiction/Five Steps/01 - Moment 1 - Example 3.jpg",
+     "activity": "Five Steps",
+     "label": "Prove by contradiction that a segment has only one midpoint.",
+     "bytes": 19085
+    }
+   ]
+  },
+  {
+   "page": "3-01-triangles-and-angle-relationships.html",
+   "heading": "Lesson 3.01",
+   "title": "Triangles and Angle Relationships",
+   "folder": "3.01 - Triangles and Angle Relationships",
+   "combined": {
+    "path": "3.01 - Triangles and Angle Relationships/Lesson 3.01 - all cards.pdf",
+    "bytes": 396275
+   },
+   "files": [
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/01 - Sign - Triangles and Angle Relationships.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/01 - Sign - Triangles and Angle Relationships.jpg",
+     "activity": "Triangle Types",
+     "label": "Triangles and Angle Relationships",
+     "bytes": 18758
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/02 - What Is a Triangle.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/02 - What Is a Triangle.jpg",
+     "activity": "Triangle Types",
+     "label": "What Is a Triangle?",
+     "bytes": 43445
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/03 - What Is a Triangle.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/03 - What Is a Triangle.jpg",
+     "activity": "Triangle Types",
+     "label": "What Is a Triangle?",
+     "bytes": 45765
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/04 - Classify by Sides.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/04 - Classify by Sides.jpg",
+     "activity": "Triangle Types",
+     "label": "Classify by Sides",
+     "bytes": 43720
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/05 - Classify by Sides.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/05 - Classify by Sides.jpg",
+     "activity": "Triangle Types",
+     "label": "Classify by Sides",
+     "bytes": 46581
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/06 - Classify by Sides.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/06 - Classify by Sides.jpg",
+     "activity": "Triangle Types",
+     "label": "Classify by Sides",
+     "bytes": 44488
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/07 - Classify by Angles.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/07 - Classify by Angles.jpg",
+     "activity": "Triangle Types",
+     "label": "Classify by Angles",
+     "bytes": 44558
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/08 - Classify by Angles.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/08 - Classify by Angles.jpg",
+     "activity": "Triangle Types",
+     "label": "Classify by Angles",
+     "bytes": 38034
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Types/09 - Classify by Angles.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Types/09 - Classify by Angles.jpg",
+     "activity": "Triangle Types",
+     "label": "Classify by Angles",
+     "bytes": 40300
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Sum/01 - The Triangle Sum Theorem.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Sum/01 - The Triangle Sum Theorem.jpg",
+     "activity": "Triangle Sum",
+     "label": "The Triangle Sum Theorem",
+     "bytes": 44739
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Sum/02 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Sum/02 - Moment 1 - Example 2.jpg",
+     "activity": "Triangle Sum",
+     "label": "Prove the Triangle Sum Theorem.",
+     "bytes": 18449
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Sum/03 - Moment 2 - Example 4.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Sum/03 - Moment 2 - Example 4.jpg",
+     "activity": "Triangle Sum",
+     "label": "A triangular piece of land has two angles measuring 45° and 87°. What is the measure of the third angle?",
+     "bytes": 22160
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Triangle Sum/04 - A Corollary for Right Triangles.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Triangle Sum/04 - A Corollary for Right Triangles.jpg",
+     "activity": "Triangle Sum",
+     "label": "A Corollary for Right Triangles",
+     "bytes": 38687
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Exterior Angles/01 - What Is an Exterior Angle.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Exterior Angles/01 - What Is an Exterior Angle.jpg",
+     "activity": "Exterior Angles",
+     "label": "What Is an Exterior Angle?",
+     "bytes": 56470
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Exterior Angles/02 - The Exterior Angle Theorem.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Exterior Angles/02 - The Exterior Angle Theorem.jpg",
+     "activity": "Exterior Angles",
+     "label": "The Exterior Angle Theorem",
+     "bytes": 45700
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Exterior Angles/03 - Moment 1 - Example 6.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Exterior Angles/03 - Moment 1 - Example 6.jpg",
+     "activity": "Exterior Angles",
+     "label": "Prove the Exterior Angle Theorem.",
+     "bytes": 17831
+    },
+    {
+     "path": "3.01 - Triangles and Angle Relationships/Exterior Angles/04 - All the Way Around.pdf",
+     "thumb": "thumbs/3.01 - Triangles and Angle Relationships/Exterior Angles/04 - All the Way Around.jpg",
+     "activity": "Exterior Angles",
+     "label": "All the Way Around",
+     "bytes": 72408
+    }
+   ]
+  },
+  {
+   "page": "3-02-congruent-triangles.html",
+   "heading": "Lesson 3.02",
+   "title": "Congruent Triangles",
+   "folder": "3.02 - Congruent Triangles",
+   "combined": {
+    "path": "3.02 - Congruent Triangles/Lesson 3.02 - all cards.pdf",
+    "bytes": 106393
+   },
+   "files": [
+    {
+     "path": "3.02 - Congruent Triangles/Matching Parts/01 - Sign - Congruent Triangles.pdf",
+     "thumb": "thumbs/3.02 - Congruent Triangles/Matching Parts/01 - Sign - Congruent Triangles.jpg",
+     "activity": "Matching Parts",
+     "label": "Congruent Triangles",
+     "bytes": 17962
+    },
+    {
+     "path": "3.02 - Congruent Triangles/Matching Parts/02 - What a Congruence Statement Says.pdf",
+     "thumb": "thumbs/3.02 - Congruent Triangles/Matching Parts/02 - What a Congruence Statement Says.jpg",
+     "activity": "Matching Parts",
+     "label": "What a Congruence Statement Says",
+     "bytes": 61088
+    },
+    {
+     "path": "3.02 - Congruent Triangles/Third Angle/01 - The Third Angle Theorem.pdf",
+     "thumb": "thumbs/3.02 - Congruent Triangles/Third Angle/01 - The Third Angle Theorem.jpg",
+     "activity": "Third Angle",
+     "label": "The Third Angle Theorem",
+     "bytes": 44823
+    },
+    {
+     "path": "3.02 - Congruent Triangles/Third Angle/02 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/3.02 - Congruent Triangles/Third Angle/02 - Moment 1 - Example 4.jpg",
+     "activity": "Third Angle",
+     "label": "In △ABC and △DEF, ∠A ≅ ∠D and ∠B ≅ ∠E. If m∠C = (5x − 8)° and m∠F = (3x + 14)°, find m∠C.",
+     "bytes": 29898
+    },
+    {
+     "path": "3.02 - Congruent Triangles/Use Congruence/01 - Moment 1 - Example 5.pdf",
+     "thumb": "thumbs/3.02 - Congruent Triangles/Use Congruence/01 - Moment 1 - Example 5.jpg",
+     "activity": "Use Congruence",
+     "label": "Two triangles are each congruent to △MNP. Prove that they are congruent to each other.",
+     "bytes": 27187
+    }
+   ]
+  },
+  {
+   "page": "3-03-inequalities-in-triangles.html",
+   "heading": "Lesson 3.03",
+   "title": "Inequalities in Triangles",
+   "folder": "3.03 - Inequalities in Triangles",
+   "combined": {
+    "path": "3.03 - Inequalities in Triangles/Lesson 3.03 - all cards.pdf",
+    "bytes": 187633
+   },
+   "files": [
+    {
+     "path": "3.03 - Inequalities in Triangles/Three Sides/01 - Sign - Inequalities in Triangles.pdf",
+     "thumb": "thumbs/3.03 - Inequalities in Triangles/Three Sides/01 - Sign - Inequalities in Triangles.jpg",
+     "activity": "Three Sides",
+     "label": "Inequalities in Triangles",
+     "bytes": 17227
+    },
+    {
+     "path": "3.03 - Inequalities in Triangles/Three Sides/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/3.03 - Inequalities in Triangles/Three Sides/02 - Moment 1 - Example 1.jpg",
+     "activity": "Three Sides",
+     "label": "Can the side lengths 7, 10 and 15 form a triangle?",
+     "bytes": 19246
+    },
+    {
+     "path": "3.03 - Inequalities in Triangles/Three Sides/03 - Example 2.pdf",
+     "thumb": "thumbs/3.03 - Inequalities in Triangles/Three Sides/03 - Example 2.jpg",
+     "activity": "Three Sides",
+     "label": "Example 2",
+     "bytes": 40289
+    },
+    {
+     "path": "3.03 - Inequalities in Triangles/Three Sides/04 - Moment 2 - Example 3.pdf",
+     "thumb": "thumbs/3.03 - Inequalities in Triangles/Three Sides/04 - Moment 2 - Example 3.jpg",
+     "activity": "Three Sides",
+     "label": "Two sides of a triangle measure 8.3 and 15.7. Which of these could be the third side: 25.8, 17.6, 7.3 or 6?",
+     "bytes": 21875
+    },
+    {
+     "path": "3.03 - Inequalities in Triangles/Sides & Angles/01 - Longer Side, Larger Angle.pdf",
+     "thumb": "thumbs/3.03 - Inequalities in Triangles/Sides & Angles/01 - Longer Side, Larger Angle.jpg",
+     "activity": "Sides & Angles",
+     "label": "Longer Side, Larger Angle",
+     "bytes": 40034
+    },
+    {
+     "path": "3.03 - Inequalities in Triangles/Sides & Angles/02 - Longer Side, Larger Angle.pdf",
+     "thumb": "thumbs/3.03 - Inequalities in Triangles/Sides & Angles/02 - Longer Side, Larger Angle.jpg",
+     "activity": "Sides & Angles",
+     "label": "Longer Side, Larger Angle",
+     "bytes": 44182
+    },
+    {
+     "path": "3.03 - Inequalities in Triangles/The Hinge/01 - The Hinge Theorem.pdf",
+     "thumb": "thumbs/3.03 - Inequalities in Triangles/The Hinge/01 - The Hinge Theorem.jpg",
+     "activity": "The Hinge",
+     "label": "The Hinge Theorem",
+     "bytes": 61015
+    },
+    {
+     "path": "3.03 - Inequalities in Triangles/The Hinge/02 - The Hinge Theorem.pdf",
+     "thumb": "thumbs/3.03 - Inequalities in Triangles/The Hinge/02 - The Hinge Theorem.jpg",
+     "activity": "The Hinge",
+     "label": "The Hinge Theorem",
+     "bytes": 55843
+    }
+   ]
+  },
+  {
+   "page": "3-04-altitudes-angle-bisectors-and-medians-in-triangles.html",
+   "heading": "Lesson 3.04",
+   "title": "Altitudes, Angle Bisectors, and Medians in Triangles",
+   "folder": "3.04 - Altitudes, Angle Bisectors, and Medians",
+   "combined": {
+    "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Lesson 3.04 - all cards.pdf",
+    "bytes": 634905
+   },
+   "files": [
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/01 - Sign - Altitudes, Angle Bisectors, and Medians in Triangles.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/01 - Sign - Altitudes, Angle Bisectors, and Medians in Triangles.jpg",
+     "activity": "Three Segments",
+     "label": "Altitudes, Angle Bisectors, and Medians in Triangles",
+     "bytes": 18827
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/02 - Altitudes Make Right Angles.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/02 - Altitudes Make Right Angles.jpg",
+     "activity": "Three Segments",
+     "label": "Altitudes Make Right Angles",
+     "bytes": 50598
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/03 - Altitudes Make Right Angles.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/03 - Altitudes Make Right Angles.jpg",
+     "activity": "Three Segments",
+     "label": "Altitudes Make Right Angles",
+     "bytes": 32053
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/04 - Altitudes Make Right Angles.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/04 - Altitudes Make Right Angles.jpg",
+     "activity": "Three Segments",
+     "label": "Altitudes Make Right Angles",
+     "bytes": 29407
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/05 - Altitudes Make Right Angles.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/05 - Altitudes Make Right Angles.jpg",
+     "activity": "Three Segments",
+     "label": "Altitudes Make Right Angles",
+     "bytes": 33204
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/06 - Angle Bisectors Split the Angle.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/06 - Angle Bisectors Split the Angle.jpg",
+     "activity": "Three Segments",
+     "label": "Angle Bisectors Split the Angle",
+     "bytes": 58233
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/07 - Medians Go to the Midpoint.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/07 - Medians Go to the Midpoint.jpg",
+     "activity": "Three Segments",
+     "label": "Medians Go to the Midpoint",
+     "bytes": 53508
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/08 - Keep Four Lines Apart.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/08 - Keep Four Lines Apart.jpg",
+     "activity": "Three Segments",
+     "label": "Keep Four Lines Apart",
+     "bytes": 36238
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/09 - When They Land Together.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Three Segments/09 - When They Land Together.jpg",
+     "activity": "Three Segments",
+     "label": "When They Land Together",
+     "bytes": 45639
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/The Centroid/01 - A Median Cuts the Area in Half.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/The Centroid/01 - A Median Cuts the Area in Half.jpg",
+     "activity": "The Centroid",
+     "label": "A Median Cuts the Area in Half",
+     "bytes": 64508
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/The Centroid/02 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/The Centroid/02 - Moment 1 - Example 3.jpg",
+     "activity": "The Centroid",
+     "label": "Prove that the three medians of a triangle are concurrent.",
+     "bytes": 18997
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/The Centroid/03 - The Centroid Theorem.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/The Centroid/03 - The Centroid Theorem.jpg",
+     "activity": "The Centroid",
+     "label": "The Centroid Theorem",
+     "bytes": 68935
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/The Centroid/04 - The Centroid Theorem.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/The Centroid/04 - The Centroid Theorem.jpg",
+     "activity": "The Centroid",
+     "label": "The Centroid Theorem",
+     "bytes": 29950
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/01 - Angle Bisectors Give the Incenter.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/01 - Angle Bisectors Give the Incenter.jpg",
+     "activity": "Four Centers",
+     "label": "Angle Bisectors Give the Incenter",
+     "bytes": 48034
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/02 - Angle Bisectors Give the Incenter.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/02 - Angle Bisectors Give the Incenter.jpg",
+     "activity": "Four Centers",
+     "label": "Angle Bisectors Give the Incenter",
+     "bytes": 75878
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/03 - Altitudes Give the Orthocenter.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/03 - Altitudes Give the Orthocenter.jpg",
+     "activity": "Four Centers",
+     "label": "Altitudes Give the Orthocenter",
+     "bytes": 47618
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/04 - Altitudes Give the Orthocenter.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/04 - Altitudes Give the Orthocenter.jpg",
+     "activity": "Four Centers",
+     "label": "Altitudes Give the Orthocenter",
+     "bytes": 31324
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/05 - Altitudes Give the Orthocenter.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/05 - Altitudes Give the Orthocenter.jpg",
+     "activity": "Four Centers",
+     "label": "Altitudes Give the Orthocenter",
+     "bytes": 47868
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/06 - Four Sets of Lines, Four Centers.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/06 - Four Sets of Lines, Four Centers.jpg",
+     "activity": "Four Centers",
+     "label": "Four Sets of Lines, Four Centers",
+     "bytes": 47944
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/07 - Four Sets of Lines, Four Centers.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/07 - Four Sets of Lines, Four Centers.jpg",
+     "activity": "Four Centers",
+     "label": "Four Sets of Lines, Four Centers",
+     "bytes": 59206
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/08 - Four Sets of Lines, Four Centers.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/08 - Four Sets of Lines, Four Centers.jpg",
+     "activity": "Four Centers",
+     "label": "Four Sets of Lines, Four Centers",
+     "bytes": 45545
+    },
+    {
+     "path": "3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/09 - Four Sets of Lines, Four Centers.pdf",
+     "thumb": "thumbs/3.04 - Altitudes, Angle Bisectors, and Medians/Four Centers/09 - Four Sets of Lines, Four Centers.jpg",
+     "activity": "Four Centers",
+     "label": "Four Sets of Lines, Four Centers",
+     "bytes": 59043
+    }
+   ]
+  },
+  {
+   "page": "3-05-proving-side-side-side-and-side-angle-side-congruency.html",
+   "heading": "Lesson 3.05",
+   "title": "Proving Side-Side-Side and Side-Angle-Side Congruency",
+   "folder": "3.05 - Proving Side-Side-Side and Side-Angle-Si",
+   "combined": {
+    "path": "3.05 - Proving Side-Side-Side and Side-Angle-Si/Lesson 3.05 - all cards.pdf",
+    "bytes": 118195
+   },
+   "files": [
+    {
+     "path": "3.05 - Proving Side-Side-Side and Side-Angle-Si/Using SSS/01 - Sign - Proving Side-Side-Side and Side-Angle-Side Congruency.pdf",
+     "thumb": "thumbs/3.05 - Proving Side-Side-Side and Side-Angle-Si/Using SSS/01 - Sign - Proving Side-Side-Side and Side-Angle-Side Congruency.jpg",
+     "activity": "Using SSS",
+     "label": "Proving Side-Side-Side and Side-Angle-Side Congruency",
+     "bytes": 18518
+    },
+    {
+     "path": "3.05 - Proving Side-Side-Side and Side-Angle-Si/Using SSS/02 - Three Pairs of Sides.pdf",
+     "thumb": "thumbs/3.05 - Proving Side-Side-Side and Side-Angle-Si/Using SSS/02 - Three Pairs of Sides.jpg",
+     "activity": "Using SSS",
+     "label": "Three Pairs of Sides",
+     "bytes": 54585
+    },
+    {
+     "path": "3.05 - Proving Side-Side-Side and Side-Angle-Si/Using SAS/01 - The Included Angle.pdf",
+     "thumb": "thumbs/3.05 - Proving Side-Side-Side and Side-Angle-Si/Using SAS/01 - The Included Angle.jpg",
+     "activity": "Using SAS",
+     "label": "The Included Angle",
+     "bytes": 54840
+    },
+    {
+     "path": "3.05 - Proving Side-Side-Side and Side-Angle-Si/Using SAS/02 - The Included Angle.pdf",
+     "thumb": "thumbs/3.05 - Proving Side-Side-Side and Side-Angle-Si/Using SAS/02 - The Included Angle.jpg",
+     "activity": "Using SAS",
+     "label": "The Included Angle",
+     "bytes": 40039
+    }
+   ]
+  },
+  {
+   "page": "3-06-proving-angle-side-angle-and-angle-angle-side-congruency.html",
+   "heading": "Lesson 3.06",
+   "title": "Proving Angle-Side-Angle and Angle-Angle-Side Congruency",
+   "folder": "3.06 - Proving Angle-Side-Angle and Angle-Angle",
+   "combined": {
+    "path": "3.06 - Proving Angle-Side-Angle and Angle-Angle/Lesson 3.06 - all cards.pdf",
+    "bytes": 161158
+   },
+   "files": [
+    {
+     "path": "3.06 - Proving Angle-Side-Angle and Angle-Angle/Using ASA/01 - Sign - Proving Angle-Side-Angle and Angle-Angle-Side Congruency.pdf",
+     "thumb": "thumbs/3.06 - Proving Angle-Side-Angle and Angle-Angle/Using ASA/01 - Sign - Proving Angle-Side-Angle and Angle-Angle-Side Congruency.jpg",
+     "activity": "Using ASA",
+     "label": "Proving Angle-Side-Angle and Angle-Angle-Side Congruency",
+     "bytes": 18460
+    },
+    {
+     "path": "3.06 - Proving Angle-Side-Angle and Angle-Angle/Using ASA/02 - The Included Side.pdf",
+     "thumb": "thumbs/3.06 - Proving Angle-Side-Angle and Angle-Angle/Using ASA/02 - The Included Side.jpg",
+     "activity": "Using ASA",
+     "label": "The Included Side",
+     "bytes": 75724
+    },
+    {
+     "path": "3.06 - Proving Angle-Side-Angle and Angle-Angle/Using AAS/01 - When the Side Is Not Between.pdf",
+     "thumb": "thumbs/3.06 - Proving Angle-Side-Angle and Angle-Angle/Using AAS/01 - When the Side Is Not Between.jpg",
+     "activity": "Using AAS",
+     "label": "When the Side Is Not Between",
+     "bytes": 75482
+    },
+    {
+     "path": "3.06 - Proving Angle-Side-Angle and Angle-Angle/Using AAS/02 - When the Side Is Not Between.pdf",
+     "thumb": "thumbs/3.06 - Proving Angle-Side-Angle and Angle-Angle/Using AAS/02 - When the Side Is Not Between.jpg",
+     "activity": "Using AAS",
+     "label": "When the Side Is Not Between",
+     "bytes": 40224
+    }
+   ]
+  },
+  {
+   "page": "3-07-equilateral-and-isosceles-triangles-and-hypotenuse-leg-congruency.html",
+   "heading": "Lesson 3.07",
+   "title": "Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency",
+   "folder": "3.07 - Equilateral and Isosceles Triangles and",
+   "combined": {
+    "path": "3.07 - Equilateral and Isosceles Triangles and/Lesson 3.07 - all cards.pdf",
+    "bytes": 267320
+   },
+   "files": [
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Base Angles/01 - Sign - Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Base Angles/01 - Sign - Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency.jpg",
+     "activity": "Base Angles",
+     "label": "Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency",
+     "bytes": 19374
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Base Angles/02 - The Parts of an Isosceles Triangle.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Base Angles/02 - The Parts of an Isosceles Triangle.jpg",
+     "activity": "Base Angles",
+     "label": "The Parts of an Isosceles Triangle",
+     "bytes": 51692
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Base Angles/03 - Two Sides Give Two Angles.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Base Angles/03 - Two Sides Give Two Angles.jpg",
+     "activity": "Base Angles",
+     "label": "Two Sides Give Two Angles",
+     "bytes": 59951
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Base Angles/04 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Base Angles/04 - Moment 1 - Example 1.jpg",
+     "activity": "Base Angles",
+     "label": "Prove the Base Angles Theorem.",
+     "bytes": 18448
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Base Angles/05 - Two Angles Give Two Sides.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Base Angles/05 - Two Angles Give Two Sides.jpg",
+     "activity": "Base Angles",
+     "label": "Two Angles Give Two Sides",
+     "bytes": 49463
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Base Angles/06 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Base Angles/06 - Moment 2 - Example 2.jpg",
+     "activity": "Base Angles",
+     "label": "In △DEF, ∠E ≅ ∠F and DE = 8. Find DF.",
+     "bytes": 26486
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Base Angles/07 - Equilateral Triangles.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Base Angles/07 - Equilateral Triangles.jpg",
+     "activity": "Base Angles",
+     "label": "Equilateral Triangles",
+     "bytes": 51966
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Hypotenuse-Leg/01 - The Sides of a Right Triangle.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Hypotenuse-Leg/01 - The Sides of a Right Triangle.jpg",
+     "activity": "Hypotenuse-Leg",
+     "label": "The Sides of a Right Triangle",
+     "bytes": 45085
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Hypotenuse-Leg/02 - The Hypotenuse-Leg Theorem.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Hypotenuse-Leg/02 - The Hypotenuse-Leg Theorem.jpg",
+     "activity": "Hypotenuse-Leg",
+     "label": "The Hypotenuse-Leg Theorem",
+     "bytes": 55872
+    },
+    {
+     "path": "3.07 - Equilateral and Isosceles Triangles and/Hypotenuse-Leg/03 - The Hypotenuse-Leg Theorem.pdf",
+     "thumb": "thumbs/3.07 - Equilateral and Isosceles Triangles and/Hypotenuse-Leg/03 - The Hypotenuse-Leg Theorem.jpg",
+     "activity": "Hypotenuse-Leg",
+     "label": "The Hypotenuse-Leg Theorem",
+     "bytes": 41393
+    }
+   ]
+  },
+  {
+   "page": "3-08-using-triangle-congruency-in-proofs.html",
+   "heading": "Lesson 3.08",
+   "title": "Using Triangle Congruency in Proofs",
+   "folder": "3.08 - Using Triangle Congruency in Proofs",
+   "combined": {
+    "path": "3.08 - Using Triangle Congruency in Proofs/Lesson 3.08 - all cards.pdf",
+    "bytes": 59670
+   },
+   "files": [
+    {
+     "path": "3.08 - Using Triangle Congruency in Proofs/Plan a Proof/01 - Sign - Using Triangle Congruency in Proofs.pdf",
+     "thumb": "thumbs/3.08 - Using Triangle Congruency in Proofs/Plan a Proof/01 - Sign - Using Triangle Congruency in Proofs.jpg",
+     "activity": "Plan a Proof",
+     "label": "Using Triangle Congruency in Proofs",
+     "bytes": 18698
+    },
+    {
+     "path": "3.08 - Using Triangle Congruency in Proofs/Two Stages/01 - Example 3.pdf",
+     "thumb": "thumbs/3.08 - Using Triangle Congruency in Proofs/Two Stages/01 - Example 3.jpg",
+     "activity": "Two Stages",
+     "label": "Example 3",
+     "bytes": 55353
+    }
+   ]
+  },
+  {
+   "page": "4-01-review-of-ratios-and-proportions.html",
+   "heading": "Lesson 4.01",
+   "title": "Review of Ratios and Proportions",
+   "folder": "4.01 - Review of Ratios and Proportions",
+   "combined": {
+    "path": "4.01 - Review of Ratios and Proportions/Lesson 4.01 - all cards.pdf",
+    "bytes": 27891
+   },
+   "files": [
+    {
+     "path": "4.01 - Review of Ratios and Proportions/Ratios/01 - Sign - Review of Ratios and Proportions.pdf",
+     "thumb": "thumbs/4.01 - Review of Ratios and Proportions/Ratios/01 - Sign - Review of Ratios and Proportions.jpg",
+     "activity": "Ratios",
+     "label": "Review of Ratios and Proportions",
+     "bytes": 17758
+    },
+    {
+     "path": "4.01 - Review of Ratios and Proportions/Ratios/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.01 - Review of Ratios and Proportions/Ratios/02 - Moment 1 - Example 1.jpg",
+     "activity": "Ratios",
+     "label": "A paintbrush is 8 inches long, and a paint roller is 2 feet long. Find the ratio of the brush’s length to the roller’s length.",
+     "bytes": 20633
+    },
+    {
+     "path": "4.01 - Review of Ratios and Proportions/Ratios/03 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/4.01 - Review of Ratios and Proportions/Ratios/03 - Moment 2 - Example 2.jpg",
+     "activity": "Ratios",
+     "label": "A rectangle has a length-to-width ratio of 3 : 2. Its perimeter is 40 units. Find the length and the width.",
+     "bytes": 20512
+    },
+    {
+     "path": "4.01 - Review of Ratios and Proportions/Ratios/04 - Moment 3 - Example 3.pdf",
+     "thumb": "thumbs/4.01 - Review of Ratios and Proportions/Ratios/04 - Moment 3 - Example 3.jpg",
+     "activity": "Ratios",
+     "label": "The measures of the three interior angles of a triangle are in the ratio 2 : 3 : 5. Find the measure of each angle.",
+     "bytes": 19278
+    },
+    {
+     "path": "4.01 - Review of Ratios and Proportions/Scale Factor/01 - Moment 1 - Example 8.pdf",
+     "thumb": "thumbs/4.01 - Review of Ratios and Proportions/Scale Factor/01 - Moment 1 - Example 8.jpg",
+     "activity": "Scale Factor",
+     "label": "A photograph of a painting has a width-to-height ratio of 3 : 2. The actual painting is 9 feet wide. How high is it?",
+     "bytes": 20941
+    },
+    {
+     "path": "4.01 - Review of Ratios and Proportions/Scale Factor/02 - Moment 2 - Example 9.pdf",
+     "thumb": "thumbs/4.01 - Review of Ratios and Proportions/Scale Factor/02 - Moment 2 - Example 9.jpg",
+     "activity": "Scale Factor",
+     "label": "An architect’s model of a building is 5 inches high. The ratio of the model to the actual building is 1 : 100. How high is the actual building?",
+     "bytes": 20640
+    }
+   ]
+  },
+  {
+   "page": "4-02-geometric-mean-and-midsegments.html",
+   "heading": "Lesson 4.02",
+   "title": "Geometric Mean and Midsegments",
+   "folder": "4.02 - Geometric Mean and Midsegments",
+   "combined": {
+    "path": "4.02 - Geometric Mean and Midsegments/Lesson 4.02 - all cards.pdf",
+    "bytes": 202476
+   },
+   "files": [
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Geometric Mean/01 - Sign - Geometric Mean and Midsegments.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Geometric Mean/01 - Sign - Geometric Mean and Midsegments.jpg",
+     "activity": "Geometric Mean",
+     "label": "Geometric Mean and Midsegments",
+     "bytes": 17854
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Geometric Mean/02 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Geometric Mean/02 - Moment 1 - Example 1.jpg",
+     "activity": "Geometric Mean",
+     "label": "Find the geometric mean of 8 and 18.",
+     "bytes": 18148
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Geometric Mean/03 - The Altitude of a Right Triangle.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Geometric Mean/03 - The Altitude of a Right Triangle.jpg",
+     "activity": "Geometric Mean",
+     "label": "The Altitude of a Right Triangle",
+     "bytes": 47640
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Parallel Lines/01 - A Parallel Line Cuts Proportionally.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Parallel Lines/01 - A Parallel Line Cuts Proportionally.jpg",
+     "activity": "Parallel Lines",
+     "label": "A Parallel Line Cuts Proportionally",
+     "bytes": 44550
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Parallel Lines/02 - Why the Ratios Match.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Parallel Lines/02 - Why the Ratios Match.jpg",
+     "activity": "Parallel Lines",
+     "label": "Why the Ratios Match",
+     "bytes": 44028
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Parallel Lines/03 - Why the Ratios Match.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Parallel Lines/03 - Why the Ratios Match.jpg",
+     "activity": "Parallel Lines",
+     "label": "Why the Ratios Match",
+     "bytes": 43907
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Midsegments/01 - The Midsegment Theorem.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Midsegments/01 - The Midsegment Theorem.jpg",
+     "activity": "Midsegments",
+     "label": "The Midsegment Theorem",
+     "bytes": 49888
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Midsegments/02 - Moment 1 - Example 6.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Midsegments/02 - Moment 1 - Example 6.jpg",
+     "activity": "Midsegments",
+     "label": "Prove the Midsegment Theorem.",
+     "bytes": 17264
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Midsegments/03 - Moment 2 - Example 8.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Midsegments/03 - Moment 2 - Example 8.jpg",
+     "activity": "Midsegments",
+     "label": "A midsegment of a triangle is 3x − 1 units long. The side parallel to it is 4x + 10 units long. Find both lengths.",
+     "bytes": 20413
+    },
+    {
+     "path": "4.02 - Geometric Mean and Midsegments/Midsegments/04 - Three Midsegments, Four Triangles.pdf",
+     "thumb": "thumbs/4.02 - Geometric Mean and Midsegments/Midsegments/04 - Three Midsegments, Four Triangles.jpg",
+     "activity": "Midsegments",
+     "label": "Three Midsegments, Four Triangles",
+     "bytes": 50463
+    }
+   ]
+  },
+  {
+   "page": "4-03-proportionality-statements-and-aa-similarity.html",
+   "heading": "Lesson 4.03",
+   "title": "Proportionality Statements and AA Similarity",
+   "folder": "4.03 - Proportionality Statements and AA Simila",
+   "combined": {
+    "path": "4.03 - Proportionality Statements and AA Simila/Lesson 4.03 - all cards.pdf",
+    "bytes": 81002
+   },
+   "files": [
+    {
+     "path": "4.03 - Proportionality Statements and AA Simila/Proportions/01 - Sign - Proportionality Statements and AA Similarity.pdf",
+     "thumb": "thumbs/4.03 - Proportionality Statements and AA Simila/Proportions/01 - Sign - Proportionality Statements and AA Similarity.jpg",
+     "activity": "Proportions",
+     "label": "Proportionality Statements and AA Similarity",
+     "bytes": 17437
+    },
+    {
+     "path": "4.03 - Proportionality Statements and AA Simila/AA Similarity/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/4.03 - Proportionality Statements and AA Simila/AA Similarity/01 - Moment 1 - Example 4.jpg",
+     "activity": "AA Similarity",
+     "label": "In △GHK, m∠G = 52° and m∠H = 71°. In △STV, m∠S = 57° and m∠T = 52°. Are the triangles similar?",
+     "bytes": 29530
+    },
+    {
+     "path": "4.03 - Proportionality Statements and AA Simila/AA Proofs/01 - Hunt for Two Pairs of Angles.pdf",
+     "thumb": "thumbs/4.03 - Proportionality Statements and AA Simila/AA Proofs/01 - Hunt for Two Pairs of Angles.jpg",
+     "activity": "AA Proofs",
+     "label": "Hunt for Two Pairs of Angles",
+     "bytes": 31237
+    },
+    {
+     "path": "4.03 - Proportionality Statements and AA Simila/AA Proofs/02 - Hunt for Two Pairs of Angles.pdf",
+     "thumb": "thumbs/4.03 - Proportionality Statements and AA Simila/AA Proofs/02 - Hunt for Two Pairs of Angles.jpg",
+     "activity": "AA Proofs",
+     "label": "Hunt for Two Pairs of Angles",
+     "bytes": 37993
+    },
+    {
+     "path": "4.03 - Proportionality Statements and AA Simila/AA Proofs/03 - Hunt for Two Pairs of Angles.pdf",
+     "thumb": "thumbs/4.03 - Proportionality Statements and AA Simila/AA Proofs/03 - Hunt for Two Pairs of Angles.jpg",
+     "activity": "AA Proofs",
+     "label": "Hunt for Two Pairs of Angles",
+     "bytes": 30913
+    },
+    {
+     "path": "4.03 - Proportionality Statements and AA Simila/AA Proofs/04 - Moment 1 - Example 7.pdf",
+     "thumb": "thumbs/4.03 - Proportionality Statements and AA Simila/AA Proofs/04 - Moment 1 - Example 7.jpg",
+     "activity": "AA Proofs",
+     "label": "On level ground, a flagpole has a shadow 10 m long. At the same moment, a person 1.8 m tall has a shadow 1.5 m long. How tall is the flagpole?",
+     "bytes": 21110
+    }
+   ]
+  },
+  {
+   "page": "4-04-proving-sss-and-sas-similarity.html",
+   "heading": "Lesson 4.04",
+   "title": "Proving SSS and SAS Similarity",
+   "folder": "4.04 - Proving SSS and SAS Similarity",
+   "combined": {
+    "path": "4.04 - Proving SSS and SAS Similarity/Lesson 4.04 - all cards.pdf",
+    "bytes": 126151
+   },
+   "files": [
+    {
+     "path": "4.04 - Proving SSS and SAS Similarity/Using SSS/01 - Sign - Proving SSS and SAS Similarity.pdf",
+     "thumb": "thumbs/4.04 - Proving SSS and SAS Similarity/Using SSS/01 - Sign - Proving SSS and SAS Similarity.jpg",
+     "activity": "Using SSS",
+     "label": "Proving SSS and SAS Similarity",
+     "bytes": 16898
+    },
+    {
+     "path": "4.04 - Proving SSS and SAS Similarity/Using SSS/02 - What a Similarity Statement Says.pdf",
+     "thumb": "thumbs/4.04 - Proving SSS and SAS Similarity/Using SSS/02 - What a Similarity Statement Says.jpg",
+     "activity": "Using SSS",
+     "label": "What a Similarity Statement Says",
+     "bytes": 42548
+    },
+    {
+     "path": "4.04 - Proving SSS and SAS Similarity/Using SAS/01 - The Included Angle.pdf",
+     "thumb": "thumbs/4.04 - Proving SSS and SAS Similarity/Using SAS/01 - The Included Angle.jpg",
+     "activity": "Using SAS",
+     "label": "The Included Angle",
+     "bytes": 40195
+    },
+    {
+     "path": "4.04 - Proving SSS and SAS Similarity/Using SAS/02 - The Included Angle.pdf",
+     "thumb": "thumbs/4.04 - Proving SSS and SAS Similarity/Using SAS/02 - The Included Angle.jpg",
+     "activity": "Using SAS",
+     "label": "The Included Angle",
+     "bytes": 42678
+    },
+    {
+     "path": "4.04 - Proving SSS and SAS Similarity/Using SAS/03 - One Triangle Inside Another.pdf",
+     "thumb": "thumbs/4.04 - Proving SSS and SAS Similarity/Using SAS/03 - One Triangle Inside Another.jpg",
+     "activity": "Using SAS",
+     "label": "One Triangle Inside Another",
+     "bytes": 47053
+    }
+   ]
+  },
+  {
+   "page": "4-05-triangle-proportionality.html",
+   "heading": "Lesson 4.05",
+   "title": "Triangle Proportionality",
+   "folder": "4.05 - Triangle Proportionality",
+   "combined": {
+    "path": "4.05 - Triangle Proportionality/Lesson 4.05 - all cards.pdf",
+    "bytes": 111939
+   },
+   "files": [
+    {
+     "path": "4.05 - Triangle Proportionality/Parallel Line/01 - Sign - Triangle Proportionality.pdf",
+     "thumb": "thumbs/4.05 - Triangle Proportionality/Parallel Line/01 - Sign - Triangle Proportionality.jpg",
+     "activity": "Parallel Line",
+     "label": "Triangle Proportionality",
+     "bytes": 17245
+    },
+    {
+     "path": "4.05 - Triangle Proportionality/Parallel Line/02 - The Triangle Proportionality Theorem.pdf",
+     "thumb": "thumbs/4.05 - Triangle Proportionality/Parallel Line/02 - The Triangle Proportionality Theorem.jpg",
+     "activity": "Parallel Line",
+     "label": "The Triangle Proportionality Theorem",
+     "bytes": 50368
+    },
+    {
+     "path": "4.05 - Triangle Proportionality/Parallel Line/03 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/4.05 - Triangle Proportionality/Parallel Line/03 - Moment 1 - Example 1.jpg",
+     "activity": "Parallel Line",
+     "label": "Prove the Triangle Proportionality Theorem.",
+     "bytes": 18072
+    },
+    {
+     "path": "4.05 - Triangle Proportionality/Parallel Line/04 - Pieces or Whole Sides.pdf",
+     "thumb": "thumbs/4.05 - Triangle Proportionality/Parallel Line/04 - Pieces or Whole Sides.jpg",
+     "activity": "Parallel Line",
+     "label": "Pieces or Whole Sides?",
+     "bytes": 45687
+    },
+    {
+     "path": "4.05 - Triangle Proportionality/Bisector/01 - The Angle Bisector Theorem.pdf",
+     "thumb": "thumbs/4.05 - Triangle Proportionality/Bisector/01 - The Angle Bisector Theorem.jpg",
+     "activity": "Bisector",
+     "label": "The Angle Bisector Theorem",
+     "bytes": 44635
+    },
+    {
+     "path": "4.05 - Triangle Proportionality/Bisector/02 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/4.05 - Triangle Proportionality/Bisector/02 - Moment 1 - Example 4.jpg",
+     "activity": "Bisector",
+     "label": "Prove the Angle Bisector Theorem.",
+     "bytes": 18282
+    }
+   ]
+  },
+  {
+   "page": "5-01-defining-and-finding-sine-cosine-and-tangent.html",
+   "heading": "Lesson 5.01",
+   "title": "Defining and Finding Sine, Cosine, and Tangent",
+   "folder": "5.01 - Defining and Finding Sine, Cosine, and T",
+   "combined": {
+    "path": "5.01 - Defining and Finding Sine, Cosine, and T/Lesson 5.01 - all cards.pdf",
+    "bytes": 183005
+   },
+   "files": [
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/Side Names/01 - Sign - Defining and Finding Sine, Cosine, and Tangent.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/Side Names/01 - Sign - Defining and Finding Sine, Cosine, and Tangent.jpg",
+     "activity": "Side Names",
+     "label": "Defining and Finding Sine, Cosine, and Tangent",
+     "bytes": 18553
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/Side Names/02 - Change the Angle, Trade the Names.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/Side Names/02 - Change the Angle, Trade the Names.jpg",
+     "activity": "Side Names",
+     "label": "Change the Angle, Trade the Names",
+     "bytes": 43202
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/Side Names/03 - Change the Angle, Trade the Names.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/Side Names/03 - Change the Angle, Trade the Names.jpg",
+     "activity": "Side Names",
+     "label": "Change the Angle, Trade the Names",
+     "bytes": 42674
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/Side Names/04 - Try It Name the Sides.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/Side Names/04 - Try It Name the Sides.jpg",
+     "activity": "Side Names",
+     "label": "Try It: Name the Sides",
+     "bytes": 34200
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/01 - Why Only the Angle Matters.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/01 - Why Only the Angle Matters.jpg",
+     "activity": "The Ratios",
+     "label": "Why Only the Angle Matters",
+     "bytes": 38957
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/02 - Why Only the Angle Matters.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/02 - Why Only the Angle Matters.jpg",
+     "activity": "The Ratios",
+     "label": "Why Only the Angle Matters",
+     "bytes": 29073
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/03 - Three Ratios, Three Names.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/03 - Three Ratios, Three Names.jpg",
+     "activity": "The Ratios",
+     "label": "Three Ratios, Three Names",
+     "bytes": 38126
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/04 - Moment 1 - Example 5.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/04 - Moment 1 - Example 5.jpg",
+     "activity": "The Ratios",
+     "label": "A zip line cable is 85 m long. It ends 84 m from its start, measured along the level. Find the sine of the angle θ between the cable and the level line.",
+     "bytes": 21921
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/05 - Make the Hypotenuse 1.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/The Ratios/05 - Make the Hypotenuse 1.jpg",
+     "activity": "The Ratios",
+     "label": "Make the Hypotenuse 1",
+     "bytes": 51656
+    },
+    {
+     "path": "5.01 - Defining and Finding Sine, Cosine, and T/Use the Angle/01 - Moment 1 - Example 8.pdf",
+     "thumb": "thumbs/5.01 - Defining and Finding Sine, Cosine, and T/Use the Angle/01 - Moment 1 - Example 8.jpg",
+     "activity": "Use the Angle",
+     "label": "Find the approximate values of sin 52°, cos 52° and tan 52°. Round to the nearest hundredth.",
+     "bytes": 19960
+    }
+   ]
+  },
+  {
+   "page": "5-02-special-right-triangles.html",
+   "heading": "Lesson 5.02",
+   "title": "Special Right Triangles",
+   "folder": "5.02 - Special Right Triangles",
+   "combined": {
+    "path": "5.02 - Special Right Triangles/Lesson 5.02 - all cards.pdf",
+    "bytes": 149207
+   },
+   "files": [
+    {
+     "path": "5.02 - Special Right Triangles/Half a Square/01 - Sign - Special Right Triangles.pdf",
+     "thumb": "thumbs/5.02 - Special Right Triangles/Half a Square/01 - Sign - Special Right Triangles.jpg",
+     "activity": "Half a Square",
+     "label": "Special Right Triangles",
+     "bytes": 18487
+    },
+    {
+     "path": "5.02 - Special Right Triangles/Half a Square/02 - What Makes a Right Triangle Special.pdf",
+     "thumb": "thumbs/5.02 - Special Right Triangles/Half a Square/02 - What Makes a Right Triangle Special.jpg",
+     "activity": "Half a Square",
+     "label": "What Makes a Right Triangle Special?",
+     "bytes": 50523
+    },
+    {
+     "path": "5.02 - Special Right Triangles/Half a Square/03 - Derive the 45-45-90 Ratio.pdf",
+     "thumb": "thumbs/5.02 - Special Right Triangles/Half a Square/03 - Derive the 45-45-90 Ratio.jpg",
+     "activity": "Half a Square",
+     "label": "Derive the 45°-45°-90° Ratio",
+     "bytes": 40257
+    },
+    {
+     "path": "5.02 - Special Right Triangles/Half a Square/04 - Derive the 45-45-90 Ratio.pdf",
+     "thumb": "thumbs/5.02 - Special Right Triangles/Half a Square/04 - Derive the 45-45-90 Ratio.jpg",
+     "activity": "Half a Square",
+     "label": "Derive the 45°-45°-90° Ratio",
+     "bytes": 30471
+    },
+    {
+     "path": "5.02 - Special Right Triangles/Half a Square/05 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/5.02 - Special Right Triangles/Half a Square/05 - Moment 1 - Example 2.jpg",
+     "activity": "Half a Square",
+     "label": "The bases of a baseball diamond are the corners of a square with 90-foot sides. How far is a throw from home plate to second base?",
+     "bytes": 20428
+    },
+    {
+     "path": "5.02 - Special Right Triangles/30-60-/01 - Derive the 30-60-90 Ratio.pdf",
+     "thumb": "thumbs/5.02 - Special Right Triangles/30-60-/01 - Derive the 30-60-90 Ratio.jpg",
+     "activity": "30-60-",
+     "label": "Derive the 30°-60°-90° Ratio",
+     "bytes": 46878
+    },
+    {
+     "path": "5.02 - Special Right Triangles/30-60-/02 - Derive the 30-60-90 Ratio.pdf",
+     "thumb": "thumbs/5.02 - Special Right Triangles/30-60-/02 - Derive the 30-60-90 Ratio.jpg",
+     "activity": "30-60-",
+     "label": "Derive the 30°-60°-90° Ratio",
+     "bytes": 42567
+    },
+    {
+     "path": "5.02 - Special Right Triangles/30-60-/03 - Moment 1 - Example 7.pdf",
+     "thumb": "thumbs/5.02 - Special Right Triangles/30-60-/03 - Moment 1 - Example 7.jpg",
+     "activity": "30-60-",
+     "label": "A garden bed is an equilateral triangle with 10-foot sides. Find its height and its area.",
+     "bytes": 19914
+    }
+   ]
+  },
+  {
+   "page": "5-03-solving-problems-using-trig-ratios.html",
+   "heading": "Lesson 5.03",
+   "title": "Solving Problems Using Trig Ratios",
+   "folder": "5.03 - Solving Problems Using Trig Ratios",
+   "combined": {
+    "path": "5.03 - Solving Problems Using Trig Ratios/Lesson 5.03 - all cards.pdf",
+    "bytes": 148037
+   },
+   "files": [
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Find a Side/01 - Sign - Solving Problems Using Trig Ratios.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Find a Side/01 - Sign - Solving Problems Using Trig Ratios.jpg",
+     "activity": "Find a Side",
+     "label": "Solving Problems Using Trig Ratios",
+     "bytes": 19042
+    },
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Find a Side/02 - Three Ratios, One Angle.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Find a Side/02 - Three Ratios, One Angle.jpg",
+     "activity": "Find a Side",
+     "label": "Three Ratios, One Angle",
+     "bytes": 38646
+    },
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Find a Side/03 - Three Ratios, One Angle.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Find a Side/03 - Three Ratios, One Angle.jpg",
+     "activity": "Find a Side",
+     "label": "Three Ratios, One Angle",
+     "bytes": 38774
+    },
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Find a Side/04 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Find a Side/04 - Moment 1 - Example 1.jpg",
+     "activity": "Find a Side",
+     "label": "In △QRS, m∠S = 36°, QR = 6 and ∠R is a right angle. Find x and y to the nearest hundredth.",
+     "bytes": 29188
+    },
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Find a Side/05 - Angles That Need No Calculator.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Find a Side/05 - Angles That Need No Calculator.jpg",
+     "activity": "Find a Side",
+     "label": "Angles That Need No Calculator",
+     "bytes": 34329
+    },
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Find a Side/06 - Angles That Need No Calculator.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Find a Side/06 - Angles That Need No Calculator.jpg",
+     "activity": "Find a Side",
+     "label": "Angles That Need No Calculator",
+     "bytes": 26834
+    },
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Find a Side/07 - Angles That Need No Calculator.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Find a Side/07 - Angles That Need No Calculator.jpg",
+     "activity": "Find a Side",
+     "label": "Angles That Need No Calculator",
+     "bytes": 29513
+    },
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Find an Angle/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Find an Angle/01 - Moment 1 - Example 3.jpg",
+     "activity": "Find an Angle",
+     "label": "In △TUV, ∠U is a right angle, UV = 7 and TV = 25. Find θ, the measure of ∠V, and then m∠T. Round to the nearest tenth of a degree.",
+     "bytes": 29431
+    },
+    {
+     "path": "5.03 - Solving Problems Using Trig Ratios/Real World/01 - Looking Up, Looking Down.pdf",
+     "thumb": "thumbs/5.03 - Solving Problems Using Trig Ratios/Real World/01 - Looking Up, Looking Down.jpg",
+     "activity": "Real World",
+     "label": "Looking Up, Looking Down",
+     "bytes": 52817
+    }
+   ]
+  },
+  {
+   "page": "5-04-pythagorean-theorem-and-problems-involving-right-triangles.html",
+   "heading": "Lesson 5.04",
+   "title": "Pythagorean Theorem and Problems Involving Right Triangles",
+   "folder": "5.04 - Pythagorean Theorem and Problems Involvi",
+   "combined": {
+    "path": "5.04 - Pythagorean Theorem and Problems Involvi/Lesson 5.04 - all cards.pdf",
+    "bytes": 188746
+   },
+   "files": [
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Third Side/01 - Sign - Pythagorean Theorem and Problems Involving Right Triangles.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Third Side/01 - Sign - Pythagorean Theorem and Problems Involving Right Triangles.jpg",
+     "activity": "Third Side",
+     "label": "Pythagorean Theorem and Problems Involving Right Triangles",
+     "bytes": 18276
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Third Side/02 - Why It Is True.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Third Side/02 - Why It Is True.jpg",
+     "activity": "Third Side",
+     "label": "Why It Is True",
+     "bytes": 57746
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Third Side/03 - Why It Is True.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Third Side/03 - Why It Is True.jpg",
+     "activity": "Third Side",
+     "label": "Why It Is True",
+     "bytes": 49734
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Third Side/04 - Why It Is True.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Third Side/04 - Why It Is True.jpg",
+     "activity": "Third Side",
+     "label": "Why It Is True",
+     "bytes": 29875
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Solve It All/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Solve It All/01 - Moment 1 - Example 4.jpg",
+     "activity": "Solve It All",
+     "label": "In △DEF, m∠E = 90°, EF = 17 and DF = 145. Find DE, m∠D and m∠F. Round to the nearest hundredth if necessary.",
+     "bytes": 28576
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Solve It All/02 - Moment 2 - Example 5.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Solve It All/02 - Moment 2 - Example 5.jpg",
+     "activity": "Solve It All",
+     "label": "In △GHI, m∠H = 90°, GH = 23 and HI = 34. Find GI, m∠G and m∠I. Round to the nearest hundredth if necessary.",
+     "bytes": 28259
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/01 - Turn the Theorem Around.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/01 - Turn the Theorem Around.jpg",
+     "activity": "Is It Right?",
+     "label": "Turn the Theorem Around",
+     "bytes": 27182
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/02 - Turn the Theorem Around.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/02 - Turn the Theorem Around.jpg",
+     "activity": "Is It Right?",
+     "label": "Turn the Theorem Around",
+     "bytes": 27440
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/03 - Turn the Theorem Around.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/03 - Turn the Theorem Around.jpg",
+     "activity": "Is It Right?",
+     "label": "Turn the Theorem Around",
+     "bytes": 32079
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/04 - Turn the Theorem Around.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/04 - Turn the Theorem Around.jpg",
+     "activity": "Is It Right?",
+     "label": "Turn the Theorem Around",
+     "bytes": 24934
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/05 - Turn the Theorem Around.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/05 - Turn the Theorem Around.jpg",
+     "activity": "Is It Right?",
+     "label": "Turn the Theorem Around",
+     "bytes": 30653
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/06 - Moment 1 - Example 6.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/06 - Moment 1 - Example 6.jpg",
+     "activity": "Is It Right?",
+     "label": "Classify the triangle with side lengths 3, 10 and 11 as acute, obtuse or right.",
+     "bytes": 20455
+    },
+    {
+     "path": "5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/07 - Moment 2 - Example 7.pdf",
+     "thumb": "thumbs/5.04 - Pythagorean Theorem and Problems Involvi/Is It Right/07 - Moment 2 - Example 7.jpg",
+     "activity": "Is It Right?",
+     "label": "Classify the triangle with side lengths 6, 7 and 8 as acute, obtuse or right.",
+     "bytes": 20833
+    }
+   ]
+  },
+  {
+   "page": "5-05-law-of-sines.html",
+   "heading": "Lesson 5.05",
+   "title": "Law of Sines",
+   "folder": "5.05 - Law of Sines",
+   "combined": {
+    "path": "5.05 - Law of Sines/Lesson 5.05 - all cards.pdf",
+    "bytes": 297005
+   },
+   "files": [
+    {
+     "path": "5.05 - Law of Sines/Why It Works/01 - Sign - Law of Sines.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Why It Works/01 - Sign - Law of Sines.jpg",
+     "activity": "Why It Works",
+     "label": "Law of Sines",
+     "bytes": 17376
+    },
+    {
+     "path": "5.05 - Law of Sines/Why It Works/02 - One Ratio for the Whole Triangle.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Why It Works/02 - One Ratio for the Whole Triangle.jpg",
+     "activity": "Why It Works",
+     "label": "One Ratio for the Whole Triangle",
+     "bytes": 43289
+    },
+    {
+     "path": "5.05 - Law of Sines/Why It Works/03 - Why It Is True in Every Triangle.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Why It Works/03 - Why It Is True in Every Triangle.jpg",
+     "activity": "Why It Works",
+     "label": "Why It Is True in Every Triangle",
+     "bytes": 46266
+    },
+    {
+     "path": "5.05 - Law of Sines/Why It Works/04 - Why It Is True in Every Triangle.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Why It Works/04 - Why It Is True in Every Triangle.jpg",
+     "activity": "Why It Works",
+     "label": "Why It Is True in Every Triangle",
+     "bytes": 47838
+    },
+    {
+     "path": "5.05 - Law of Sines/Find a Side/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find a Side/01 - Moment 1 - Example 2.jpg",
+     "activity": "Find a Side",
+     "label": "Solve △DEF, where DF = 7.5, m∠E = 58° and m∠F = 87° (AAS). Round lengths to the nearest hundredth.",
+     "bytes": 29918
+    },
+    {
+     "path": "5.05 - Law of Sines/Find a Side/02 - Moment 2 - Example 3.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find a Side/02 - Moment 2 - Example 3.jpg",
+     "activity": "Find a Side",
+     "label": "Solve △GHI, where HI = 32, m∠H = 48° and m∠I = 19° (ASA). Round lengths to the nearest hundredth.",
+     "bytes": 30501
+    },
+    {
+     "path": "5.05 - Law of Sines/Find an Angle/01 - No triangle.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find an Angle/01 - No triangle.jpg",
+     "activity": "Find an Angle",
+     "label": "No triangle",
+     "bytes": 36933
+    },
+    {
+     "path": "5.05 - Law of Sines/Find an Angle/02 - One right triangle.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find an Angle/02 - One right triangle.jpg",
+     "activity": "Find an Angle",
+     "label": "One right triangle",
+     "bytes": 31576
+    },
+    {
+     "path": "5.05 - Law of Sines/Find an Angle/03 - Two triangles.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find an Angle/03 - Two triangles.jpg",
+     "activity": "Find an Angle",
+     "label": "Two triangles",
+     "bytes": 48950
+    },
+    {
+     "path": "5.05 - Law of Sines/Find an Angle/04 - One triangle.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find an Angle/04 - One triangle.jpg",
+     "activity": "Find an Angle",
+     "label": "One triangle",
+     "bytes": 41656
+    },
+    {
+     "path": "5.05 - Law of Sines/Find an Angle/05 - Example 5.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find an Angle/05 - Example 5.jpg",
+     "activity": "Find an Angle",
+     "label": "Example 5",
+     "bytes": 44106
+    },
+    {
+     "path": "5.05 - Law of Sines/Find an Angle/06 - Example 6.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find an Angle/06 - Example 6.jpg",
+     "activity": "Find an Angle",
+     "label": "Example 6",
+     "bytes": 44296
+    },
+    {
+     "path": "5.05 - Law of Sines/Find an Angle/07 - Example 7.pdf",
+     "thumb": "thumbs/5.05 - Law of Sines/Find an Angle/07 - Example 7.jpg",
+     "activity": "Find an Angle",
+     "label": "Example 7",
+     "bytes": 44566
+    }
+   ]
+  },
+  {
+   "page": "5-06-law-of-cosines.html",
+   "heading": "Lesson 5.06",
+   "title": "Law of Cosines",
+   "folder": "5.06 - Law of Cosines",
+   "combined": {
+    "path": "5.06 - Law of Cosines/Lesson 5.06 - all cards.pdf",
+    "bytes": 177436
+   },
+   "files": [
+    {
+     "path": "5.06 - Law of Cosines/The Law/01 - Sign - Law of Cosines.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/The Law/01 - Sign - Law of Cosines.jpg",
+     "activity": "The Law",
+     "label": "Law of Cosines",
+     "bytes": 16675
+    },
+    {
+     "path": "5.06 - Law of Cosines/The Law/02 - When the Law of Sines Cannot Start.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/The Law/02 - When the Law of Sines Cannot Start.jpg",
+     "activity": "The Law",
+     "label": "When the Law of Sines Cannot Start",
+     "bytes": 46716
+    },
+    {
+     "path": "5.06 - Law of Cosines/The Law/03 - When the Law of Sines Cannot Start.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/The Law/03 - When the Law of Sines Cannot Start.jpg",
+     "activity": "The Law",
+     "label": "When the Law of Sines Cannot Start",
+     "bytes": 43924
+    },
+    {
+     "path": "5.06 - Law of Cosines/The Law/04 - One Law, Three Forms.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/The Law/04 - One Law, Three Forms.jpg",
+     "activity": "The Law",
+     "label": "One Law, Three Forms",
+     "bytes": 39753
+    },
+    {
+     "path": "5.06 - Law of Cosines/The Law/05 - Why It Is True.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/The Law/05 - Why It Is True.jpg",
+     "activity": "The Law",
+     "label": "Why It Is True",
+     "bytes": 49932
+    },
+    {
+     "path": "5.06 - Law of Cosines/The Law/06 - Why It Is True.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/The Law/06 - Why It Is True.jpg",
+     "activity": "The Law",
+     "label": "Why It Is True",
+     "bytes": 41079
+    },
+    {
+     "path": "5.06 - Law of Cosines/The Law/07 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/The Law/07 - Moment 1 - Example 1.jpg",
+     "activity": "The Law",
+     "label": "Two sides of a triangle, 3 and 4, meet at angle C. Find c when angle C measures 90°, 60° and 120°.",
+     "bytes": 21049
+    },
+    {
+     "path": "5.06 - Law of Cosines/Find a Side/01 - Moment 1 - Example 2.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/Find a Side/01 - Moment 1 - Example 2.jpg",
+     "activity": "Find a Side",
+     "label": "Solve △ABC, given m∠A = 60°, b = 9 and c = 7. Round to the nearest tenth.",
+     "bytes": 30201
+    },
+    {
+     "path": "5.06 - Law of Cosines/Find an Angle/01 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/Find an Angle/01 - Moment 1 - Example 4.jpg",
+     "activity": "Find an Angle",
+     "label": "Solve △DEF, given d = 5, e = 6 and f = 7. Round to the nearest tenth of a degree.",
+     "bytes": 28740
+    },
+    {
+     "path": "5.06 - Law of Cosines/Find an Angle/02 - Moment 2 - Example 5.pdf",
+     "thumb": "thumbs/5.06 - Law of Cosines/Find an Angle/02 - Moment 2 - Example 5.jpg",
+     "activity": "Find an Angle",
+     "label": "A trail loop has three straight legs of 4 km, 5 km and 8 km. Find the largest angle between two legs, to the nearest tenth of a degree.",
+     "bytes": 20931
+    }
+   ]
+  },
+  {
+   "page": "6-01-introduction-to-quadrilaterals.html",
+   "heading": "Lesson 6.01",
+   "title": "Introduction to Quadrilaterals",
+   "folder": "6.01 - Introduction to Quadrilaterals",
+   "combined": {
+    "path": "6.01 - Introduction to Quadrilaterals/Lesson 6.01 - all cards.pdf",
+    "bytes": 353130
+   },
+   "files": [
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/01 - Sign - Introduction to Quadrilaterals.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/01 - Sign - Introduction to Quadrilaterals.jpg",
+     "activity": "Parts",
+     "label": "Introduction to Quadrilaterals",
+     "bytes": 17250
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/02 - What Is a Quadrilateral.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/02 - What Is a Quadrilateral.jpg",
+     "activity": "Parts",
+     "label": "What Is a Quadrilateral?",
+     "bytes": 59285
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/03 - What Is a Quadrilateral.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/03 - What Is a Quadrilateral.jpg",
+     "activity": "Parts",
+     "label": "What Is a Quadrilateral?",
+     "bytes": 29296
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/04 - What Is a Quadrilateral.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/04 - What Is a Quadrilateral.jpg",
+     "activity": "Parts",
+     "label": "What Is a Quadrilateral?",
+     "bytes": 23180
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/05 - What Is a Quadrilateral.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/05 - What Is a Quadrilateral.jpg",
+     "activity": "Parts",
+     "label": "What Is a Quadrilateral?",
+     "bytes": 26570
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/06 - Four Examples You Know.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/06 - Four Examples You Know.jpg",
+     "activity": "Parts",
+     "label": "Four Examples You Know",
+     "bytes": 28792
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/07 - Four Examples You Know.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/07 - Four Examples You Know.jpg",
+     "activity": "Parts",
+     "label": "Four Examples You Know",
+     "bytes": 21294
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/08 - Four Examples You Know.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/08 - Four Examples You Know.jpg",
+     "activity": "Parts",
+     "label": "Four Examples You Know",
+     "bytes": 20805
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Parts/09 - Four Examples You Know.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Parts/09 - Four Examples You Know.jpg",
+     "activity": "Parts",
+     "label": "Four Examples You Know",
+     "bytes": 27708
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Classify/01 - Convex or Concave.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Classify/01 - Convex or Concave.jpg",
+     "activity": "Classify",
+     "label": "Convex or Concave",
+     "bytes": 59962
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Classify/02 - Convex or Concave.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Classify/02 - Convex or Concave.jpg",
+     "activity": "Classify",
+     "label": "Convex or Concave",
+     "bytes": 50222
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Classify/03 - Regular or Non-Regular.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Classify/03 - Regular or Non-Regular.jpg",
+     "activity": "Classify",
+     "label": "Regular or Non-Regular",
+     "bytes": 23399
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Classify/04 - Regular or Non-Regular.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Classify/04 - Regular or Non-Regular.jpg",
+     "activity": "Classify",
+     "label": "Regular or Non-Regular",
+     "bytes": 22818
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Classify/05 - Regular or Non-Regular.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Classify/05 - Regular or Non-Regular.jpg",
+     "activity": "Classify",
+     "label": "Regular or Non-Regular",
+     "bytes": 37344
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Angle Sum/01 - The Sum Is Always 360.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Angle Sum/01 - The Sum Is Always 360.jpg",
+     "activity": "Angle Sum",
+     "label": "The Sum Is Always 360°",
+     "bytes": 50246
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Angle Sum/02 - The Sum Is Always 360.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Angle Sum/02 - The Sum Is Always 360.jpg",
+     "activity": "Angle Sum",
+     "label": "The Sum Is Always 360°",
+     "bytes": 66745
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Angle Sum/03 - The Same Idea for Any Polygon.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Angle Sum/03 - The Same Idea for Any Polygon.jpg",
+     "activity": "Angle Sum",
+     "label": "The Same Idea for Any Polygon",
+     "bytes": 28454
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Angle Sum/04 - The Same Idea for Any Polygon.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Angle Sum/04 - The Same Idea for Any Polygon.jpg",
+     "activity": "Angle Sum",
+     "label": "The Same Idea for Any Polygon",
+     "bytes": 34143
+    },
+    {
+     "path": "6.01 - Introduction to Quadrilaterals/Angle Sum/05 - The Same Idea for Any Polygon.pdf",
+     "thumb": "thumbs/6.01 - Introduction to Quadrilaterals/Angle Sum/05 - The Same Idea for Any Polygon.jpg",
+     "activity": "Angle Sum",
+     "label": "The Same Idea for Any Polygon",
+     "bytes": 36377
+    }
+   ]
+  },
+  {
+   "page": "6-02-parallelograms.html",
+   "heading": "Lesson 6.02",
+   "title": "Parallelograms",
+   "folder": "6.02 - Parallelograms",
+   "combined": {
+    "path": "6.02 - Parallelograms/Lesson 6.02 - all cards.pdf",
+    "bytes": 213374
+   },
+   "files": [
+    {
+     "path": "6.02 - Parallelograms/Sides/01 - Sign - Parallelograms.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Sides/01 - Sign - Parallelograms.jpg",
+     "activity": "Sides",
+     "label": "Parallelograms",
+     "bytes": 15926
+    },
+    {
+     "path": "6.02 - Parallelograms/Sides/02 - What Makes a Parallelogram.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Sides/02 - What Makes a Parallelogram.jpg",
+     "activity": "Sides",
+     "label": "What Makes a Parallelogram",
+     "bytes": 36514
+    },
+    {
+     "path": "6.02 - Parallelograms/Sides/03 - Opposite Sides Are Congruent.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Sides/03 - Opposite Sides Are Congruent.jpg",
+     "activity": "Sides",
+     "label": "Opposite Sides Are Congruent",
+     "bytes": 33404
+    },
+    {
+     "path": "6.02 - Parallelograms/Sides/04 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Sides/04 - Moment 1 - Example 1.jpg",
+     "activity": "Sides",
+     "label": "In ▱ABDC, AB = 3x + 5 and CD = 17. Find x.",
+     "bytes": 28318
+    },
+    {
+     "path": "6.02 - Parallelograms/Sides/05 - A Diagonal Is a Transversal.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Sides/05 - A Diagonal Is a Transversal.jpg",
+     "activity": "Sides",
+     "label": "A Diagonal Is a Transversal",
+     "bytes": 37972
+    },
+    {
+     "path": "6.02 - Parallelograms/Sides/06 - A Diagonal Is a Transversal.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Sides/06 - A Diagonal Is a Transversal.jpg",
+     "activity": "Sides",
+     "label": "A Diagonal Is a Transversal",
+     "bytes": 38526
+    },
+    {
+     "path": "6.02 - Parallelograms/Sides/07 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Sides/07 - Moment 2 - Example 2.jpg",
+     "activity": "Sides",
+     "label": "Prove that the opposite sides of a parallelogram are congruent.",
+     "bytes": 19106
+    },
+    {
+     "path": "6.02 - Parallelograms/Angles/01 - Consecutive Angles Are Supplementary.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Angles/01 - Consecutive Angles Are Supplementary.jpg",
+     "activity": "Angles",
+     "label": "Consecutive Angles Are Supplementary",
+     "bytes": 36572
+    },
+    {
+     "path": "6.02 - Parallelograms/Angles/02 - Opposite Angles Are Congruent.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Angles/02 - Opposite Angles Are Congruent.jpg",
+     "activity": "Angles",
+     "label": "Opposite Angles Are Congruent",
+     "bytes": 36418
+    },
+    {
+     "path": "6.02 - Parallelograms/Angles/03 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Angles/03 - Moment 1 - Example 4.jpg",
+     "activity": "Angles",
+     "label": "In ▱ABDC, m∠A = (5s)°, m∠B = (2t + 10)° and m∠C = (3t − 15)°. Find s and t.",
+     "bytes": 28478
+    },
+    {
+     "path": "6.02 - Parallelograms/Angles/04 - Try It Around the Corners.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Angles/04 - Try It Around the Corners.jpg",
+     "activity": "Angles",
+     "label": "Try It: Around the Corners",
+     "bytes": 36446
+    },
+    {
+     "path": "6.02 - Parallelograms/Diagonals/01 - Diagonals Bisect Each Other.pdf",
+     "thumb": "thumbs/6.02 - Parallelograms/Diagonals/01 - Diagonals Bisect Each Other.jpg",
+     "activity": "Diagonals",
+     "label": "Diagonals Bisect Each Other",
+     "bytes": 56759
+    }
+   ]
+  },
+  {
+   "page": "6-03-proving-parallelograms.html",
+   "heading": "Lesson 6.03",
+   "title": "Proving Parallelograms",
+   "folder": "6.03 - Proving Parallelograms",
+   "combined": {
+    "path": "6.03 - Proving Parallelograms/Lesson 6.03 - all cards.pdf",
+    "bytes": 152977
+   },
+   "files": [
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/01 - Sign - Proving Parallelograms.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/01 - Sign - Proving Parallelograms.jpg",
+     "activity": "Six Tests",
+     "label": "Proving Parallelograms",
+     "bytes": 17184
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/02 - Six Ways to Be Sure.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/02 - Six Ways to Be Sure.jpg",
+     "activity": "Six Tests",
+     "label": "Six Ways to Be Sure",
+     "bytes": 28798
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/03 - Six Ways to Be Sure.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/03 - Six Ways to Be Sure.jpg",
+     "activity": "Six Tests",
+     "label": "Six Ways to Be Sure",
+     "bytes": 27233
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/04 - Six Ways to Be Sure.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/04 - Six Ways to Be Sure.jpg",
+     "activity": "Six Tests",
+     "label": "Six Ways to Be Sure",
+     "bytes": 27234
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/05 - Six Ways to Be Sure.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/05 - Six Ways to Be Sure.jpg",
+     "activity": "Six Tests",
+     "label": "Six Ways to Be Sure",
+     "bytes": 30931
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/06 - Six Ways to Be Sure.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/06 - Six Ways to Be Sure.jpg",
+     "activity": "Six Tests",
+     "label": "Six Ways to Be Sure",
+     "bytes": 36554
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/07 - Six Ways to Be Sure.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/07 - Six Ways to Be Sure.jpg",
+     "activity": "Six Tests",
+     "label": "Six Ways to Be Sure",
+     "bytes": 35790
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/08 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/08 - Moment 1 - Example 1.jpg",
+     "activity": "Six Tests",
+     "label": "In quadrilateral FHIG, GF ∥ IH and FH ∥ GI. Is it a parallelogram?",
+     "bytes": 27552
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Six Tests/09 - Moment 2 - Example 2.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Six Tests/09 - Moment 2 - Example 2.jpg",
+     "activity": "Six Tests",
+     "label": "The diagonals of FHIG meet at J, with FJ = 5, IJ = 5, HJ = 7 and GJ = 7. Is it a parallelogram?",
+     "bytes": 20703
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Is It Enough/01 - Example 3.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Is It Enough/01 - Example 3.jpg",
+     "activity": "Is It Enough?",
+     "label": "Example 3",
+     "bytes": 37308
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Is It Enough/02 - Example 4.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Is It Enough/02 - Example 4.jpg",
+     "activity": "Is It Enough?",
+     "label": "Example 4",
+     "bytes": 31262
+    },
+    {
+     "path": "6.03 - Proving Parallelograms/Proofs/01 - Moment 1 - Example 7.pdf",
+     "thumb": "thumbs/6.03 - Proving Parallelograms/Proofs/01 - Moment 1 - Example 7.jpg",
+     "activity": "Proofs",
+     "label": "Prove test 2: if both pairs of opposite sides are congruent, then the quadrilateral is a parallelogram.",
+     "bytes": 20767
+    }
+   ]
+  },
+  {
+   "page": "6-04-rhombuses-rectangles-and-squares.html",
+   "heading": "Lesson 6.04",
+   "title": "Rhombuses, Rectangles, and Squares",
+   "folder": "6.04 - Rhombuses, Rectangles, and Squares",
+   "combined": {
+    "path": "6.04 - Rhombuses, Rectangles, and Squares/Lesson 6.04 - all cards.pdf",
+    "bytes": 341845
+   },
+   "files": [
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/01 - Sign - Rhombuses, Rectangles, and Squares.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/01 - Sign - Rhombuses, Rectangles, and Squares.jpg",
+     "activity": "Rhombuses",
+     "label": "Rhombuses, Rectangles, and Squares",
+     "bytes": 19229
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/02 - Properties of a Rhombus.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/02 - Properties of a Rhombus.jpg",
+     "activity": "Rhombuses",
+     "label": "Properties of a Rhombus",
+     "bytes": 50793
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/03 - Properties of a Rhombus.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/03 - Properties of a Rhombus.jpg",
+     "activity": "Rhombuses",
+     "label": "Properties of a Rhombus",
+     "bytes": 48558
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/04 - Properties of a Rhombus.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/04 - Properties of a Rhombus.jpg",
+     "activity": "Rhombuses",
+     "label": "Properties of a Rhombus",
+     "bytes": 56766
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/05 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/05 - Moment 1 - Example 1.jpg",
+     "activity": "Rhombuses",
+     "label": "Prove that the diagonals of a rhombus are perpendicular.",
+     "bytes": 19873
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/06 - Does It Work Backward.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/06 - Does It Work Backward.jpg",
+     "activity": "Rhombuses",
+     "label": "Does It Work Backward?",
+     "bytes": 43705
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/07 - Example 2.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/07 - Example 2.jpg",
+     "activity": "Rhombuses",
+     "label": "Example 2",
+     "bytes": 59583
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/08 - Moment 2 - Example 3.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rhombuses/08 - Moment 2 - Example 3.jpg",
+     "activity": "Rhombuses",
+     "label": "In rhombus ABCD, BC = 3x + 5 and CD = 4x − 2. Find the value of x and the side length.",
+     "bytes": 22302
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rectangles/01 - Properties of a Rectangle.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rectangles/01 - Properties of a Rectangle.jpg",
+     "activity": "Rectangles",
+     "label": "Properties of a Rectangle",
+     "bytes": 32687
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rectangles/02 - Properties of a Rectangle.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rectangles/02 - Properties of a Rectangle.jpg",
+     "activity": "Rectangles",
+     "label": "Properties of a Rectangle",
+     "bytes": 40463
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rectangles/03 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rectangles/03 - Moment 1 - Example 4.jpg",
+     "activity": "Rectangles",
+     "label": "Prove that the diagonals of a rectangle are congruent.",
+     "bytes": 19327
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rectangles/04 - Prove It, Then Turn It Around.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rectangles/04 - Prove It, Then Turn It Around.jpg",
+     "activity": "Rectangles",
+     "label": "Prove It, Then Turn It Around",
+     "bytes": 41712
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rectangles/05 - Moment 2 - Example 5.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rectangles/05 - Moment 2 - Example 5.jpg",
+     "activity": "Rectangles",
+     "label": "In rectangle EFGH, m∠H = (2x + 10)° and m∠F = (3x − 30)°. Find the value of x.",
+     "bytes": 29395
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Rectangles/06 - Moment 3 - Example 6.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Rectangles/06 - Moment 3 - Example 6.jpg",
+     "activity": "Rectangles",
+     "label": "The diagonals of rectangle PQRS meet at T. PT = 2x + 1 and QS = 6x − 8. Find QS.",
+     "bytes": 21393
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Squares/01 - Properties of a Square.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Squares/01 - Properties of a Square.jpg",
+     "activity": "Squares",
+     "label": "Properties of a Square",
+     "bytes": 28433
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Squares/02 - Properties of a Square.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Squares/02 - Properties of a Square.jpg",
+     "activity": "Squares",
+     "label": "Properties of a Square",
+     "bytes": 33809
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Squares/03 - Properties of a Square.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Squares/03 - Properties of a Square.jpg",
+     "activity": "Squares",
+     "label": "Properties of a Square",
+     "bytes": 42859
+    },
+    {
+     "path": "6.04 - Rhombuses, Rectangles, and Squares/Squares/04 - Example 9.pdf",
+     "thumb": "thumbs/6.04 - Rhombuses, Rectangles, and Squares/Squares/04 - Example 9.jpg",
+     "activity": "Squares",
+     "label": "Example 9",
+     "bytes": 35025
+    }
+   ]
+  },
+  {
+   "page": "6-05-trapezoids.html",
+   "heading": "Lesson 6.05",
+   "title": "Trapezoids",
+   "folder": "6.05 - Trapezoids",
+   "combined": {
+    "path": "6.05 - Trapezoids/Lesson 6.05 - all cards.pdf",
+    "bytes": 197633
+   },
+   "files": [
+    {
+     "path": "6.05 - Trapezoids/Trapezoids/01 - Sign - Trapezoids.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Trapezoids/01 - Sign - Trapezoids.jpg",
+     "activity": "Trapezoids",
+     "label": "Trapezoids",
+     "bytes": 18311
+    },
+    {
+     "path": "6.05 - Trapezoids/Trapezoids/02 - What Makes a Trapezoid.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Trapezoids/02 - What Makes a Trapezoid.jpg",
+     "activity": "Trapezoids",
+     "label": "What Makes a Trapezoid",
+     "bytes": 44692
+    },
+    {
+     "path": "6.05 - Trapezoids/Isosceles/01 - Three Matching Pairs.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Isosceles/01 - Three Matching Pairs.jpg",
+     "activity": "Isosceles",
+     "label": "Three Matching Pairs",
+     "bytes": 29332
+    },
+    {
+     "path": "6.05 - Trapezoids/Isosceles/02 - Three Matching Pairs.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Isosceles/02 - Three Matching Pairs.jpg",
+     "activity": "Isosceles",
+     "label": "Three Matching Pairs",
+     "bytes": 33426
+    },
+    {
+     "path": "6.05 - Trapezoids/Isosceles/03 - Three Matching Pairs.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Isosceles/03 - Three Matching Pairs.jpg",
+     "activity": "Isosceles",
+     "label": "Three Matching Pairs",
+     "bytes": 36244
+    },
+    {
+     "path": "6.05 - Trapezoids/Isosceles/04 - Why the Two Ends Match.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Isosceles/04 - Why the Two Ends Match.jpg",
+     "activity": "Isosceles",
+     "label": "Why the Two Ends Match",
+     "bytes": 43816
+    },
+    {
+     "path": "6.05 - Trapezoids/Midsegment/01 - The Midsegment Theorem for Trapezoids.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Midsegment/01 - The Midsegment Theorem for Trapezoids.jpg",
+     "activity": "Midsegment",
+     "label": "The Midsegment Theorem for Trapezoids",
+     "bytes": 41231
+    },
+    {
+     "path": "6.05 - Trapezoids/Midsegment/02 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Midsegment/02 - Moment 1 - Example 4.jpg",
+     "activity": "Midsegment",
+     "label": "Prove the Midsegment Theorem for Trapezoids.",
+     "bytes": 18932
+    },
+    {
+     "path": "6.05 - Trapezoids/Midsegment/03 - When One Base Shrinks to a Point.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Midsegment/03 - When One Base Shrinks to a Point.jpg",
+     "activity": "Midsegment",
+     "label": "When One Base Shrinks to a Point",
+     "bytes": 35274
+    },
+    {
+     "path": "6.05 - Trapezoids/Midsegment/04 - When One Base Shrinks to a Point.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Midsegment/04 - When One Base Shrinks to a Point.jpg",
+     "activity": "Midsegment",
+     "label": "When One Base Shrinks to a Point",
+     "bytes": 36255
+    },
+    {
+     "path": "6.05 - Trapezoids/Midsegment/05 - When One Base Shrinks to a Point.pdf",
+     "thumb": "thumbs/6.05 - Trapezoids/Midsegment/05 - When One Base Shrinks to a Point.jpg",
+     "activity": "Midsegment",
+     "label": "When One Base Shrinks to a Point",
+     "bytes": 35494
+    }
+   ]
+  },
+  {
+   "page": "6-06-proving-trapezoids.html",
+   "heading": "Lesson 6.06",
+   "title": "Proving Trapezoids",
+   "folder": "6.06 - Proving Trapezoids",
+   "combined": {
+    "path": "6.06 - Proving Trapezoids/Lesson 6.06 - all cards.pdf",
+    "bytes": 138346
+   },
+   "files": [
+    {
+     "path": "6.06 - Proving Trapezoids/Classify/01 - Sign - Proving Trapezoids.pdf",
+     "thumb": "thumbs/6.06 - Proving Trapezoids/Classify/01 - Sign - Proving Trapezoids.jpg",
+     "activity": "Classify",
+     "label": "Proving Trapezoids",
+     "bytes": 18050
+    },
+    {
+     "path": "6.06 - Proving Trapezoids/Classify/02 - What Makes It Isosceles.pdf",
+     "thumb": "thumbs/6.06 - Proving Trapezoids/Classify/02 - What Makes It Isosceles.jpg",
+     "activity": "Classify",
+     "label": "What Makes It Isosceles",
+     "bytes": 30068
+    },
+    {
+     "path": "6.06 - Proving Trapezoids/Classify/03 - What Makes It Isosceles.pdf",
+     "thumb": "thumbs/6.06 - Proving Trapezoids/Classify/03 - What Makes It Isosceles.jpg",
+     "activity": "Classify",
+     "label": "What Makes It Isosceles",
+     "bytes": 33152
+    },
+    {
+     "path": "6.06 - Proving Trapezoids/Classify/04 - What Makes It Isosceles.pdf",
+     "thumb": "thumbs/6.06 - Proving Trapezoids/Classify/04 - What Makes It Isosceles.jpg",
+     "activity": "Classify",
+     "label": "What Makes It Isosceles",
+     "bytes": 37825
+    },
+    {
+     "path": "6.06 - Proving Trapezoids/Trapezoids/01 - Two Facts About Angles.pdf",
+     "thumb": "thumbs/6.06 - Proving Trapezoids/Trapezoids/01 - Two Facts About Angles.jpg",
+     "activity": "Trapezoids",
+     "label": "Two Facts About Angles",
+     "bytes": 36630
+    },
+    {
+     "path": "6.06 - Proving Trapezoids/Trapezoids/02 - Two Facts About Angles.pdf",
+     "thumb": "thumbs/6.06 - Proving Trapezoids/Trapezoids/02 - Two Facts About Angles.jpg",
+     "activity": "Trapezoids",
+     "label": "Two Facts About Angles",
+     "bytes": 42597
+    },
+    {
+     "path": "6.06 - Proving Trapezoids/Isosceles/01 - Proving the Legs Congruent.pdf",
+     "thumb": "thumbs/6.06 - Proving Trapezoids/Isosceles/01 - Proving the Legs Congruent.jpg",
+     "activity": "Isosceles",
+     "label": "Proving the Legs Congruent",
+     "bytes": 38615
+    },
+    {
+     "path": "6.06 - Proving Trapezoids/Isosceles/02 - Moment 1 - Example 4.pdf",
+     "thumb": "thumbs/6.06 - Proving Trapezoids/Isosceles/02 - Moment 1 - Example 4.jpg",
+     "activity": "Isosceles",
+     "label": "Prove that the base angles of an isosceles trapezoid are congruent.",
+     "bytes": 19660
+    }
+   ]
+  },
+  {
+   "page": "6-07-classifying-quadrilaterals.html",
+   "heading": "Lesson 6.07",
+   "title": "Classifying Quadrilaterals",
+   "folder": "6.07 - Classifying Quadrilaterals",
+   "combined": {
+    "path": "6.07 - Classifying Quadrilaterals/Lesson 6.07 - all cards.pdf",
+    "bytes": 237473
+   },
+   "files": [
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/01 - Sign - Classifying Quadrilaterals.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/01 - Sign - Classifying Quadrilaterals.jpg",
+     "activity": "Family Tree",
+     "label": "Classifying Quadrilaterals",
+     "bytes": 18962
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/02 - A Tree of Names.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/02 - A Tree of Names.jpg",
+     "activity": "Family Tree",
+     "label": "A Tree of Names",
+     "bytes": 100926
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/03 - What Each Name Requires.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/03 - What Each Name Requires.jpg",
+     "activity": "Family Tree",
+     "label": "What Each Name Requires",
+     "bytes": 30979
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/04 - What Each Name Requires.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/04 - What Each Name Requires.jpg",
+     "activity": "Family Tree",
+     "label": "What Each Name Requires",
+     "bytes": 22684
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/05 - What Each Name Requires.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/05 - What Each Name Requires.jpg",
+     "activity": "Family Tree",
+     "label": "What Each Name Requires",
+     "bytes": 32099
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/06 - What Each Name Requires.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/06 - What Each Name Requires.jpg",
+     "activity": "Family Tree",
+     "label": "What Each Name Requires",
+     "bytes": 22588
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/07 - What Each Name Requires.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/07 - What Each Name Requires.jpg",
+     "activity": "Family Tree",
+     "label": "What Each Name Requires",
+     "bytes": 28575
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/08 - What Each Name Requires.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/08 - What Each Name Requires.jpg",
+     "activity": "Family Tree",
+     "label": "What Each Name Requires",
+     "bytes": 27872
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Family Tree/09 - Moment 1 - Example 1.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Family Tree/09 - Moment 1 - Example 1.jpg",
+     "activity": "Family Tree",
+     "label": "Complete the sentence with always, sometimes or never: “A rectangle is ___ a rhombus.”",
+     "bytes": 20760
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/The Clues/01 - Why the Diagonal Tests Work.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/The Clues/01 - Why the Diagonal Tests Work.jpg",
+     "activity": "The Clues",
+     "label": "Why the Diagonal Tests Work",
+     "bytes": 50626
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/The Clues/02 - Why the Diagonal Tests Work.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/The Clues/02 - Why the Diagonal Tests Work.jpg",
+     "activity": "The Clues",
+     "label": "Why the Diagonal Tests Work",
+     "bytes": 43352
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Best Name/01 - Moment 1 - Example 3.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Best Name/01 - Moment 1 - Example 3.jpg",
+     "activity": "Best Name",
+     "label": "A quadrilateral has four congruent sides and four right angles. Give every name that fits it, and its most specific name.",
+     "bytes": 20418
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Best Name/02 - Moment 2 - Example 4.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Best Name/02 - Moment 2 - Example 4.jpg",
+     "activity": "Best Name",
+     "label": "A quadrilateral has exactly one pair of parallel sides, and its non-parallel sides are congruent. Give every name that fits it, and its most specific name.",
+     "bytes": 21109
+    },
+    {
+     "path": "6.07 - Classifying Quadrilaterals/Best Name/03 - Moment 3 - Example 5.pdf",
+     "thumb": "thumbs/6.07 - Classifying Quadrilaterals/Best Name/03 - Moment 3 - Example 5.jpg",
+     "activity": "Best Name",
+     "label": "In parallelogram ABCD, m∠A = (7x + 6)°, m∠B = (11x − 6)°, AB = 2x + 5 and BC = 4x − 15. Find its most specific name.",
+     "bytes": 30769
+    }
+   ]
+  },
+  {
+   "page": "6-08-similar-quadrilaterals.html",
+   "heading": "Lesson 6.08",
+   "title": "Similar Quadrilaterals",
+   "folder": "6.08 - Similar Quadrilaterals",
+   "combined": {
+    "path": "6.08 - Similar Quadrilaterals/Lesson 6.08 - all cards.pdf",
+    "bytes": 71927
+   },
+   "files": [
+    {
+     "path": "6.08 - Similar Quadrilaterals/Two Checks/01 - Sign - Similar Quadrilaterals.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Two Checks/01 - Sign - Similar Quadrilaterals.jpg",
+     "activity": "Two Checks",
+     "label": "Similar Quadrilaterals",
+     "bytes": 17894
+    },
+    {
+     "path": "6.08 - Similar Quadrilaterals/Two Checks/02 - No Shortcut for Quadrilaterals.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Two Checks/02 - No Shortcut for Quadrilaterals.jpg",
+     "activity": "Two Checks",
+     "label": "No Shortcut for Quadrilaterals",
+     "bytes": 24441
+    },
+    {
+     "path": "6.08 - Similar Quadrilaterals/Two Checks/03 - No Shortcut for Quadrilaterals.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Two Checks/03 - No Shortcut for Quadrilaterals.jpg",
+     "activity": "Two Checks",
+     "label": "No Shortcut for Quadrilaterals",
+     "bytes": 28486
+    },
+    {
+     "path": "6.08 - Similar Quadrilaterals/Missing Sides/01 - Borrow a Side.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Missing Sides/01 - Borrow a Side.jpg",
+     "activity": "Missing Sides",
+     "label": "Borrow a Side",
+     "bytes": 25225
+    },
+    {
+     "path": "6.08 - Similar Quadrilaterals/Missing Sides/02 - Borrow a Side.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Missing Sides/02 - Borrow a Side.jpg",
+     "activity": "Missing Sides",
+     "label": "Borrow a Side",
+     "bytes": 27211
+    },
+    {
+     "path": "6.08 - Similar Quadrilaterals/Missing Sides/03 - Borrow a Side.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Missing Sides/03 - Borrow a Side.jpg",
+     "activity": "Missing Sides",
+     "label": "Borrow a Side",
+     "bytes": 26464
+    },
+    {
+     "path": "6.08 - Similar Quadrilaterals/Scale Models/01 - Moment 1 - Example 5.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Scale Models/01 - Moment 1 - Example 5.jpg",
+     "activity": "Scale Models",
+     "label": "An architect is making a scale model of a rectangular building. The scale is 1 : 50, model to actual. The model is 10 inches long. How long is the actual building?",
+     "bytes": 21754
+    },
+    {
+     "path": "6.08 - Similar Quadrilaterals/Scale Models/02 - Moment 2 - Example 6.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Scale Models/02 - Moment 2 - Example 6.jpg",
+     "activity": "Scale Models",
+     "label": "On a plan, a rectangular room is 5 inches by 3 inches. The long wall of the actual room is 20 feet. How long is the short wall?",
+     "bytes": 20907
+    },
+    {
+     "path": "6.08 - Similar Quadrilaterals/Scale Models/03 - Moment 3 - Example 7.pdf",
+     "thumb": "thumbs/6.08 - Similar Quadrilaterals/Scale Models/03 - Moment 3 - Example 7.jpg",
+     "activity": "Scale Models",
+     "label": "You want to enlarge a photograph that is 8 inches by 10 inches to fill a frame that is 11 inches by 14 inches. Can the whole photograph fill the frame exactly?",
+     "bytes": 21711
+    }
+   ]
+  }
+ ]
+}

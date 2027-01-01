@@ -1,0 +1,451 @@
+{
+ "schema": "optima-build-logistics/1",
+ "course": {
+  "code": "1206320",
+  "title": "Geometry Honors",
+  "subject": "math"
+ },
+ "grading": {
+  "completion": 2,
+  "correct": 8,
+  "attempts": 3
+ },
+ "pad": {
+  "paper": "graph",
+  "save": false
+ },
+ "shared": "obl",
+ "lessons": [
+  {
+   "page": "1-01-defining-and-identifying-points-lines-planes-and-more.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "Lesson 1.01 Defining and Identifying Points, Lines, Planes, and More",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-02-line-segments.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "Lesson 1.02 Line Segments",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-03-relationships-of-lines-and-line-segments.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "Lesson 1.03 Relationships of Lines and Line Segments",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-04-lines-and-bisectors.html",
+   "week": 1,
+   "lesson": 4,
+   "title": "Lesson 1.04 Lines and Bisectors",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-05-angles.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "Lesson 1.05 Angles",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-06-angle-relationships.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Lesson 1.06 Angle Relationships",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-07-angles-and-bisectors.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "Lesson 1.07 Angles and Bisectors",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "1-08-parallel-lines-and-a-transversal.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "Lesson 1.08 Parallel Lines and a Transversal",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-01-statements-not-and-truth-tables.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Lesson 2.01 Statements, Not, and Truth Tables",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-02-conditional-statements-and-their-truth-tables.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "Lesson 2.02 Conditional Statements and Their Truth Tables",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-03-validity-of-arguments-and-counterexamples.html",
+   "week": 3,
+   "lesson": 3,
+   "title": "Lesson 2.03 Validity of Arguments and Counterexamples",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-04-converse-inverse-contrapositive-and-if-and-only-if.html",
+   "week": 3,
+   "lesson": 4,
+   "title": "Lesson 2.04 Converse, Inverse, Contrapositive, and If and Only If",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-05-writing-converse-inverse-contrapositive-statements-and-counterexamples.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Lesson 2.05 Writing Converse, Inverse, Contrapositive Statements and Counterexamples",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-06-proofs-about-lines-line-segments-and-perpendicular-bisectors.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Lesson 2.06 Proofs about Lines, Line Segments, and Perpendicular Bisectors",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-07-proofs-about-angles-and-angle-bisectors.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "Lesson 2.07 Proofs about Angles and Angle Bisectors",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "2-08-proving-by-contradiction.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "Lesson 2.08 Proving by Contradiction",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-01-triangles-and-angle-relationships.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "Lesson 3.01 Triangles and Angle Relationships",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-02-congruent-triangles.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "Lesson 3.02 Congruent Triangles",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-03-inequalities-in-triangles.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "Lesson 3.03 Inequalities in Triangles",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-04-altitudes-angle-bisectors-and-medians-in-triangles.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Lesson 3.04 Altitudes, Angle Bisectors, and Medians in Triangles",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-05-proving-side-side-side-and-side-angle-side-congruency.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "Lesson 3.05 Proving Side-Side-Side and Side-Angle-Side Congruency",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-06-proving-angle-side-angle-and-angle-angle-side-congruency.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "Lesson 3.06 Proving Angle-Side-Angle and Angle-Angle-Side Congruency",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-07-equilateral-and-isosceles-triangles-and-hypotenuse-leg-congruency.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Lesson 3.07 Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "3-08-using-triangle-congruency-in-proofs.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Lesson 3.08 Using Triangle Congruency in Proofs",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-01-review-of-ratios-and-proportions.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Lesson 4.01 Review of Ratios and Proportions",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-02-geometric-mean-and-midsegments.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Lesson 4.02 Geometric Mean and Midsegments",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-03-proportionality-statements-and-aa-similarity.html",
+   "week": 8,
+   "lesson": 3,
+   "title": "Lesson 4.03 Proportionality Statements and AA Similarity",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-04-proving-sss-and-sas-similarity.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "Lesson 4.04 Proving SSS and SAS Similarity",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "4-05-triangle-proportionality.html",
+   "week": 9,
+   "lesson": 1,
+   "title": "Lesson 4.05 Triangle Proportionality",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-01-defining-and-finding-sine-cosine-and-tangent.html",
+   "week": 9,
+   "lesson": 2,
+   "title": "Lesson 5.01 Defining and Finding Sine, Cosine, and Tangent",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-02-special-right-triangles.html",
+   "week": 9,
+   "lesson": 3,
+   "title": "Lesson 5.02 Special Right Triangles",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-03-solving-problems-using-trig-ratios.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "Lesson 5.03 Solving Problems Using Trig Ratios",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-04-pythagorean-theorem-and-problems-involving-right-triangles.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "Lesson 5.04 Pythagorean Theorem and Problems Involving Right Triangles",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-05-law-of-sines.html",
+   "week": 10,
+   "lesson": 3,
+   "title": "Lesson 5.05 Law of Sines",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "5-06-law-of-cosines.html",
+   "week": 11,
+   "lesson": 1,
+   "title": "Lesson 5.06 Law of Cosines",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "6-01-introduction-to-quadrilaterals.html",
+   "week": 11,
+   "lesson": 2,
+   "title": "Lesson 6.01 Introduction to Quadrilaterals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "6-02-parallelograms.html",
+   "week": 11,
+   "lesson": 3,
+   "title": "Lesson 6.02 Parallelograms",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "6-03-proving-parallelograms.html",
+   "week": 12,
+   "lesson": 1,
+   "title": "Lesson 6.03 Proving Parallelograms",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "6-04-rhombuses-rectangles-and-squares.html",
+   "week": 12,
+   "lesson": 2,
+   "title": "Lesson 6.04 Rhombuses, Rectangles, and Squares",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "6-05-trapezoids.html",
+   "week": 12,
+   "lesson": 3,
+   "title": "Lesson 6.05 Trapezoids",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "6-06-proving-trapezoids.html",
+   "week": 13,
+   "lesson": 1,
+   "title": "Lesson 6.06 Proving Trapezoids",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "6-07-classifying-quadrilaterals.html",
+   "week": 13,
+   "lesson": 2,
+   "title": "Lesson 6.07 Classifying Quadrilaterals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  },
+  {
+   "page": "6-08-similar-quadrilaterals.html",
+   "week": 13,
+   "lesson": 3,
+   "title": "Lesson 6.08 Similar Quadrilaterals",
+   "kind": "lesson",
+   "pad": {
+    "selector": "textarea.jbox"
+   }
+  }
+ ],
+ "immersive": []
+}
